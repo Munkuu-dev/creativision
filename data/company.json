@@ -1,0 +1,139 @@
+{
+  "name": "creatiVision",
+  "foundedYear": 2012,
+  "headquarters": {
+    "city": "Ulaanbaatar",
+    "country": "Mongolia",
+    "address": {
+      "en": "Peace Avenue 42, Central Tower Plaza, Sukhbaatar District, Ulaanbaatar, Mongolia",
+      "mn": "Монгол улс, Улаанбаатар хот, Сүхбаатар дүүрэг, Энхтайваны өргөн чөлөө 42, Централ Тауэр",
+      "ja": "モンゴル国ウランバートル市スフバートル区平和大通り42 セントラルタワー"
+    },
+    "coordinates": { "lat": 47.9188, "lng": 106.9176 }
+  },
+  "contact": {
+    "phone": "+976 7711-8899",
+    "altPhone": "+976 9911-2345",
+    "email": "contact@edulab-tech.mn",
+    "salesEmail": "sales@edulab-tech.mn",
+    "supportEmail": "support@edulab-tech.mn"
+  },
+  "certifications": [
+    {
+      "name": "ISO 9001:2015",
+      "description": {
+        "en": "Quality Management Systems for Laboratory Instruments & Calibration Services",
+        "mn": "Лабораторийн тоног төхөөрөмж, калибровкийн олон улсын чанарын менежментийн тогтолцоо",
+        "ja": "理化学機器および校正サービスにおける国際品質マネジメント規格"
+      }
+    },
+    {
+      "name": "CE European Conformity",
+      "description": {
+        "en": "Certified compliance with European health, safety, and environmental protection standards",
+        "mn": "Европын Холбооны эрүүл мэнд, аюулгүй байдал, байгаль орчны стандартын гэрчилгээ",
+        "ja": "欧州連合（EU）の安全・健康・環境保護基準適合マーク"
+      }
+    },
+    {
+      "name": "RoHS Compliant",
+      "description": {
+        "en": "Restriction of Hazardous Substances in electrical and optical lab equipment",
+        "mn": "Цахилгаан, электроникийн хортой бодисыг хязгаарлах олон улсын заавар",
+        "ja": "特定有害物質使用制限指令適合"
+      }
+    }
+  ],
+  "team": [
+    {
+      "id": "team-01",
+      "name": { "en": "Eng. Erdenebat Munkhbaatar", "mn": "Инж. Эрдэнэбат Мөнхбаатар", "ja": "E. ムンフバータル代表" },
+      "role": { "en": "Founder & Managing Director", "mn": "Үүсгэн байгуулагч, Ерөнхий Захирал", "ja": "創業者・代表取締役" },
+      "bio": {
+        "en": "Over 18 years in scientific instrumentation and university laboratory modernization across Central Asia.",
+        "mn": "Байгалийн ухааны багаж хэрэгсэл, их дээд сургуулийн лабораторийн шинэчлэлээр 18 гаруй жил ажилласан туршлагатай.",
+        "ja": "中央アジアにおける理化学機器導入および大学ラボ刷新で18年以上の実績。"
+      },
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "team-02",
+      "name": { "en": "Dr. Ganbat Bold", "mn": "Д-р Ганбат Болд", "ja": "G. ボルド博士" },
+      "role": { "en": "Chief Scientific Officer", "mn": "Эрдэм шинжилгээ хариуцсан захирал", "ja": "最高科学責任者" },
+      "bio": {
+        "en": "PhD in Applied Physics, former research fellow at Tokyo Institute of Technology, specialist in optical interferometry.",
+        "mn": "Хэрэглээний физикийн ухааны доктор, Токиогийн Технологийн Их Сургуульд судлаачаар ажилласан.",
+        "ja": "応用物理学博士。東京工業大学客員研究員を経て、光学干渉計測の研究に従事。"
+      },
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "team-03",
+      "name": { "en": "Enkhjin Myagmar", "mn": "Энхжин Мягмар", "ja": "E. ミャグマル技師" },
+      "role": { "en": "Lead Instrumentation Engineer", "mn": "Төхөөрөмжийн ерөнхий инженер", "ja": "機器設計・校正チーフエンジニア" },
+      "bio": {
+        "en": "Expert in sensor calibration, microcontroller data logging, and customized STEM instructional curricula.",
+        "mn": "Мэдрэгчийн калибровк, микроконтроллер өгөгдөл цуглуулах систем, STEM хөтөлбөрийн мэргэжилтэн.",
+        "ja": "センサ校正、マイコン計測回路開発、STEM実験カリキュラム設計のスペシャリスト。"
+      },
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "team-04",
+      "name": { "en": "Anar Khurelbaatar", "mn": "Анар Хүрэлбаатар", "ja": "A. フレルバータル" },
+      "role": { "en": "Customer Success & Training Director", "mn": "Хэрэглэгчийн үйлчилгээ ба Сургалтын захирал", "ja": "教育研修・サポート部長" },
+      "bio": {
+        "en": "Oversees nationwide educator masterclasses, on-site laboratory installation, and bilingual documentation.",
+        "mn": "Багш нарын сургалт, сургуулиудад тоног төхөөрөмж угсрах болон хос хэл дээрх гарын авлагын хөгжүүлэлтийг хариуцдаг.",
+        "ja": "全国の理科教員向けマスタークラス運営および多言語マニュアル監修を統括。"
+      },
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    }
+  ],
+  "partners": [
+    { "name": "National University of Mongolia", "type": { "en": "Academic Partner", "mn": "Эрдэм шинжилгээний түнш", "ja": "国立大学連携" } },
+    { "name": "Mongolian University of Science & Technology", "type": { "en": "STEM Innovation Partner", "mn": "Технологийн түнш", "ja": "技術提携校" } },
+    { "name": "Ministry of Education & Science", "type": { "en": "Accredited Supplier", "mn": "Хүлээн зөвшөөрөгдсөн нийлүүлэгч", "ja": "公認サプライヤー" } },
+    { "name": "Institute of Physics & Technology", "type": { "en": "Metrology Partner", "mn": "Хэмжил зүйн түнш", "ja": "計量計測連携" } },
+    { "name": "Tokyo Scientific Instruments Corp", "type": { "en": "Technology Partner", "mn": "Технологийн түнш", "ja": "技術協力企業" } },
+    { "name": "Global STEM Education Alliance", "type": { "en": "Curriculum Partner", "mn": "Хөтөлбөрийн түнш", "ja": "国際STEM教育アライアンス" } }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "en": "Are all laboratory instruments certified and calibrated before shipment?",
+        "mn": "Бүх тоног төхөөрөмж хэрэглэгчид очихоос өмнө калибровк хийгдэж баталгаажсан байдаг уу?",
+        "ja": "すべての実験機器は出荷前に校正・検査されていますか？"
+      },
+      "answer": {
+        "en": "Yes. Every optical, analytical, and physical instrument is bench-tested in our Ulaanbaatar metrology lab and comes with a serialized calibration report and ISO 9001 compliance certificate.",
+        "mn": "Тийм. Бүх оптик, аналитик, физикийн төхөөрөмжүүд манай лабораторид урьдчилан сорилт шалгалтад орж, серийн дугаар бүхий баталгаажуулалтын хуудастай нийлүүлэгддэг.",
+        "ja": "はい。すべての光学・分析・物理機器は出荷前に専用ラボにて厳格な検査・校正を実施し、シリアルナンバー入り校正証明書を添付しております。"
+      }
+    },
+    {
+      "question": {
+        "en": "Do you provide on-site installation and teacher training?",
+        "mn": "Сургууль, лаборатори дээр ирж угсралт хийх ба багш нарт сургалт явуулдаг уу?",
+        "ja": "現地への設置作業および教員向けの操作講習は行っていますか？"
+      },
+      "answer": {
+        "en": "Absolutely. For institutional orders, our certified engineers visit your site to install, level, and calibrate equipment, followed by a comprehensive training workshop for faculty members.",
+        "mn": "Тэгэлгүй яахав. Байгууллагын захиалгад манай инженерийн баг газар дээр нь очиж угсралт, тохиргоог хийж, багш судлаачдад зориулсан бүрэн хэмжээний сургалтыг зохион байгуулдаг.",
+        "ja": "はい。導入校・機関へ技術スタッフが直接訪問し、機器の据付・水平出し・最終校正を行うとともに、教員・研究者向けの操作講習会を実施いたします。"
+      }
+    },
+    {
+      "question": {
+        "en": "Can we obtain manuals in Mongolian Cyrillic and request custom lab curricula?",
+        "mn": "Монгол хэл дээрх гарын авлага авах болон захиалгат сургалтын хөтөлбөр боловсруулуулах боломжтой юу?",
+        "ja": "モンゴル語マニュアルの入手や、学校独自カリキュラムへの対応は可能ですか？"
+      },
+      "answer": {
+        "en": "Yes. All our products feature downloadable Mongolian and English PDF manuals with step-by-step procedures. Our STEM team also assists in drafting tailored laboratory curriculum modules.",
+        "mn": "Тийм. Манай бүх бүтээгдэхүүн монгол болон англи хэл дээрх алхамчилсан PDF гарын авлагатай. Мөн манай баг сургалтын тусгайлсан хөтөлбөр гаргахад туслалцаа үзүүлдэг.",
+        "ja": "はい。すべての製品でモンゴル語および英語対応のPDFマニュアルを完備しています。学校ごとの指導要領に合わせた実験カリキュラムの提案も承ります。"
+      }
+    }
+  ]
+}

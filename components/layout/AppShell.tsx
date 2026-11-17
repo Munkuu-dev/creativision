@@ -1,0 +1,18 @@
+"use client";
+
+import React from "react";
+import { LanguageProvider } from "@/context/LanguageContext";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
+
+export function AppShell({ children }: { children: React.ReactNode }) {
+  return (
+    <LanguageProvider>
+      <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+        <Header />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </div>
+    </LanguageProvider>
+  );
+}

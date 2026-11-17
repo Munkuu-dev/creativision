@@ -1,0 +1,612 @@
+[
+  {
+    "id": "dev-001",
+    "slug": "bio-stellar-1000-microscope",
+    "modelNumber": "EL-MIC-1000B",
+    "name": {
+      "en": "BioStellar-1000 Binocular Biological Microscope",
+      "mn": "BioStellar-1000 Бинокуляр Биологийн Микроскоп",
+      "ja": "BioStellar-1000 双眼生物顕微鏡"
+    },
+    "shortDescription": {
+      "en": "High-precision laboratory binocular microscope with achromatic objectives, LED illumination, and 40X-1600X magnification.",
+      "mn": "40X-1600X өсгөлттэй, ахроматик линз, LED гэрэлтүүлэг бүхий судалгаа болон сургалтын өндөр нарийвчлалт биологийн микроскоп.",
+      "ja": "40X〜1600Xの倍率、色消し対物レンズ、LED照明を搭載した高精度な教育・研究用双眼顕微鏡。"
+    },
+    "fullDescription": {
+      "en": "The BioStellar-1000 is engineered for university biology faculties, medical training labs, and senior secondary schools. Featuring quad achromatic DIN objectives (4X, 10X, 40X, 100X oil immersion), double-layer mechanical stage with vernier calibration, and continuously dimmable 3W Kohler LED illumination. Ergonomic 30-degree inclined 360-degree rotating binocular head reduces user fatigue during prolonged observation sessions.",
+      "mn": "BioStellar-1000 микроскоп нь их сургуулийн биологи, анагаахын сургалтын лаборатори, ерөнхий боловсролын сургуулиудад зориулагдсан. 4X, 10X, 40X, 100X тосон иммерсийн ахроматик линз, хоёр давхаргат механик тавцан, гэрлийг жигд тохируулах 3W LED гэрэлтүүлэгтэй. 30 хэм налуу, 360 хэм эргэх дурангийн толгой нь олон цагаар ажиллахад нүд болон хүзүүний ядаргааг бууруулдаг.",
+      "ja": "BioStellar-1000は、大学の生物学部、医学教育機関、高等学校向けに設計された本格派顕微鏡です。4X、10X、40X、100X（油浸）のアクロマート対物レンズ、2層式メカニカルステージ、無段階調光の3W LED照明を装備。30度傾斜・360度回転ヘッドにより長時間の観察でも快適です。"
+    },
+    "category": "optics",
+    "categoryName": { "en": "Optical & Microscopy", "mn": "Оптик ба Микроскоп", "ja": "光学・顕微鏡" },
+    "subject": "biology",
+    "subjectName": { "en": "Biology", "mn": "Биологи", "ja": "生物学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Optical System", "mn": "Оптик систем", "ja": "光学系" },
+        "value": { "en": "Finite Optical System 160mm", "mn": "160мм төгсгөлөг оптик систем", "ja": "160mm有限光学系" }
+      },
+      {
+        "key": { "en": "Magnification Range", "mn": "Өсгөлтийн хүрээ", "ja": "倍率範囲" },
+        "value": { "en": "40X – 1600X", "mn": "40X – 1600X", "ja": "40X〜1600X" }
+      },
+      {
+        "key": { "en": "Eyepieces", "mn": "Окуляр", "ja": "接眼レンズ" },
+        "value": { "en": "WF10X/18mm and WF16X Widefield", "mn": "Өргөн өнцгийн WF10X/18мм ба WF16X", "ja": "広視野 WF10X/18mm、WF16X" }
+      },
+      {
+        "key": { "en": "Condenser", "mn": "Конденсор", "ja": "コンデンサー" },
+        "value": { "en": "Abbe N.A. 1.25 with iris diaphragm & filter holder", "mn": "Ирис диафрагмтай Аббе N.A. 1.25", "ja": "アッベ N.A. 1.25（虹彩絞り付）" }
+      },
+      {
+        "key": { "en": "Stage Dimensions", "mn": "Тавцангийн хэмжээ", "ja": "ステージ寸法" },
+        "value": { "en": "140 x 140 mm, X-Y travel 75 x 50 mm", "mn": "140 x 140 мм, шилжилт 75 x 50 мм", "ja": "140×140mm（移動範囲75×50mm）" }
+      },
+      {
+        "key": { "en": "Power Supply", "mn": "Тэжээл", "ja": "電源" },
+        "value": { "en": "AC 100-240V, 50/60Hz universal adapter", "mn": "AC 100-240V, 50/60Hz адаптер", "ja": "AC 100-240V 50/60Hz" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Quadruple nosepiece with positive click stops",
+        "mn": "4 байрлалт эргэдэг найдвартай револьвер",
+        "ja": "クリックストップ機構付き4穴レボルバー"
+      },
+      {
+        "en": "Coaxial coarse and fine focusing knobs with tension adjustment",
+        "mn": "Коаксиаль бүдүүн ба нарийн фокус тохируулагч",
+        "ja": "同軸粗微動フォーカスハンドル（トルク調整機能付）"
+      },
+      {
+        "en": "Anti-fungal optical coating for humid laboratory environments",
+        "mn": "Мөөгөнцөр болон чийгийн эсрэг хамгаалалтын бүрхүүл",
+        "ja": "湿気やカビを防ぐ特殊防カビ光学コーティング"
+      },
+      {
+        "en": "Includes wooden storage case, dust cover, and immersion oil",
+        "mn": "Хамгаалалтын хайрцаг, тоосны бүрхэвч, иммерсийн тос дагалдана",
+        "ja": "専用木製ケース、ダストカバー、油浸オイル付属"
+      }
+    ],
+    "instructionSlug": "biostellar-1000-manual",
+    "manualFileSize": "3.8 MB",
+    "pdfManualUrl": "/docs/manual-biostellar-1000.pdf",
+    "tags": ["Microscope", "Biology", "Achromatic", "Laboratory"]
+  },
+  {
+    "id": "dev-002",
+    "slug": "spectro-vis-721-spectrophotometer",
+    "modelNumber": "EL-SPEC-721G",
+    "name": {
+      "en": "SpectroVis-721 Digital Visible Spectrophotometer",
+      "mn": "SpectroVis-721 Тоон Үзэгдэх Гэрлийн Спектрофотометр",
+      "ja": "SpectroVis-721 デジタル可視分光光度計"
+    },
+    "shortDescription": {
+      "en": "Microprocessor-controlled visible spectrophotometer with 320–1020nm wavelength range, backlit LCD, and USB interface.",
+      "mn": "320-1020нм долгионы урттай, LCD дэлгэц, микропроцессор удирдлага болон USB холболттой химийн шинжилгээний спектрофотометр.",
+      "ja": "波長範囲320〜1020nm、マイクロプロセッサ制御、バックライト付液晶、USB出力を備えた可視分光光度計。"
+    },
+    "fullDescription": {
+      "en": "Designed for quantitative chemical analysis, biochemistry kinetics, water quality assays, and student laboratory training. The SpectroVis-721 utilizes a high-grade 1200 lines/mm holographic grating monochromator ensuring excellent optical resolution and minimal stray light (<0.2%T). Complete with 4-cell manual cuvette holder accommodating 10mm to 50mm path lengths and auto-zero/blank calibration.",
+      "mn": "Химийн тоон анализ, биохими, усны чанарын шинжилгээ, сургалтын лабораторид зориулсан. 1200 шугам/мм голографик сараалж бүхий монохроматор нь өндөр оптик нягтрал, бага сарнилтын коэффициенттэй (<0.2%T). 10-50мм хэмжээтэй кюветт баригчтай, автоматаар тэг тохируулагчтай.",
+      "ja": "定量化学分析、生化学反応測定、水質検査、学生実習に最適な信頼モデル。1200本/mmのホログラフィック回折格子を採用し、低迷光（0.2%T未満）と優れた波長精度を実現。10〜50mmセル対応の4連セルホルダーを標準装備。"
+    },
+    "category": "analytical",
+    "categoryName": { "en": "Analytical Instruments", "mn": "Аналитик Төхөөрөмж", "ja": "分析機器" },
+    "subject": "chemistry",
+    "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Wavelength Range", "mn": "Долгионы уртын хүрээ", "ja": "波長範囲" },
+        "value": { "en": "320 – 1020 nm", "mn": "320 – 1020 нм", "ja": "320〜1020nm" }
+      },
+      {
+        "key": { "en": "Spectral Bandwidth", "mn": "Спектрийн зурвас", "ja": "スペクトルバンド幅" },
+        "value": { "en": "4 nm", "mn": "4 нм", "ja": "4nm" }
+      },
+      {
+        "key": { "en": "Wavelength Accuracy", "mn": "Долгионы уртын нарийвчлал", "ja": "波長精度" },
+        "value": { "en": "±2 nm", "mn": "±2 нм", "ja": "±2nm" }
+      },
+      {
+        "key": { "en": "Photometric Range", "mn": "Фотометрийн хүрээ", "ja": "測光範囲" },
+        "value": { "en": "0 – 200% T, -0.3 – 3.0 A, 0 – 9999 C", "mn": "0 – 200% T, -0.3 – 3.0 A", "ja": "0〜200%T、-0.3〜3.0A" }
+      },
+      {
+        "key": { "en": "Light Source", "mn": "Гэрлийн үүсгүүр", "ja": "光源" },
+        "value": { "en": "Long-life Tungsten Halogen lamp (20W/12V)", "mn": "Урт насжилттай вольфрам-галоген чийдэн", "ja": "タングステンハロゲンランプ (20W/12V)" }
+      },
+      {
+        "key": { "en": "Interface", "mn": "Интерфэйс", "ja": "インターフェース" },
+        "value": { "en": "USB-B & Parallel Printer Port", "mn": "USB-B болон хэвлэгчийн порт", "ja": "USB-B / パラレルポート" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Direct concentration readout and factor setting mode",
+        "mn": "Шууд концентраци тооцоолох ба коэффициент тохируулах горим",
+        "ja": "濃度直接読み取りおよび係数設定機能"
+      },
+      {
+        "en": "Automated zero absorption and 100% transmittance calibration",
+        "mn": "Нэг товчлуураар тэг болон 100% нэвтрэлтийг калибрлах",
+        "ja": "ワンタッチ自動ゼロ・100%透過率校正"
+      },
+      {
+        "en": "Sample chamber holds 4 standard glass cuvettes (10mm optical path)",
+        "mn": "10мм-ийн 4 шилэн кюветт зэрэг багтаах өргөн тасалгаа",
+        "ja": "10mm光路長の標準ガラスセル4本を収容可能"
+      },
+      {
+        "en": "Includes PC data logging software and RS232/USB cable",
+        "mn": "Компьютерт өгөгдөл бичих програм хангамж болон кабель дагалдана",
+        "ja": "PC用データ取得ソフトおよび接続ケーブル付属"
+      }
+    ],
+    "instructionSlug": "spectrovis-721-manual",
+    "manualFileSize": "4.2 MB",
+    "pdfManualUrl": "/docs/manual-spectrovis-721.pdf",
+    "tags": ["Spectrophotometer", "Chemistry", "Optical Density", "Lab Analysis"]
+  },
+  {
+    "id": "dev-003",
+    "slug": "precision-linear-air-track-system",
+    "modelNumber": "EL-PHY-AT200",
+    "name": {
+      "en": "Precision Linear Air Track Kinematics System",
+      "mn": "Шугаман Агаарын Дэржин Замын Механикийн Систем",
+      "ja": "高精度リニアエアトラック力学実験装置"
+    },
+    "shortDescription": {
+      "en": "2.0-meter anodized aluminum linear air track with photogate timers, low-noise air blower, and collision glider kit.",
+      "mn": "Үрэлтгүй хөдөлгөөн, мөргөлдөөн, хурдатгал судлах 2 метрийн хөнгөн цагаан агаарын зам, фотоүүр, үлээгчийн хамт.",
+      "ja": "摩擦ほぼゼロの状態で等速直線運動や衝突実験を行える2.0m高精度アルミ製エアトラックシステム。"
+    },
+    "fullDescription": {
+      "en": "A fundamental physics laboratory instrument demonstrating Newton's Laws of Motion, conservation of momentum, elastic and inelastic collisions, and uniform accelerated motion. Constructed from custom-extruded anodized aluminum with precision micro-orifices. Includes two digital dual-channel photogate timers with 0.1ms resolution, magnetic and spring collision bumpers, and a quiet variable-speed centrifugal blower.",
+      "mn": "Ньютоны хөдөлгөөний хуулиуд, импульс хадгалагдах хууль, уян ба уян бус мөргөлдөөнийг бодитоор туршин судлах физикийн сургалтын үндсэн төхөөрөмж. 0.1мс нарийвчлалтай тоон фотоүүр, янз бүрийн масстай тэрэгнүүд, дуу багатай агаарын үлээгчтэй бүрэн иж бүрдэл.",
+      "ja": "ニュートンの運動の法則、運動量保存の法則、弾性・非弾性衝突を検証する物理教育の必須装置。微細エア孔を高精度加工した2mレール、0.1ms精度の光電式デジタルタイマー2基、静音可変速ブロアーをパッケージ。"
+    },
+    "category": "education",
+    "categoryName": { "en": "Education Tools", "mn": "Сургалтын Төхөөрөмж", "ja": "教育実験機器" },
+    "subject": "physics",
+    "subjectName": { "en": "Physics", "mn": "Физик", "ja": "物理学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Track Length", "mn": "Замын урт", "ja": "トラック有効長" },
+        "value": { "en": "2000 mm (Working length 1900 mm)", "mn": "2000 мм (Ажлын хэсэг 1900 мм)", "ja": "2000mm（有効長1900mm）" }
+      },
+      {
+        "key": { "en": "Straightness Tolerance", "mn": "Шугаман нарийвчлал", "ja": "真直度" },
+        "value": { "en": "< 0.05 mm over 2000 mm", "mn": "< 0.05 мм", "ja": "0.05mm以下/2000mm" }
+      },
+      {
+        "key": { "en": "Photogate Precision", "mn": "Фотоүүрийн нарийвчлал", "ja": "タイマー分解能" },
+        "value": { "en": "0.1 millisecond (0.0001 s)", "mn": "0.1 миллисекунд", "ja": "0.1ミリ秒 (0.0001秒)" }
+      },
+      {
+        "key": { "en": "Air Blower Power", "mn": "Үлээгчийн чадал", "ja": "ブロアー出力" },
+        "value": { "en": "250W quiet motor with continuous air flow dial", "mn": "250W дуу чимээ багатай мотор", "ja": "250W 静音インバータモーター" }
+      },
+      {
+        "key": { "en": "Gliders Included", "mn": "Дагалдах тэргэнцэр", "ja": "付属グライダー" },
+        "value": { "en": "2x Aluminum Gliders (200g each) with slotted weights", "mn": "2ш хөнгөн цагаан тэргэнцэр, нэмэлт ачаа", "ja": "アルミ製グライダー2台（各200g）、追加錘一式" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Virtually frictionless motion through micro-air cushion technology",
+        "mn": "Агаарын бичил дэрний технологиор үрэлтийг 99% бууруулсан",
+        "ja": "微細エアクッションにより摩擦抵抗を極小化"
+      },
+      {
+        "en": "Dual photogate display measures speed, acceleration, and transit times",
+        "mn": "Хурд, хурдатгал, дамжих хугацааг шууд тооцоолох хос фотоүүр",
+        "ja": "通過時間、速度、加速度を即座に算出するデュアル表示"
+      },
+      {
+        "en": "Includes hook attachments, elastic collision springs, and velcro pads",
+        "mn": "Уян пүрш, наалддаг дэвсгэр, дэгээ зэрэг иж бүрэн дагалдах хэрэгсэл",
+        "ja": "ばねバンパー、ベルクロ衝突パッド、滑車アダプタが付属"
+      },
+      {
+        "en": "Laser-etched millimeter scale along both sides of track",
+        "mn": "Замын хоёр талд лазераар сийлсэн миллиметрийн хуваарь",
+        "ja": "両面に高耐久レーザー刻印ミリ目盛付き"
+      }
+    ],
+    "instructionSlug": "linear-air-track-manual",
+    "manualFileSize": "5.1 MB",
+    "pdfManualUrl": "/docs/manual-air-track.pdf",
+    "tags": ["Physics", "Mechanics", "Air Track", "Kinematics"]
+  },
+  {
+    "id": "dev-004",
+    "slug": "lab-ph-pro-benchtop-meter",
+    "modelNumber": "EL-CHEM-PH900",
+    "name": {
+      "en": "LabPro-900 High-Precision Benchtop pH/mV Meter",
+      "mn": "LabPro-900 Ширээний Өндөр Нарийвчлалт pH/mV Хэмжигч",
+      "ja": "LabPro-900 高精度卓上型pH/mVメーター"
+    },
+    "shortDescription": {
+      "en": "Electrochemical benchtop pH meter with 0.001 pH resolution, automatic temperature compensation (ATC), and 5-point calibration.",
+      "mn": "0.001 pH нарийвчлалтай, температурын автомат нөхөн тохируулга (ATC) болон 5 цэгийн калибровктой ширээний pH хэмжигч.",
+      "ja": "分解能0.001pH、自動温度補償（ATC）、最大5点自動校正機能を搭載した研究室用卓上型pH/mV計。"
+    },
+    "fullDescription": {
+      "en": "Engineered for chemistry laboratories, food inspection, water analysis, and pharmaceutical synthesis. Features an intelligent operating system that automatically recognizes 8 standard pH buffer solutions (USA, NIST, DIN). Includes premium glass combination pH electrode, separate stainless steel temperature probe, flexible electrode holder arm, and GLP-compliant internal data storage for 500 measurements.",
+      "mn": "Химийн судалгааны лаборатори, хүнсний хяналт, усны шинжилгээнд зориулагдсан. USA, NIST, DIN стандартын 8 буфер уусмалыг автоматаар таньдаг ухаалаг системтэй. Шилэн электродын мэдрэгч, зэвэрдэггүй ган температур мэдрэгч, хөдөлгөөнт тавиур, 500 хэмжилтийн санах ойтой.",
+      "ja": "化学分析、食品安全検査、環境水質調査に不可欠な精密電極測定器。8種類の標準緩衝液を自動認識し、GLP対応の500データメモリを内蔵。耐久性の高い複合ガラス電極と独立型ステンレス温度プローブが付属します。"
+    },
+    "category": "laboratory",
+    "categoryName": { "en": "Laboratory Tools", "mn": "Лабораторийн Төхөөрөмж", "ja": "実験・研究室機器" },
+    "subject": "chemistry",
+    "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1582719471137-c3967ffb1c42?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "pH Measurement Range", "mn": "pH хэмжилтийн хүрээ", "ja": "pH測定範囲" },
+        "value": { "en": "-2.000 to 20.000 pH", "mn": "-2.000 - 20.000 pH", "ja": "-2.000〜20.000 pH" }
+      },
+      {
+        "key": { "en": "pH Accuracy", "mn": "pH нарийвчлал", "ja": "pH測定精度" },
+        "value": { "en": "±0.002 pH", "mn": "±0.002 pH", "ja": "±0.002 pH" }
+      },
+      {
+        "key": { "en": "mV Range", "mn": "mV хүрээ", "ja": "mV測定範囲" },
+        "value": { "en": "±1999.9 mV", "mn": "±1999.9 mV", "ja": "±1999.9 mV" }
+      },
+      {
+        "key": { "en": "Temperature Range", "mn": "Температурын хүрээ", "ja": "温度測定範囲" },
+        "value": { "en": "-10.0 to 110.0 °C (14 to 230 °F)", "mn": "-10.0 - 110.0 °C", "ja": "-10.0〜110.0 ℃" }
+      },
+      {
+        "key": { "en": "Calibration Points", "mn": "Калибровын цэгүүд", "ja": "校正点数" },
+        "value": { "en": "1 to 5 points with auto buffer recognition", "mn": "1-ээс 5 цэг, авто танилт", "ja": "1〜5点（標準液自動認識）" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Multi-parameter display showing pH, mV, temperature, and electrode slope",
+        "mn": "pH, mV, температур болон электродын эгцлэлийг зэрэг харуулах дэлгэц",
+        "ja": "pH・電位差・温度・電極スロープを同時一括表示"
+      },
+      {
+        "en": "Electrode diagnosis mode monitors glass bulb impedance and response time",
+        "mn": "Электродын бүрэн бүтэн байдлыг оношлох тусгай горим",
+        "ja": "電極の状態を自己診断するヘルスチェック機能"
+      },
+      {
+        "en": "Splash-proof IP54 sealed membrane keypad",
+        "mn": "Шингэн асгарахаас хамгаалагдсан IP54 товчлуур",
+        "ja": "防滴IP54仕様のメンブレンキーパッド"
+      },
+      {
+        "en": "Includes pH 4.01, 7.00, 10.01 standard calibration buffer sachets",
+        "mn": "pH 4.01, 7.00, 10.01 калибровкийн уусмалууд багтсан",
+        "ja": "pH 4.01、7.00、10.01の標準校正液が付属"
+      }
+    ],
+    "instructionSlug": "labpro-900-ph-meter-manual",
+    "manualFileSize": "2.9 MB",
+    "pdfManualUrl": "/docs/manual-ph-meter.pdf",
+    "tags": ["Chemistry", "pH Meter", "Electrochemistry", "Benchtop"]
+  },
+  {
+    "id": "dev-005",
+    "slug": "van-de-graaff-electrostatic-generator",
+    "modelNumber": "EL-PHY-VDG400",
+    "name": {
+      "en": "SparkMaster Van de Graaff Electrostatic Generator",
+      "mn": "SparkMaster Ван де Грааф Цахилгаан Үүсгүүр",
+      "ja": "SparkMaster バンデグラフ静電起電機"
+    },
+    "shortDescription": {
+      "en": "High-voltage electrostatic generator producing sparks up to 10-15 cm, rated at 400,000 Volts with hand-crank & electric dual drive.",
+      "mn": "400,000 Вольт хүртэл өндөр хүчдэл үүсгэх, 10-15 см оч хаях цахилгаан ба гар ажиллагаатай физикийн төхөөрөмж.",
+      "ja": "最大40万ボルト、10〜15cmの放電火花を発生可能。電動および手動両用型の静電気実験装置。"
+    },
+    "fullDescription": {
+      "en": "An iconic demonstration instrument for electrostatic charge accumulation, electric field lines, hair-raising demonstrations, and ionization effects. Features a polished seamless 280mm stainless steel sphere dome, silicone continuous charge transfer belt, and discharge wand with grounding cord. Includes variable speed DC motor controller and emergency disconnect safety shield.",
+      "mn": "Цахилгаан цэнэг хуримтлагдах, цахилгаан орны шугам, үс босох үзэгдэл, хийн иончлолыг үзүүлэх физикийн сэтгэл хөдөлгөм төхөөрөмж. 280мм диаметртэй үл зэврэх ган бөмбөлөг, силикон дамжуулагч тууз, цэнэг сарниулагч саваа дагалдана.",
+      "ja": "静電誘導、クーロン力、電界の可視化、放電現象を劇的に実演できる静電気実験の定番。シームレスな鏡面仕上げステンレス球、高品質シリコンベルト、アース付き放電球ロッドを装備。スピード調整機能付き。"
+    },
+    "category": "education",
+    "categoryName": { "en": "Education Tools", "mn": "Сургалтын Төхөөрөмж", "ja": "教育実験機器" },
+    "subject": "physics",
+    "subjectName": { "en": "Physics", "mn": "Физик", "ja": "物理学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Maximum Output Potential", "mn": "Хамгийн их потенциал", "ja": "最高出力電圧" },
+        "value": { "en": "Approx. 350,000 – 400,000 Volts", "mn": "Ойролцоогоор 350,000 - 400,000 В", "ja": "約35万〜40万ボルト" }
+      },
+      {
+        "key": { "en": "Discharge Spark Length", "mn": "Очны урт", "ja": "放電スパーク長" },
+        "value": { "en": "80 – 150 mm in standard room humidity (<60%)", "mn": "80 - 150 мм", "ja": "80〜150mm（湿度60%未満時）" }
+      },
+      {
+        "key": { "en": "Dome Diameter", "mn": "Бөмбөлгийн диаметр", "ja": "集電球径" },
+        "value": { "en": "280 mm seamless polished stainless steel", "mn": "280 мм", "ja": "280mm 鏡面ステンレス製" }
+      },
+      {
+        "key": { "en": "Drive System", "mn": "Хөтлүүр", "ja": "駆動方式" },
+        "value": { "en": "220V Variable DC electric motor + Manual hand crank", "mn": "Хувьсах хурдтай цахилгаан мотор + гар эргүүлэг", "ja": "可変速電動モーターおよび手動クランク両用" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Dual electric / manual operation ensures demos work even without mains electricity",
+        "mn": "Цахилгаангүй үед гар аргаар эргүүлэн туршилт хийх боломжтой",
+        "ja": "停電時や屋外でも演示可能な手動クランクハンドル付属"
+      },
+      {
+        "en": "Includes insulated discharge sphere rod with banana plug grounding cable",
+        "mn": "Тусгаарлагч бариултай цэнэг буулгагч тусгай саваа багтсан",
+        "ja": "安全に放電できる絶縁グリップ付き放電電極棒付属"
+      },
+      {
+        "en": "Low microamp current design prevents harmful electrical shock",
+        "mn": "Микроамперын гүйдэлтэй тул хүний биед аюулгүй",
+        "ja": "人体に有害な電流が流れない微弱電流（数μA）の安全設計"
+      },
+      {
+        "en": "Accessory terminal for electric windmill, electrostatic bell, and hair plumes",
+        "mn": "Цахилгаан сэнс, хонх, үсэн цацаг холбох нэмэлт холболттой",
+        "ja": "静電風車やフランクリンのベルを接続可能な実験端子付き"
+      }
+    ],
+    "instructionSlug": "vande-graaff-manual",
+    "manualFileSize": "3.5 MB",
+    "pdfManualUrl": "/docs/manual-vande-graaff.pdf",
+    "tags": ["Physics", "Electrostatics", "High Voltage", "Demo"]
+  },
+  {
+    "id": "dev-006",
+    "slug": "centrifuge-spin-pro-5000",
+    "modelNumber": "EL-LAB-CF5000",
+    "name": {
+      "en": "SpinPro-5000 High-Speed Benchtop Centrifuge",
+      "mn": "SpinPro-5000 Өндөр Хурдны Ширээний Центрифуг",
+      "ja": "SpinPro-5000 高速卓上型遠心分離機"
+    },
+    "shortDescription": {
+      "en": "Brushless motor benchtop laboratory centrifuge reaching 5000 RPM (3074 x g) with digital timer and safety lid interlock.",
+      "mn": "5000 эрг/мин хүртэл хурдтай, сойзгүй мотортой, тоон таймер, цахилгаан түгжээ бүхий биохимийн центрифуг.",
+      "ja": "最高回転数5000rpm（遠心加速度3074×g）、ブラシレスモーター、安全インターロック機構を備えた卓上遠心機。"
+    },
+    "fullDescription": {
+      "en": "Essential for clinical biochemistry, sample separation, cell precipitation, and educational experiments. Accommodates 8 x 15ml conical centrifuge tubes or 12 x 10ml vacutainers with custom adapters. Microcomputer control guarantees speed accuracy within ±20 RPM with dynamic electronic braking and imbalance detector shutoff.",
+      "mn": "Эмнэлзүйн биохими, дээж ялгалт, эсийн тунадасжуулалт болон сургалтын туршилтад нэн чухал. 8x15мл эсвэл 12x10мл хуруу шил багтаах ротортой. Хурдны нарийвчлал ±20 эрг/мин, автомат тэнцвэр алдалтын хамгаалалттай.",
+      "ja": "臨床生化学、血液分離、細胞沈殿、学生実験に最適な汎用モデル。15ml×8本用アングルローターを標準装備。ブラシレスDCモーターにより静音性とメンテナンスフリーを実現。フタ開放防止ロックやアンバランス検知機能を搭載。"
+    },
+    "category": "laboratory",
+    "categoryName": { "en": "Laboratory Tools", "mn": "Лабораторийн Төхөөрөмж", "ja": "実験・研究室機器" },
+    "subject": "biology",
+    "subjectName": { "en": "Biology", "mn": "Биологи", "ja": "生物学" },
+    "featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Max Speed", "mn": "Дээд хурд", "ja": "最高回転数" },
+        "value": { "en": "5,000 RPM (adjustable in 100 RPM increments)", "mn": "5,000 эрг/мин", "ja": "5,000 rpm（100rpm単位で調整）" }
+      },
+      {
+        "key": { "en": "Max RCF (Centrifugal Force)", "mn": "Төвөөс зугтах хүч", "ja": "最大遠心力" },
+        "value": { "en": "3,074 x g", "mn": "3,074 x g", "ja": "3,074×g" }
+      },
+      {
+        "key": { "en": "Rotor Capacity", "mn": "Роторын багтаамж", "ja": "ローター容量" },
+        "value": { "en": "8 x 15 ml or 12 x 5/7/10 ml tubes", "mn": "8 x 15 мл эсвэл 12 x 10 мл", "ja": "15ml×8本（またはアダプタ使用で10ml×12本）" }
+      },
+      {
+        "key": { "en": "Timer Range", "mn": "Цагийн тохируулга", "ja": "タイマー設定" },
+        "value": { "en": "1 to 99 minutes / Continuous hold", "mn": "1 - 99 минут / тасралтгүй", "ja": "1〜99分 / 連続運転" }
+      },
+      {
+        "key": { "en": "Noise Level", "mn": "Дуу чимээ", "ja": "運転音" },
+        "value": { "en": "< 56 dB(A) at maximum speed", "mn": "< 56 дБ", "ja": "56dB(A)以下" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Electronic lid lock system automatically prevents opening during spin cycle",
+        "mn": "Эргэлт бүрэн зогстол таг нээгдэхгүй цахим аюулгүйн түгжээ",
+        "ja": "回転中の蓋開放を防ぐ電子式セーフティリッドロック"
+      },
+      {
+        "en": "Maintenance-free brushless DC motor delivers quiet vibration-free operation",
+        "mn": "Сойзгүй мотор нь засвар үйлчилгээ шаардахгүй, чичиргээгүй ажилладаг",
+        "ja": "カーボンブラシ交換不要のDCブラシレスモーター採用"
+      },
+      {
+        "en": "Short-spin quick pulse button for momentary separation",
+        "mn": "Хурдан түр зуурын эргэлт хийх тусгай товчлуур",
+        "ja": "短時間スピンに適したパルス運転機能"
+      },
+      {
+        "en": "Dual LED readout shows speed (RPM) and relative centrifugal force (RCF)",
+        "mn": "Хурд ба RCF хүчийг зэрэг харуулах тод LED дэлгэц",
+        "ja": "回転数（rpm）と遠心加速度（RCF）を切り替え表示"
+      }
+    ],
+    "instructionSlug": "spinpro-5000-manual",
+    "manualFileSize": "3.1 MB",
+    "pdfManualUrl": "/docs/manual-spinpro-5000.pdf",
+    "tags": ["Centrifuge", "Laboratory", "Biochemistry", "Separation"]
+  },
+  {
+    "id": "dev-007",
+    "slug": "stem-robotics-sensor-lab-kit",
+    "modelNumber": "EL-STEM-ROBO3",
+    "name": {
+      "en": "EduSTEM Sensor & Autonomous Robotics Modular Lab",
+      "mn": "EduSTEM Мэдрэгч ба Автономит Робот Сургалтын Модуль",
+      "ja": "EduSTEM センサ＆自律ロボット総合学習キット"
+    },
+    "shortDescription": {
+      "en": "Complete STEM educational platform with 24 environmental and physical sensors, programmable microcontroller, and robotics chassis.",
+      "mn": "24 төрлийн мэдрэгч, программчилдаг микроконтроллер, роботын явах анги бүхий STEM сургалтын иж бүрдэл.",
+      "ja": "24種類の環境・物理センサ、プログラマブルマイコン、ロボットシャーシがセットになった総合STEM教材。"
+    },
+    "fullDescription": {
+      "en": "Bridges secondary education and IoT engineering. Students build real-world physics and chemistry data acquisition stations, automated weather stations, and obstacle-avoidance rovers. Supports graphical block programming (Scratch-based) as well as Python and C++ for advanced university students.",
+      "mn": "Ерөнхий боловсролыг инженерийн бодит дадлагатай холбох зориулалттай. Физик, химийн өгөгдөл цуглуулагч, цаг уурын автомат станц, саад тойрох роботыг угсарч програмчилна. Scratch болон Python хэлээр суралцах боломжтой.",
+      "ja": "中高大のプログラミング教育およびIoT技術実習に対応。環境データロガーや自律走行ロボットを作成可能。初心者向けのブロックプログラミングからPython/C++による本格開発まで対応。"
+    },
+    "category": "education",
+    "categoryName": { "en": "Education Tools", "mn": "Сургалтын Төхөөрөмж", "ja": "教育実験機器" },
+    "subject": "stem",
+    "subjectName": { "en": "STEM / General", "mn": "STEM / Ерөнхий", "ja": "STEM・総合科学" },
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Microcontroller", "mn": "Микроконтроллер", "ja": "搭載マイコン" },
+        "value": { "en": "Dual-Core ESP32-S3 (240MHz, Wi-Fi & Bluetooth 5.0)", "mn": "ESP32-S3 2 цөмт", "ja": "ESP32-S3 デュアルコア（Wi-Fi/Bluetooth対応）" }
+      },
+      {
+        "key": { "en": "Sensors Included", "mn": "Мэдрэгчийн тоо", "ja": "付属センサ数" },
+        "value": { "en": "24 modules (Ultrasonic, IR, Temperature, Humidity, Gas, Light, IMU)", "mn": "24 төрлийн мэдрэгч", "ja": "24種（超音波、温湿度、光、加速度、ガスなど）" }
+      },
+      {
+        "key": { "en": "Programming Languages", "mn": "Програмчлалын хэл", "ja": "対応言語" },
+        "value": { "en": "Blockly / Scratch 3.0, MicroPython, Arduino C++", "mn": "Blockly, MicroPython, C++", "ja": "Blockly、MicroPython、Arduino C++" }
+      },
+      {
+        "key": { "en": "Power Source", "mn": "Тэжээл", "ja": "電源" },
+        "value": { "en": "Rechargeable 18650 Li-ion battery pack with USB-C charging", "mn": "Цэнэглэгддэг батарей, USB-C", "ja": "充電式リチウムイオン電池（USB-C急速充電対応）" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Plug-and-play grove connectors require zero soldering",
+        "mn": "Гагнах шаардлагагүй залгадаг найдвартай кабелиудтай",
+        "ja": "はんだ付け不要のクイックコネクタ採用"
+      },
+      {
+        "en": "Includes curriculum book with 40 classroom experiments",
+        "mn": "40 гаруй хичээлийн төлөвлөгөө, дадлагын ном дагалдана",
+        "ja": "40種類の実践実験カリキュラムガイドブック付き"
+      },
+      {
+        "en": "Cloud data logging dashboard for classroom collaborative graphing",
+        "mn": "Ангийн хэмжээнд үүлэн технологиор өгөгдлийг хамтран зураглах самбар",
+        "ja": "クラウド連携でリアルタイムに実験データを可視化可能"
+      }
+    ],
+    "instructionSlug": "stem-robotics-kit-manual",
+    "manualFileSize": "6.4 MB",
+    "pdfManualUrl": "/docs/manual-stem-kit.pdf",
+    "tags": ["STEM", "Robotics", "Sensors", "Coding"]
+  },
+  {
+    "id": "dev-008",
+    "slug": "digital-analytical-balance-001g",
+    "modelNumber": "EL-LAB-BAL220",
+    "name": {
+      "en": "OmniWeigh-220 Precision Analytical Balance (0.0001g)",
+      "mn": "OmniWeigh-220 Нарийвчлалт Аналитик Жин (0.0001г)",
+      "ja": "OmniWeigh-220 精密分析用電子天秤 (0.1mg)"
+    },
+    "shortDescription": {
+      "en": "Internal motorized calibration analytical balance with 220g capacity, 0.1mg readability, and glass draft shield.",
+      "mn": "220г даацтай, 0.0001г (0.1мг) нарийвчлалтай, шилэн хамгаалалт бүхий дотоод калибровктэй химийн аналитик жин.",
+      "ja": "秤量220g、最小表示0.1mg、自動内部校正機能、全方位ガラス製風防付きの分析用高精度電子天秤。"
+    },
+    "fullDescription": {
+      "en": "Essential for gravimetric chemical preparation, reagent formulation, and analytical research. Utilizes electromagnetic force restoration sensor technology delivering ultra-fast 2.5-second stabilization times. Automatic internal calibration responds to ambient temperature fluctuations to maintain pinpoint weighing accuracy.",
+      "mn": "Химийн бодис бэлтгэл, тун хэмжилт, аналитик судалгаанд ашиглагдана. Цахилгаан соронзон мэдрэгчтэй тул 2.5 секундэд тогтворждог. Орчны температурын өөрчлөлтөд өөрийгөө автоматаар калибрлах системтэй.",
+      "ja": "試薬調合や微量サンプル計量に不可欠な電磁平衡式センサーを採用。安定所要時間わずか2.5秒。温度変化を検知して自動校正する内部分銅を搭載し、常に確かな測定値を保証します。"
+    },
+    "category": "laboratory",
+    "categoryName": { "en": "Laboratory Tools", "mn": "Лабораторийн Төхөөрөмж", "ja": "実験・研究室機器" },
+    "subject": "chemistry",
+    "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
+    "featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1582719471137-c3967ffb1c42?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": [
+      {
+        "key": { "en": "Weighing Capacity", "mn": "Даац", "ja": "ひょう量" },
+        "value": { "en": "220 grams", "mn": "220 грамм", "ja": "220g" }
+      },
+      {
+        "key": { "en": "Readability", "mn": "Хуваарийн үнэ", "ja": "最小表示" },
+        "value": { "en": "0.1 mg (0.0001 g)", "mn": "0.0001 г", "ja": "0.1mg (0.0001g)" }
+      },
+      {
+        "key": { "en": "Pan Diameter", "mn": "Тавагны диаметр", "ja": "計量皿寸法" },
+        "value": { "en": "Ø 90 mm stainless steel", "mn": "Ø 90 мм ган", "ja": "Ø90mm ステンレス製" }
+      },
+      {
+        "key": { "en": "Stabilization Time", "mn": "Тогтворжих хугацаа", "ja": "安定所要時間" },
+        "value": { "en": "≤ 2.5 seconds", "mn": "≤ 2.5 секунд", "ja": "約2.5秒以下" }
+      }
+    ],
+    "features": [
+      {
+        "en": "Three-door glass draft shield blocks ambient air turbulence",
+        "mn": "Агаарын урсгалаас хамгаалах 3 хаалгатай шилэн бүхээг",
+        "ja": "気流の影響を防ぐ3方向開閉式大型ガラス風防"
+      },
+      {
+        "en": "Built-in motorized internal calibration with scheduled auto-adjust",
+        "mn": "Моторжуулсан дотоод калибровкийн автомат систем",
+        "ja": "時刻・温度変化に応じた自動内部校正機構"
+      },
+      {
+        "en": "RS232 interface for direct printer or PC laboratory LIMS logging",
+        "mn": "LIMS систем болон хэвлэгчид холбогдох RS232 порт",
+        "ja": "PCやプリンタに直結できるRS-232C通信機能"
+      }
+    ],
+    "instructionSlug": "omniweigh-220-manual",
+    "manualFileSize": "3.3 MB",
+    "pdfManualUrl": "/docs/manual-omniweigh-220.pdf",
+    "tags": ["Balance", "Analytical", "Chemistry", "Precision"]
+  }
+]

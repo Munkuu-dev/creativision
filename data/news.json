@@ -1,0 +1,218 @@
+[
+  {
+    "id": "news-001",
+    "slug": "national-university-lab-modernization",
+    "title": {
+      "en": "EduLab Partners with National University to Modernize 12 STEM Laboratories",
+      "mn": "EduLab Компани Их Сургуулийн 12 STEM Лабораторийг Шинэчлэх Төслийг Хэрэгжүүлж Эхэллээ",
+      "ja": "EduLab、国立大学と提携し12のSTEM教育・先端物理ラボの設備刷新に着手"
+    },
+    "excerpt": {
+      "en": "A milestone cooperation providing over 200 high-precision optical, analytical, and mechanics systems to enhance undergraduate research in natural sciences.",
+      "mn": "Байгалийн ухааны сургалт, эрдэм шинжилгээний чанарыг ахиулахаар 200 гаруй нэр төрлийн өндөр нарийвчлалт төхөөрөмж нийлүүлж буй түүхэн төсөл.",
+      "ja": "基礎科学教育の質的向上を目指し、光学・分析・力学分野の最新測定装置200台以上を導入する大型プロジェクトが始動。"
+    },
+    "body": {
+      "lead": {
+        "en": "In a major advancement for scientific infrastructure, EduLab Technologies has officially signed a five-year modernization agreement with national higher education faculties to equip undergraduate and postgraduate natural science laboratories.",
+        "mn": "Шинжлэх ухааны боловсролын дэд бүтцийг хөгжүүлэх хүрээнд EduLab Technologies компани их сургуулиудтай 5 жилийн хугацаатай лаборатори шинэчлэлийн гэрээ байгуулж, байгалийн ухааны судалгааны орчныг олон улсын жишигт нийцүүлэхээр боллоо.",
+        "ja": "理工系人材の育成強化に向けて、EduLab Technologiesは国内の大学理学部と5年間の包括的ラボ刷新協定を締結し、学部生および大学院生向けの実験環境を最新化することを発表しました。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Bridging Theory with Practical Experimentation",
+            "mn": "Онол ба Бодит Туршилтын Холбоос",
+            "ja": "理論と実験をつなぐ最先端環境の実現"
+          },
+          "paragraphs": [
+            {
+              "en": "The newly upgraded laboratories include dedicated suites for advanced optics, UV-Vis spectrophotometry, atomic and quantum mechanics setups, and analytical biotechnology stations. Each workspace is outfitted with calibrated instruments and digital sensor acquisition systems.",
+              "mn": "Шинэчлэгдсэн лабораторид орчин үеийн оптик, хэт ягаан ба үзэгдэх гэрлийн спектрофотометр, атомын физикийн туршилтууд болон биотехнологийн шинжилгээний тусгай ажлын байрууд багтаж байна.",
+              "ja": "新設された実験室には、精密光学系、UV-Vis分光光度計、原子・量子物理実験装置、生化学分析ステーションが完備され、リアルタイムでのデータ取得と高度な解析が可能となります。"
+            },
+            {
+              "en": "According to the faculty dean, students previously relied on simulated computer demonstrations. With the new equipment in place, every student will independently conduct physical measurements and calibrate analytical apparatus according to ISO guidelines.",
+              "mn": "Тус сургуулийн удирдлагын зүгээс урьд нь оюутнууд компьютер дээр загварчлал хардаг байсан бол одоо оюутан бүр бие даан бодит хэмжилт хийж, ISO стандартын дагуу төхөөрөмж тохируулах боломжтой болсныг онцоллоо.",
+              "ja": "従来はシミュレーション中心だった実習から、すべての学生が自ら実機を操作・校正し、国際標準に準拠した本格的な計測技術を修得できる体制が整いました。"
+            }
+          ],
+          "quote": {
+            "en": "\"Our mission is to ensure every future engineer and scientist learns on instruments that mirror international research standards.\"",
+            "mn": "\"Ирээдүйн инженер, эрдэмтэн бүр олон улсын стандартад нийцсэн жинхэнэ төхөөрөмж дээр дадлагажих боломжийг бид бүрдүүлж байна.\"",
+            "ja": "「次世代のエンジニアや研究者が、世界標準の実験機器に触れ、実践力を身につけられる環境づくりに貢献してまいります。」"
+          }
+        },
+        {
+          "heading": {
+            "en": "Comprehensive Bilingual Training & Manual Localization",
+            "mn": "Хос Хэл Дээрх Сургалт ба Гарын Авлагын Нутагшуулалт",
+            "ja": "多言語マニュアルと充実の教員研修"
+          },
+          "paragraphs": [
+            {
+              "en": "Beyond hardware delivery, EduLab engineers have conducted extensive hands-on masterclasses for 45 university laboratory instructors, accompanied by full Mongolian and English instructional handbooks and laboratory safety protocols.",
+              "mn": "Төхөөрөмж нийлүүлэхээс гадна EduLab-ийн инженерийн баг 45 багш, судлаачдад зориулсан практик сургалтыг зохион байгуулж, монгол болон англи хэл дээрх ашиглалтын дэлгэрэнгүй гарын авлага, аюулгүй ажиллагааны дүрмүүдийг хүлээлгэн өглөө.",
+              "ja": "機器の納入にとどまらず、45名の大学教員・技術員を対象にした実践的マスタークラスを実施。モンゴル語・英語対応の取扱説明書と実験ガイドも完備しました。"
+            }
+          ]
+        }
+      ]
+    },
+    "coverImage": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80",
+    "category": "education",
+    "categoryName": { "en": "Education & STEM", "mn": "Боловсрол & STEM", "ja": "教育・STEM" },
+    "publishedAt": "2026-03-02",
+    "author": {
+      "name": { "en": "Dr. B. Ganbat", "mn": "Д-р Б. Ганбат", "ja": "B. ガンバト博士" },
+      "role": { "en": "Chief Scientific Officer", "mn": "Эрдэм шинжилгээ хариуцсан захирал", "ja": "最高科学責任者" },
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "readTime": { "en": "4 min read", "mn": "4 мин унших", "ja": "4分で読める" },
+    "tags": ["Partnership", "University", "STEM", "Modernization"]
+  },
+  {
+    "id": "news-002",
+    "slug": "spectrovis-721g-product-launch",
+    "title": {
+      "en": "Next-Generation SpectroVis-721G Visible Spectrophotometer Officially Released",
+      "mn": "Дараа Үеийн SpectroVis-721G Спектрофотометр Албан Ёсоор Зах Зээлд Гарав",
+      "ja": "次世代分光光度計「SpectroVis-721G」正式発表のお知らせ"
+    },
+    "excerpt": {
+      "en": "Featuring an upgraded 1200 lines/mm holographic optical grating, USB-C PC connectivity, and sub-0.001A drift stability.",
+      "mn": "1200 шугам/мм голографик сараалж, USB-C холболт, өндөр тогтворжилттой шинэ загварыг танилцууллаа.",
+      "ja": "改良型ホログラフィック回折格子、USB-C接続、低ドリフト高安定性を実現した新モデルを発売。"
+    },
+    "body": {
+      "lead": {
+        "en": "EduLab Technologies is proud to announce the commercial release of the SpectroVis-721G, the latest iteration of its flagship visible spectrophotometer engineered specifically for educational and commercial chemical assay laboratories.",
+        "mn": "EduLab Technologies компани сургалт болон үйлдвэрлэлийн химийн лабораторид зориулсан шилдэг бүтээгдэхүүн болох SpectroVis-721G тоон спектрофотометрийн шинэчилсэн хувилбарыг албан ёсоор зах зээлд нийлүүлж эхэллээ.",
+        "ja": "教育および品質検査現場に向けて、ロングセラー可視分光光度計を大幅に刷新した「SpectroVis-721G」の販売を開始いたしました。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Enhanced Optical Purity & Minimal Stray Light",
+            "mn": "Оптик Цэвэршилт ба Бага Сарнилт",
+            "ja": "光学性能の向上と低迷光の実現"
+          },
+          "paragraphs": [
+            {
+              "en": "At the core of the SpectroVis-721G lies a newly patented holographic diffraction system that reduces stray light down to less than 0.15%T at 360nm. This dramatic enhancement allows researchers to achieve linearity up to 3.0 Absorbance units with remarkable precision.",
+              "mn": "Шинэ төхөөрөмжийн зүрхэнд 360нм дээр сарнисан гэрлийн алдагдлыг 0.15%T-ээс бага болгон бууруулсан голографик сараалж байрлаж байна. Энэ нь 3.0A хүртэлх өндөр шингээлтийн мужид шугаман хамаарлыг алдахгүй хэмжих боломж олгодог.",
+              "ja": "新設計のホログラフィック回折格子により、360nmにおける迷光を0.15%T以下に抑制。3.0Aの高吸光度域においても優れた直線性を発揮します。"
+            }
+          ]
+        }
+      ]
+    },
+    "coverImage": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "category": "product",
+    "categoryName": { "en": "Product Launch", "mn": "Шинэ Бүтээгдэхүүн", "ja": "新製品" },
+    "publishedAt": "2026-02-18",
+    "author": {
+      "name": { "en": "Eng. M. Enkhjin", "mn": "Инженер М. Энхжин", "ja": "M. エンクジン技師" },
+      "role": { "en": "Product Development Lead", "mn": "Бүтээгдэхүүн хөгжүүлэлтийн ахлах", "ja": "製品開発マネージャー" },
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    },
+    "readTime": { "en": "3 min read", "mn": "3 мин унших", "ja": "3分で読める" },
+    "tags": ["Launch", "Spectrophotometer", "Hardware", "Chemistry"]
+  },
+  {
+    "id": "news-003",
+    "slug": "annual-stem-physics-teacher-workshop-2026",
+    "title": {
+      "en": "Annual STEM Physics & Robotics Educator Summit Concludes with Record Turnout",
+      "mn": "STEM Физик ба Робот Сургалтын Багш Нарын Чуулга Уулзалт Амжилттай Өндөрлөлөө",
+      "ja": "第5回 STEM物理・ロボティクス指導者サミットが盛況のうちに閉幕"
+    },
+    "excerpt": {
+      "en": "Over 180 educators from 15 aimags joined hands-on training sessions with linear air tracks, digital photogate sensors, and robotics modules.",
+      "mn": "15 аймгийн 180 гаруй багш нар агаарын дэржин зам, тоон фотоүүр, роботын сургалтын төхөөрөмж дээр бодит дадлага хийлээ.",
+      "ja": "全国から180名を超える理科教員が集い、エアトラックやセンサロガーを活用した新しい実験指導法を体験。"
+    },
+    "body": {
+      "lead": {
+        "en": "The 2026 STEM Physics Educator Summit brought together 180 secondary and high school science educators for three intensive days of experimental methodology, sensor calibration workshops, and interactive curriculum design.",
+        "mn": "2026 оны STEM багш нарын чуулганд 15 аймгийн 180 гаруй ерөнхий боловсролын сургуулийн физик, байгалийн ухааны багш нар оролцож, туршилт хийх шинэ арга барил, мэдрэгчийн калибровк, сонирхолтой хөтөлбөрүүдтэй танилцлаа.",
+        "ja": "3日間にわたり開催された指導者サミットでは、最新のセンサ技術を取り入れた実験カリキュラムや、生徒の探究心を刺激するアクティブラーニングの手法について活発な意見交換が行われました。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Empowering Rural Classrooms with Digital Sensor Technology",
+            "mn": "Орон Нутгийн Сургуулиудад Тоон Технологи Түгээх нь",
+            "ja": "地域校へのデジタルセンサ技術の普及"
+          },
+          "paragraphs": [
+            {
+              "en": "Participants conducted live trials on kinematics air tracks, electrostatic high-voltage generators, and programmable sensor platforms. Feedback from attendees highlighted the immense value of native-language laboratory guides and ready-to-run student worksheets.",
+              "mn": "Оролцогч багш нар агаарын зам дээрх хурдатгалын хэмжилт, өндөр хүчдэлийн статик генератор, програмчлагддаг мэдрэгчийн тавцан дээр бие даан туршилтууд гүйцэтгэлээ. Монгол хэл дээрх гарын авлага нь сурагчдад ойлгомжтой, үр дүнтэй болохыг багш нар сайшаалаа.",
+              "ja": "受講者は力学台車や静電起電機、マイコン連動センサを実際に操作。母国語による丁寧な実験手引書があることで、学校現場での導入が格段にスムーズになると高い評価を得ました。"
+            }
+          ]
+        }
+      ]
+    },
+    "coverImage": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80",
+    "category": "event",
+    "categoryName": { "en": "Workshops & Events", "mn": "Сургалт & Үйл явдал", "ja": "イベント・研修" },
+    "publishedAt": "2026-01-28",
+    "author": {
+      "name": { "en": "S. Solongo", "mn": "С. Солонго", "ja": "S. ソロンゴ" },
+      "role": { "en": "STEM Education Outreach Coordinator", "mn": "STEM Боловсролын зохицуулагч", "ja": "教育普及コーディネーター" },
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80"
+    },
+    "readTime": { "en": "5 min read", "mn": "5 мин унших", "ja": "5分で読める" },
+    "tags": ["Workshop", "Teachers", "Physics", "Summit"]
+  },
+  {
+    "id": "news-004",
+    "slug": "iso-9001-recertification-laboratory-standards",
+    "title": {
+      "en": "EduLab Successfully Renews ISO 9001:2015 International Quality Certification",
+      "mn": "EduLab Олон Улсын ISO 9001:2015 Чанарын Менежментийн Гэрчилгээгээ Амжилттай Шинэчиллээ",
+      "ja": "国際品質規格 ISO 9001:2015 の更新審査に合格"
+    },
+    "excerpt": {
+      "en": "Affirming our unwavering commitment to precision calibration, device safety verification, and reliable technical customer service.",
+      "mn": "Төхөөрөмжийн нарийвчлалт тохируулга, аюулгүй ажиллагаа, техникийн найдвартай үйлчилгээг олон улсад дахин баталгаажууллаа.",
+      "ja": "理化学機器の校正精度、安全基準への適合、万全のアフターサポート体制が国際的に再認定。"
+    },
+    "body": {
+      "lead": {
+        "en": "Following a comprehensive independent audit of our technical calibration facilities, warehouse logistics, and customer support processes, EduLab Technologies has been recertified under ISO 9001:2015 standards.",
+        "mn": "Манай инженерийн калибровкийн төв, агуулахын ложистик, хэрэглэгчийн үйлчилгээний үйл ажиллагаанд хийсэн олон улсын хөндлөнгийн аудитын шалгалтаар ISO 9001:2015 гэрчилгээгээ дахин амжилттай баталгаажууллаа.",
+        "ja": "機器校正ラボ、品質管理部門、カスタマーサポートを対象とする厳格な外部監査を経て、ISO 9001:2015品質マネジメント規格の更新を完了しました。"
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Zero Tolerance for Measurement Deviation",
+            "mn": "Хэмжилтийн Алдааг Тэглэх Зарчим",
+            "ja": "測定誤差ゼロへの飽くなき追求"
+          },
+          "paragraphs": [
+            {
+              "en": "Every analytical balance, spectrophotometer, and optical microscope supplied by EduLab undergoes rigorous bench testing before dispatch, accompanied by a serialized inspection certificate.",
+              "mn": "EduLab-аас нийлүүлэгдэж буй аналитик жин, спектрофотометр, микроскоп бүр хэрэглэгчид очихоос өмнө 100% сорилт шалгалтад хамрагдаж, серийн дугаар бүхий баталгаажуулалтын хуудастай гардаг.",
+              "ja": "出荷されるすべての天秤、分光光度計、顕微鏡は、熟練の技術員により事前全数検査が行われ、シリアルナンバー入り校正証明書が発行されます。"
+            }
+          ]
+        }
+      ]
+    },
+    "coverImage": "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=1200&q=80",
+    "category": "research",
+    "categoryName": { "en": "Quality & Standards", "mn": "Чанар & Стандарт", "ja": "品質・規格" },
+    "publishedAt": "2026-01-12",
+    "author": {
+      "name": { "en": "T. Bat-Erdene", "mn": "Т. Бат-Эрдэнэ", "ja": "T. バトエルデネ" },
+      "role": { "en": "Quality Assurance Director", "mn": "Чанарын хяналтын захирал", "ja": "品質保証部長" },
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+    },
+    "readTime": { "en": "3 min read", "mn": "3 мин унших", "ja": "3分で読める" },
+    "tags": ["ISO9001", "Quality", "Certification", "Standards"]
+  }
+]
