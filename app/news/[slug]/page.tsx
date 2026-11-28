@@ -4,17 +4,17 @@ import React from "react";
 import Link from "next/link";
 import { useParams, notFound } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { ShareButtons } from "@/components/news/ShareButtons";
 import { NewsCard } from "@/components/news/NewsCard";
 import { ClockIcon, ChevronLeftIcon, ArrowRightIcon } from "@/components/ui/Icons";
-import newsData from "@/data/news.json";
-import { NewsArticle } from "@/lib/types";
 
 export default function NewsDetailPage() {
   const { slug } = useParams() as { slug: string };
   const { t, getLocalized } = useLanguage();
+  const { news: newsData } = useContent();
 
-  const allNews = newsData as NewsArticle[];
+  const allNews = newsData;
   const currentIndex = allNews.findIndex((n) => n.slug === slug);
 
   if (currentIndex === -1) {
@@ -95,12 +95,14 @@ export default function NewsDetailPage() {
           {/* Content Sections */}
           {article.body.sections.map((section, sIdx) => (
             <div key={sIdx} className="space-y-4">
-              <h2 className="text-lg sm:text-xl font-bold text-slate-900">
-                {getLocalized(section.heading)}
-              </h2>
+              {getLocalized(section.heading) && (
+                <h2 className="text-lg sm:text-xl font-bold text-slate-900">
+                  {getLocalized(section.heading)}
+                </h2>
+              )}
 
               {section.paragraphs.map((p, pIdx) => (
-                <p key={pIdx} className="text-sm sm:text-base text-slate-700 leading-relaxed text-justify">
+                <p key={pIdx} className="text-sm sm:text-base text-slate-700 leading-relaxed text-justify whitespace-pre-line">
                   {getLocalized(p)}
                 </p>
               ))}

@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { AppShell } from "@/components/layout/AppShell";
+import { getAllDevices, getAllNews } from "@/lib/services/content.service";
+
+// Admin saves revalidate immediately; this also picks up edits made directly in the database.
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: "creatiVision | Educational & Laboratory Instruments",
@@ -27,15 +31,20 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  // Seed data from /data merged with content created in the admin panel.
+  const [devices, news] = await Promise.all([getAllDevices(), getAllNews()]);
+
   return (
     <html lang="en" className="h-full scroll-smooth">
       <body className="min-h-full flex flex-col font-sans bg-slate-50 text-slate-900 antialiased selection:bg-sky-500 selection:text-white">
-        <AppShell>{children}</AppShell>
+        <AppShell devices={devices} news={news}>
+          {children}
+        </AppShell>
       </body>
     </html>
   );

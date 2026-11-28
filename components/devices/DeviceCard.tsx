@@ -7,13 +7,37 @@ import { useLanguage } from "@/context/LanguageContext";
 import { ArrowRightIcon, FileTextIcon, ShieldCheckIcon } from "@/components/ui/Icons";
 import { QuoteRequestModal } from "./QuoteRequestModal";
 
-export function DeviceCard({ device }: { device: Device }) {
+interface DeviceCardProps {
+  device: Device;
+  /** When onToggleSelect is passed, a checkbox is shown to pick this device for a quote. */
+  selected?: boolean;
+  onToggleSelect?: (id: string) => void;
+}
+
+export function DeviceCard({ device, selected = false, onToggleSelect }: DeviceCardProps) {
   const { t, getLocalized } = useLanguage();
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
 
   return (
     <>
-      <div className="group flex flex-col rounded-2xl border border-slate-200/90 bg-white shadow-sm hover:shadow-xl hover:border-sky-300 transition-all duration-300 overflow-hidden">
+      <div
+        className={`group relative flex flex-col rounded-2xl border bg-white shadow-sm hover:shadow-xl hover:border-sky-300 transition-all duration-300 overflow-hidden ${
+          selected ? "border-sky-500 ring-2 ring-sky-200" : "border-slate-200/90"
+        }`}
+      >
+        {onToggleSelect && (
+          <label
+            className="absolute top-3 right-3 z-10 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/95 border border-slate-200 shadow-sm cursor-pointer text-[11px] font-semibold text-slate-700"
+          >
+            <input
+              type="checkbox"
+              checked={selected}
+              onChange={() => onToggleSelect(device.id)}
+              className="accent-sky-600 w-4 h-4"
+            />
+            {t("devices.select")}
+          </label>
+        )}
         {/* Top Image Frame */}
         <Link href={`/devices/${device.slug}`} className="relative aspect-4/3 w-full overflow-hidden bg-slate-100 block">
           <img
@@ -28,11 +52,13 @@ export function DeviceCard({ device }: { device: Device }) {
             </span>
           </div>
 
-          <div className="absolute bottom-2 left-3">
-            <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-slate-900/80 text-white backdrop-blur-sm">
-              {device.modelNumber}
-            </span>
-          </div>
+          {device.modelNumber && (
+            <div className="absolute bottom-2 left-3">
+              <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-slate-900/80 text-white backdrop-blur-sm">
+                {device.modelNumber}
+              </span>
+            </div>
+          )}
         </Link>
 
         {/* Content Body */}

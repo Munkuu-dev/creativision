@@ -3,15 +3,15 @@
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
 import { ArrowRightIcon } from "@/components/ui/Icons";
-import devicesData from "@/data/devices.json";
-import { Device } from "@/lib/types";
 
 export function FeaturedDevices() {
   const { t } = useLanguage();
+  const { devices: devicesData } = useContent();
 
-  const featuredList = (devicesData as Device[]).filter((d) => d.featured).slice(0, 6);
+  const featuredList = devicesData.filter((d) => d.featured).slice(0, 6);
 
   return (
     <section className="py-20 bg-slate-50">

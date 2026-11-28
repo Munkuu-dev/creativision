@@ -2,19 +2,24 @@
 
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
+import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
 import { SearchIcon, FilterIcon, AlertCircleIcon } from "@/components/ui/Icons";
-import devicesData from "@/data/devices.json";
-import { Device } from "@/lib/types";
 
 export default function DevicesPage() {
   const { t, getLocalized } = useLanguage();
+  const { devices: devicesData } = useContent();
 
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [selectedSubject, setSelectedSubject] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [sortBy, setSortBy] = useState<"newest" | "nameAsc" | "nameDesc">("newest");
   const [visibleCount, setVisibleCount] = useState<number>(6);
+  const [pickedIds, setPickedIds] = useState<string[]>([]);
+  const [quoteOpen, setQuoteOpen] = useState(false);
+  const togglePick = (id: string) =>
+    setPickedIds((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]));
 
   // Categories list
   const categories = [
@@ -36,7 +41,7 @@ export default function DevicesPage() {
 
   // Filter and sort devices
   const filteredDevices = useMemo(() => {
-    return (devicesData as Device[])
+    return devicesData
       .filter((device) => {
         // Category filter
         if (selectedCategory !== "all" && device.category !== selectedCategory) {
@@ -206,7 +211,12 @@ export default function DevicesPage() {
         {displayedDevices.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {displayedDevices.map((device) => (
-              <DeviceCard key={device.id} device={device} />
+              <DeviceCard
+                key={device.id}
+                device={device}
+                selected={pickedIds.includes(device.id)}
+                onToggleSelect={togglePick}
+              />
             ))}
           </div>
         ) : (
@@ -239,6 +249,37 @@ export default function DevicesPage() {
           </div>
         )}
       </div>
+
+      {pickedIds.length > 0 && (
+        <div className="fixed bottom-4 inset-x-4 z-40 mx-auto max-w-xl flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-slate-900 text-white shadow-2xl">
+          <span className="text-sm font-semibold">
+            {t("devices.select")}: {pickedIds.length}
+          </span>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setPickedIds([])}
+              className="px-3 py-1.5 text-xs font-semibold text-slate-300 hover:text-white"
+            >
+              {t("devices.clearSelection")}
+            </button>
+            <button
+              type="button"
+              onClick={() => setQuoteOpen(true)}
+              className="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold"
+            >
+              {t("devices.quoteSelected")}
+            </button>
+          </div>
+        </div>
+      )}
+
+      <QuoteRequestModal
+        isOpen={quoteOpen}
+        onClose={() => setQuoteOpen(false)}
+        initialSelectedIds={pickedIds}
+        onSuccess={() => setPickedIds([])}
+      />
     </div>
   );
 }

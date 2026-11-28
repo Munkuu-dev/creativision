@@ -2,13 +2,13 @@
 
 import React, { useState, useMemo } from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { NewsCard } from "@/components/news/NewsCard";
 import { SearchIcon } from "@/components/ui/Icons";
-import newsData from "@/data/news.json";
-import { NewsArticle } from "@/lib/types";
 
 export default function NewsListPage() {
   const { t, getLocalized } = useLanguage();
+  const { news: newsData } = useContent();
 
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
@@ -23,7 +23,7 @@ export default function NewsListPage() {
   ];
 
   const filteredNews = useMemo(() => {
-    return (newsData as NewsArticle[]).filter((article) => {
+    return newsData.filter((article) => {
       if (selectedCategory !== "all" && article.category !== selectedCategory) {
         return false;
       }

@@ -37,7 +37,7 @@ export function HomeCta() {
               </Link>
 
               <a
-                href={`tel:${companyData.contact.phone}`}
+                href={`tel:${companyData.contact.phone.replace(/\s/g, "")}`}
                 className="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-sky-900/40 hover:bg-sky-900/60 text-white font-semibold text-sm border border-white/20 backdrop-blur-sm transition-all"
               >
                 <PhoneIcon size={16} />

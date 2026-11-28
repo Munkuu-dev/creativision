@@ -29,6 +29,7 @@ export interface Device {
   instructionSlug?: string;
   manualFileSize?: string;
   pdfManualUrl?: string;
+  videoUrl?: string;
   tags: string[];
 }
 
@@ -101,4 +102,67 @@ export interface Partner {
   name: string;
   type: LocalizedString;
   logo: string;
+}
+
+// ---------------------------------------------------------------------------
+// Admin-managed content (stored server-side in /storage, see lib/services)
+// "name" / "description" etc. without a suffix hold the Mongolian text.
+// ---------------------------------------------------------------------------
+
+/** Rich catalogue data that the admin form does not edit (imported from the original static devices). */
+export interface ProductExtra {
+  modelNumber?: string;
+  shortDescription?: LocalizedString;
+  images?: string[];
+  specs?: SpecificationItem[];
+  features?: LocalizedString[];
+  tags?: string[];
+  featured?: boolean;
+}
+
+export interface AdminProduct {
+  id: string;
+  slug: string;
+  name: string;
+  name_en: string;
+  name_jp: string;
+  description: string;
+  description_en: string;
+  description_jp: string;
+  category: Device["category"];
+  subject: Device["subject"];
+  image: string;
+  manualPdf?: string;
+  videoUrl?: string;
+  extra?: ProductExtra;
+  createdAt: string;
+  updatedAt: string;
+}
+
+/** Rich article data that the admin form does not edit (imported from the original static news). */
+export interface NewsExtra {
+  body?: NewsArticle["body"];
+  author?: NewsArticle["author"];
+  readTime?: LocalizedString;
+  tags?: string[];
+}
+
+export interface AdminNews {
+  id: string;
+  slug: string;
+  title: string;
+  title_en: string;
+  title_jp: string;
+  summary: string;
+  summary_en: string;
+  summary_jp: string;
+  content: string;
+  content_en: string;
+  content_jp: string;
+  category: NewsArticle["category"];
+  image: string;
+  publishedAt: string;
+  extra?: NewsExtra;
+  createdAt: string;
+  updatedAt: string;
 }

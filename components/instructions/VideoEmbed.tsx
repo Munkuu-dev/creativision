@@ -2,14 +2,24 @@
 
 import React, { useState } from "react";
 import { PlayIcon } from "@/components/ui/Icons";
+import { youTubeEmbedUrl, youTubeThumbnail } from "@/lib/youtube";
 
 interface VideoEmbedProps {
   videoUrl?: string;
   videoTitle?: string;
+  /** Show the "HD 1080p • subtitles / duration" footer line. */
+  showMeta?: boolean;
 }
 
-export function VideoEmbed({ videoUrl, videoTitle }: VideoEmbedProps) {
+const FALLBACK_POSTER =
+  "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80";
+
+export function VideoEmbed({ videoUrl, videoTitle, showMeta = true }: VideoEmbedProps) {
   const [isPlaying, setIsPlaying] = useState(false);
+
+  const embedUrl = videoUrl ? youTubeEmbedUrl(videoUrl, true) : null;
+  if (!embedUrl) return null;
+  const poster = (videoUrl && youTubeThumbnail(videoUrl)) || FALLBACK_POSTER;
 
   return (
     <div id="video" className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-3">
@@ -23,7 +33,7 @@ export function VideoEmbed({ videoUrl, videoTitle }: VideoEmbedProps) {
       <div className="relative aspect-video w-full rounded-xl overflow-hidden bg-slate-900 flex items-center justify-center group shadow-inner">
         {isPlaying ? (
           <iframe
-            src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1"
+            src={embedUrl}
             title={videoTitle || "Laboratory Demonstration"}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
@@ -33,8 +43,7 @@ export function VideoEmbed({ videoUrl, videoTitle }: VideoEmbedProps) {
           <div
             className="absolute inset-0 cursor-pointer flex flex-col items-center justify-center bg-cover bg-center transition-transform"
             style={{
-              backgroundImage:
-                "linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80')",
+              backgroundImage: `linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.7)), url('${poster}')`,
             }}
             onClick={() => setIsPlaying(true)}
           >
@@ -47,10 +56,12 @@ export function VideoEmbed({ videoUrl, videoTitle }: VideoEmbedProps) {
           </div>
         )}
       </div>
-      <div className="text-[11px] text-slate-600 flex items-center justify-between">
-        <span>HD 1080p • Includes English & Mongolian Subtitles</span>
-        <span className="font-mono">Duration: 06:45</span>
-      </div>
+      {showMeta && (
+        <div className="text-[11px] text-slate-600 flex items-center justify-between">
+          <span>HD 1080p • Includes English & Mongolian Subtitles</span>
+          <span className="font-mono">Duration: 06:45</span>
+        </div>
+      )}
     </div>
   );
 }

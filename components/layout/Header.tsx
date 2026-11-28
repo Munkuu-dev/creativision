@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import {
   MenuIcon,
@@ -15,12 +16,11 @@ import {
   FileTextIcon,
   SparklesIcon,
 } from "@/components/ui/Icons";
-import devicesData from "@/data/devices.json";
 import instructionsData from "@/data/instructions.json";
-import newsData from "@/data/news.json";
 
 export function Header() {
   const { t, getLocalized } = useLanguage();
+  const { devices: devicesData, news: newsData } = useContent();
   const pathname = usePathname();
   const router = useRouter();
 
@@ -60,7 +60,6 @@ export function Header() {
     { href: "/devices", label: t("nav.devices") },
     { href: "/instructions", label: t("nav.instructions") },
     { href: "/news", label: t("nav.news") },
-    { href: "/about", label: t("nav.about") },
     { href: "/contact", label: t("nav.contact") },
   ];
 

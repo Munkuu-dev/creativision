@@ -1,0 +1,123 @@
+"use client";
+
+import React from "react";
+import { useLanguage } from "@/context/LanguageContext";
+import companyData from "@/data/company.json";
+
+const services = [
+  {
+    title: { en: "Laboratory Equipment Supply", mn: "Лабораторийн тоног төхөөрөмж нийлүүлэлт", ja: "理化学機器の供給" },
+    text: {
+      en: "Certified optical, analytical and physical instruments for schools, universities and research labs.",
+      mn: "Сургууль, их дээд сургууль, судалгааны лабораторид зориулсан баталгаажсан оптик, аналитик, физикийн төхөөрөмж.",
+      ja: "学校・大学・研究機関向けの認証済み光学・分析・物理機器。",
+    },
+  },
+  {
+    title: { en: "Calibration & Metrology", mn: "Калибровк ба хэмжил зүй", ja: "校正・計量" },
+    text: {
+      en: "Every instrument is bench-tested in our Ulaanbaatar metrology lab before delivery.",
+      mn: "Бүх төхөөрөмж хүргэхээс өмнө манай Улаанбаатар дахь лабораторид шалгагдаж калибровк хийгдэнэ.",
+      ja: "出荷前にウランバートルの計量ラボで全機器を検査・校正します。",
+    },
+  },
+  {
+    title: { en: "On-site Installation & Training", mn: "Угсралт ба багшийн сургалт", ja: "現地設置・教員研修" },
+    text: {
+      en: "Our engineers install your equipment and train faculty members on site.",
+      mn: "Манай инженерүүд газар дээр нь угсралт хийж, багш нарт сургалт явуулна.",
+      ja: "技術スタッフが現地で設置し、教員向け講習を実施します。",
+    },
+  },
+  {
+    title: { en: "Manuals & Curriculum", mn: "Гарын авлага ба хөтөлбөр", ja: "マニュアル・カリキュラム" },
+    text: {
+      en: "Mongolian and English manuals, plus tailored laboratory curriculum modules.",
+      mn: "Монгол, англи хэл дээрх гарын авлага болон захиалгат лабораторийн хөтөлбөр.",
+      ja: "モンゴル語・英語マニュアルと学校別の実験カリキュラム。",
+    },
+  },
+];
+
+export default function ContactPage() {
+  const { t, getLocalized } = useLanguage();
+  const c = companyData.contact;
+
+  return (
+    <div className="bg-slate-50">
+      {/* Header */}
+      <section className="bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            {t("contact.title")}
+          </h1>
+          <p className="mt-3 text-slate-600 max-w-2xl">{t("about.subtitle")}</p>
+        </div>
+      </section>
+
+      {/* Mission & Vision */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-6 md:grid-cols-2">
+        <div className="rounded-2xl bg-white border border-slate-200 p-6">
+          <h2 className="font-bold text-slate-900 mb-2">{t("about.missionTitle")}</h2>
+          <p className="text-sm text-slate-600 leading-relaxed">{t("about.missionText")}</p>
+        </div>
+        <div className="rounded-2xl bg-white border border-slate-200 p-6">
+          <h2 className="font-bold text-slate-900 mb-2">{t("about.visionTitle")}</h2>
+          <p className="text-sm text-slate-600 leading-relaxed">{t("about.visionText")}</p>
+        </div>
+      </section>
+
+      {/* Our operations */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+        <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
+          {getLocalized({ en: "What We Do", mn: "Бидний үйл ажиллагаа", ja: "事業内容" })}
+        </h2>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {services.map((s) => (
+            <div key={s.title.en} className="rounded-2xl bg-white border border-slate-200 p-5">
+              <h3 className="font-bold text-slate-900 text-sm mb-2">{getLocalized(s.title)}</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">{getLocalized(s.text)}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Contact details */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+        <div className="rounded-2xl bg-slate-900 text-white p-8 grid gap-8 md:grid-cols-3">
+          <div>
+            <h3 className="font-bold mb-2">{t("contact.addressTitle")}</h3>
+            <p className="text-sm text-slate-300">{getLocalized(companyData.headquarters.address)}</p>
+          </div>
+          <div>
+            <h3 className="font-bold mb-2">{t("footer.contactInfo")}</h3>
+            <p className="text-sm text-slate-300">
+              <a href={`tel:${c.phone.replace(/\s/g, "")}`} className="hover:text-white">{c.phone}</a>
+              <br />
+              <a href={`tel:${c.altPhone.replace(/\s/g, "")}`} className="hover:text-white">{c.altPhone}</a>
+              <br />
+              <a href={`mailto:${c.email}`} className="hover:text-white">{c.email}</a>
+            </p>
+          </div>
+          <div>
+            <h3 className="font-bold mb-2">{t("contact.hoursTitle")}</h3>
+            <p className="text-sm text-slate-300">{t("contact.hoursValue")}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section id="faq" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <h2 className="text-2xl font-extrabold text-slate-900 mb-6">{t("contact.faqTitle")}</h2>
+        <div className="space-y-4">
+          {companyData.faqs.map((f) => (
+            <div key={f.question.en} className="rounded-2xl bg-white border border-slate-200 p-5">
+              <h3 className="font-bold text-slate-900 text-sm">{getLocalized(f.question)}</h3>
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">{getLocalized(f.answer)}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}

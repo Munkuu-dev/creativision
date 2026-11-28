@@ -4,10 +4,12 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useParams, notFound } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { DeviceGallery } from "@/components/devices/DeviceGallery";
 import { DeviceSpecsTable } from "@/components/devices/DeviceSpecsTable";
 import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
 import { DeviceCard } from "@/components/devices/DeviceCard";
+import { VideoEmbed } from "@/components/instructions/VideoEmbed";
 import {
   FileTextIcon,
   DownloadIcon,
@@ -17,24 +19,29 @@ import {
   ArrowRightIcon,
   MailIcon,
 } from "@/components/ui/Icons";
-import devicesData from "@/data/devices.json";
-import { Device } from "@/lib/types";
 
 export default function DeviceDetailPage() {
   const { slug } = useParams() as { slug: string };
   const { t, getLocalized } = useLanguage();
+  const { devices: devicesData } = useContent();
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
 
-  const device = (devicesData as Device[]).find((d) => d.slug === slug);
+  const device = devicesData.find((d) => d.slug === slug);
 
   if (!device) {
     notFound();
   }
 
   // Related products based on category or subject
-  const relatedDevices = (devicesData as Device[])
+  const relatedDevices = devicesData
     .filter((d) => d.slug !== device.slug && (d.category === device.category || d.subject === device.subject))
     .slice(0, 3);
+
+  // Manuals uploaded through the admin panel are real files; the seed data's
+  // /docs/*.pdf paths don't exist, so those keep the generated placeholder.
+  const uploadedManualUrl = device.pdfManualUrl?.startsWith("/uploads/")
+    ? device.pdfManualUrl
+    : undefined;
 
   const handleDownloadManual = () => {
     // Generate clean downloadable file data or download link
@@ -88,9 +95,11 @@ export default function DeviceDetailPage() {
                 <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700">
                   {getLocalized(device.subjectName)}
                 </span>
-                <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-slate-900 text-white">
-                  {device.modelNumber}
-                </span>
+                {device.modelNumber && (
+                  <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-slate-900 text-white">
+                    {device.modelNumber}
+                  </span>
+                )}
               </div>
 
               {/* Product Title */}
@@ -151,14 +160,26 @@ export default function DeviceDetailPage() {
                 )}
 
                 {/* Download PDF button */}
-                <button
-                  type="button"
-                  onClick={handleDownloadManual}
-                  className="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-2 text-center"
-                >
-                  <DownloadIcon size={16} className="text-slate-600" />
-                  <span>{t("devices.downloadManual")}</span>
-                </button>
+                {uploadedManualUrl ? (
+                  <a
+                    href={uploadedManualUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-2 text-center"
+                  >
+                    <DownloadIcon size={16} className="text-slate-600" />
+                    <span>{t("devices.downloadManual")}</span>
+                  </a>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={handleDownloadManual}
+                    className="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-2 text-center"
+                  >
+                    <DownloadIcon size={16} className="text-slate-600" />
+                    <span>{t("devices.downloadManual")}</span>
+                  </button>
+                )}
               </div>
             </div>
           </div>
@@ -177,6 +198,11 @@ export default function DeviceDetailPage() {
                 {getLocalized(device.fullDescription)}
               </p>
             </div>
+
+            {/* Product Video */}
+            {device.videoUrl && (
+              <VideoEmbed videoUrl={device.videoUrl} videoTitle={getLocalized(device.name)} showMeta={false} />
+            )}
 
             {/* Key Features */}
             {device.features && device.features.length > 0 && (

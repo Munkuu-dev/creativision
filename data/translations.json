@@ -1,11 +1,11 @@
 {
   "nav": {
     "home": { "en": "Home", "mn": "Нүүр", "ja": "ホーム" },
-    "devices": { "en": "Devices", "mn": "Төхөөрөмжүүд", "ja": "製品一覧" },
+    "devices": { "en": "Products", "mn": "Бүтээгдэхүүн", "ja": "製品一覧" },
     "instructions": { "en": "Instructions", "mn": "Зааварчилгаа", "ja": "取扱説明書" },
     "news": { "en": "News", "mn": "Мэдээ", "ja": "ニュース" },
     "about": { "en": "About Us", "mn": "Бидний тухай", "ja": "会社概要" },
-    "contact": { "en": "Contact", "mn": "Холбоо барих", "ja": "お問い合わせ" },
+    "contact": { "en": "Contact Us", "mn": "Холбоо барих", "ja": "お問い合わせ" },
     "searchPlaceholder": { "en": "Search devices, manuals, news...", "mn": "Төхөөрөмж, заавар, мэдээ хайх...", "ja": "機器、マニュアル、ニュースを検索..." },
     "quote": { "en": "Request Quote", "mn": "Үнийн санал авах", "ja": "お見積もり依頼" }
   },
@@ -18,7 +18,7 @@
     "contactSales": { "en": "Contact Us", "mn": "Холбоо барих", "ja": "お問い合わせ" },
     "featuredTitle": { "en": "Featured Instruments", "mn": "Онцлох Төхөөрөмжүүд", "ja": "注目の機器・製品" },
     "featuredSubtitle": { "en": "Carefully selected high-precision educational and research equipment for modern laboratories.", "mn": "Орчин үеийн лаборатори болон сургалтын орчинд зориулагдсан өндөр нарийвчлалтай тоног төхөөрөмжүүд.", "ja": "教育現場から最先端研究まで対応する、信頼性の高い理化学機器。" },
-    "viewAllDevices": { "en": "View All Devices", "mn": "Бүх төхөөрөмжийг үзэх", "ja": "すべての製品を見る" },
+    "viewAllDevices": { "en": "View All Products", "mn": "Бүх бүтээгдэхүүнийг үзэх", "ja": "すべての製品を見る" },
     "aboutSnippetTitle": { "en": "Advancing STEM Education & Scientific Discovery", "mn": "STEM Боловсрол ба Шинжлэх Ухааны Хөгжил", "ja": "STEM教育と科学的探究の発展に貢献" },
     "aboutSnippetText": { "en": "Since 2012, EduLab Technologies has been bridging the gap between theoretical knowledge and practical experimentation. We supply certified devices, calibrate instruments to precision standards, and provide native-language manuals for Mongolian educators and students.", "mn": "2012 оноос хойш EduLab компани нь онолын мэдлэгийг бодит туршилттай холбох зорилготой ажиллаж байна. Бид баталгаажсан тоног төхөөрөмж нийлүүлж, монгол хэл дээрх гарын авлага, сургалтыг багш судлаачдад хүргэдэг.", "ja": "2012年の設立以来、EduLabは理論と実践を結ぶ架け橋として、教育・研究現場に最適な計測・実験機器と多言語マニュアルをお届けしています。" },
     "learnMoreAbout": { "en": "Learn More About Us", "mn": "Бидний тухай дэлгэрэнгүй", "ja": "会社案内を見る" },
@@ -52,6 +52,11 @@
     "viewDetails": { "en": "View Details", "mn": "Дэлгэрэнгүй үзэх", "ja": "詳細を見る" },
     "downloadManual": { "en": "Download Manual (PDF)", "mn": "Гарын авлага татах (PDF)", "ja": "マニュアルDL (PDF)" },
     "viewInstructions": { "en": "View Instructions", "mn": "Зааварчилгаа үзэх", "ja": "手順書を見る" },
+    "selectProducts": { "en": "Select products", "mn": "Бүтээгдэхүүн сонгох", "ja": "製品を選択" },
+    "selectAtLeastOne": { "en": "Please select at least one product.", "mn": "Дор хаяж нэг бүтээгдэхүүн сонгоно уу.", "ja": "製品を1つ以上選択してください。" },
+    "select": { "en": "Select", "mn": "Сонгох", "ja": "選択" },
+    "quoteSelected": { "en": "Request Quote", "mn": "Үнийн санал авах", "ja": "お見積もり依頼" },
+    "clearSelection": { "en": "Clear", "mn": "Цэвэрлэх", "ja": "クリア" },
     "requestQuote": { "en": "Request a Quote", "mn": "Үнийн санал авах", "ja": "お見積もり依頼" },
     "specs": { "en": "Technical Specifications", "mn": "Техникийн үзүүлэлтүүд", "ja": "技術仕様" },
     "features": { "en": "Key Features", "mn": "Гол давуу талууд", "ja": "主な特長" },
@@ -123,7 +128,7 @@
     "sending": { "en": "Sending...", "mn": "Илгээж байна...", "ja": "送信中..." },
     "successMessage": { "en": "Thank you! Your inquiry has been sent successfully. Our team will contact you within 24 business hours.", "mn": "Баярлалаа! Таны хүсэлтийг хүлээн авлаа. Манай инженерийн баг ажлын 24 цагийн дотор эргэн холбогдох болно.", "ja": "お問い合わせありがとうございます。内容を確認の上、通常24時間以内に担当者よりご連絡いたします。" },
     "addressTitle": { "en": "Headquarters & Demonstration Lab", "mn": "Төв оффис ба Туршилтын Лаборатори", "ja": "本社・デモルーム" },
-    "addressValue": { "en": "Peace Avenue 42, Sukhbaatar District, Ulaanbaatar, Mongolia", "mn": "Монгол улс, Улаанбаатар хот, Сүхбаатар дүүрэг, Энхтайваны өргөн чөлөө 42", "ja": "モンゴル国ウランバートル市スフバートル区平和大通り42" },
+    "addressValue": { "en": "Lab 401, University Street 1, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, or Room 401, Building I, National University of Mongolia", "mn": "Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их сургуулийн гудамж - 1, Лаб 401 эсвэл Монгол Улсын Их Сургуулийн хичээлийн I байр, 401 тоот", "ja": "ウランバートル市スフバートル区第8ホロー 大学通り1 ラボ401（モンゴル国立大学 第1校舎401号室）" },
     "hoursTitle": { "en": "Working Hours", "mn": "Ажлын цаг", "ja": "営業時間" },
     "hoursValue": { "en": "Monday – Friday: 09:00 – 18:00 (GMT+8)", "mn": "Даваа – Баасан: 09:00 – 18:00", "ja": "月曜日〜金曜日: 09:00〜18:00" },
     "faqTitle": { "en": "Frequently Asked Questions", "mn": "Түгээмэл асуултууд", "ja": "よくあるご質問" }

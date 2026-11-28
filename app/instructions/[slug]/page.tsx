@@ -16,12 +16,13 @@ import {
   ArrowRightIcon,
 } from "@/components/ui/Icons";
 import instructionsData from "@/data/instructions.json";
-import devicesData from "@/data/devices.json";
+import { useContent } from "@/context/ContentContext";
 import { InstructionManual } from "@/lib/types";
 
 export default function InstructionDetailPage() {
   const { slug } = useParams() as { slug: string };
   const { t, getLocalized } = useLanguage();
+  const { devices: devicesData } = useContent();
 
   const manual = (instructionsData as InstructionManual[]).find((m) => m.slug === slug);
 

@@ -340,7 +340,7 @@ export function PdfViewer({ manual }: PdfViewerProps) {
               </div>
 
               <div className="pt-4 border-t border-slate-200 text-center text-[10px] text-slate-500">
-                End of Technical Document. For spare parts and calibration, contact support@edulab-tech.mn.
+                End of Technical Document. For spare parts and calibration, contact creativision.num@gmail.com.
               </div>
             </div>
           )}

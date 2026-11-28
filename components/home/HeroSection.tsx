@@ -78,23 +78,10 @@ export function HeroSection() {
               {/* Outer frame */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900 group aspect-4/3 sm:aspect-1/1">
                 <img
-                  src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80"
-                  alt="Laboratory Research"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90"
+                  src="/images/hero-optical-bench.jpg"
+                  alt=""
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-
-                {/* Glassmorphic floating card 1 */}
-                <div className="absolute top-4 left-4 p-3.5 rounded-2xl bg-white/90 backdrop-blur-md border border-white/40 shadow-xl max-w-[210px] animate-fade-in">
-                  <div className="flex items-center gap-2 mb-1">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
-                      Live Precision Lab
-                    </span>
-                  </div>
-                  <div className="text-xs font-bold text-slate-900">
-                    Spectroscopy & Optical Analysis
-                  </div>
-                </div>
 
                 {/* Glassmorphic floating card 2 */}
                 <div className="absolute bottom-4 right-4 p-3.5 rounded-2xl bg-slate-900/90 text-white backdrop-blur-md border border-slate-700 shadow-xl max-w-[220px]">

@@ -115,11 +115,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-sky-400 transition-colors">
-                  {t("nav.about")}
-                </Link>
-              </li>
-              <li>
                 <Link href="/contact" className="hover:text-sky-400 transition-colors">
                   {t("nav.contact")}
                 </Link>
@@ -173,11 +168,16 @@ export function Footer() {
                   {getLocalized(companyData.headquarters.address)}
                 </span>
               </li>
-              <li className="flex items-center gap-2.5">
+              <li className="flex items-start gap-2.5">
                 <PhoneIcon size={16} className="text-sky-400 shrink-0" />
-                <a href={`tel:${companyData.contact.phone}`} className="text-xs hover:text-white">
-                  {companyData.contact.phone}
-                </a>
+                <span className="flex flex-col gap-1 text-xs">
+                  <a href={`tel:${companyData.contact.phone.replace(/\s/g, "")}`} className="hover:text-white">
+                    {companyData.contact.phone}
+                  </a>
+                  <a href={`tel:${companyData.contact.altPhone.replace(/\s/g, "")}`} className="hover:text-white">
+                    {companyData.contact.altPhone}
+                  </a>
+                </span>
               </li>
               <li className="flex items-center gap-2.5">
                 <MailIcon size={16} className="text-sky-400 shrink-0" />

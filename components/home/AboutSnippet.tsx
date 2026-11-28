@@ -84,7 +84,7 @@ export function AboutSnippet() {
 
             <div className="pt-4">
               <Link
-                href="/about"
+                href="/contact"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-sky-600 text-white font-bold text-xs sm:text-sm shadow-md transition-colors"
               >
                 <span>{t("home.learnMoreAbout")}</span>

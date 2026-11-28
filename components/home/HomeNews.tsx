@@ -3,15 +3,15 @@
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import { useContent } from "@/context/ContentContext";
 import { NewsCard } from "@/components/news/NewsCard";
 import { ArrowRightIcon } from "@/components/ui/Icons";
-import newsData from "@/data/news.json";
-import { NewsArticle } from "@/lib/types";
 
 export function HomeNews() {
   const { t } = useLanguage();
+  const { news: newsData } = useContent();
 
-  const latestNews = (newsData as NewsArticle[]).slice(0, 3);
+  const latestNews = newsData.slice(0, 3);
 
   return (
     <section className="py-20 bg-white">
