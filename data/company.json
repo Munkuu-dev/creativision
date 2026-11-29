@@ -5,9 +5,9 @@
     "city": "Ulaanbaatar",
     "country": "Mongolia",
     "address": {
-      "en": "Lab 401, University Street 1, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, or Room 401, Building I, National University of Mongolia",
-      "mn": "Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их сургуулийн гудамж - 1, Лаб 401 эсвэл Монгол Улсын Их Сургуулийн хичээлийн I байр, 401 тоот",
-      "ja": "ウランバートル市スフバートル区第8ホロー 大学通り1 ラボ401（モンゴル国立大学 第1校舎401号室）"
+      "en": "University Street, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, Room 401, Building I, National University of Mongolia",
+      "mn": "Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их сургуулийн гудамж, Монгол Улсын Их Сургуулийн хичээлийн I байр, 401 тоот",
+      "ja": "ウランバートル市スフバートル区第8ホロー 大学通り モンゴル国立大学 第1校舎401号室"
     },
     "coordinates": { "lat": 47.9188, "lng": 106.9176 }
   },

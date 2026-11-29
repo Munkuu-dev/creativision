@@ -18,16 +18,8 @@ const MAX_IMAGE = 10 * 1024 * 1024;
 const MAX_PDF = 50 * 1024 * 1024;
 
 const CATEGORIES: { value: AdminProduct["category"]; label: string }[] = [
-  { value: "education", label: "Education Tools" },
-  { value: "laboratory", label: "Laboratory Tools" },
-  { value: "analytical", label: "Analytical Instruments" },
-  { value: "optics", label: "Optics & Microscopy" },
-];
-const SUBJECTS: { value: AdminProduct["subject"]; label: string }[] = [
-  { value: "physics", label: "Physics" },
-  { value: "chemistry", label: "Chemistry" },
-  { value: "biology", label: "Biology" },
-  { value: "stem", label: "STEM / General" },
+  { value: "general", label: "General Products" },
+  { value: "kenis", label: "Kenis Products" },
 ];
 
 export function ProductForm({ product }: { product?: AdminProduct }) {
@@ -85,24 +77,14 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
         <TrilingualField name="description" label="Description" values={values} multiline rows={6} maxLength={5000} />
       </Section>
 
-      <Section title="Classification" hint="Used by the filters on the Devices page.">
+      <Section title="Classification" hint="Category drives the Devices page filter.">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <Label htmlFor="category">Category</Label>
-            <select id="category" name="category" defaultValue={product?.category ?? "laboratory"} className={inputClass}>
+            <select id="category" name="category" defaultValue={product?.category ?? "general"} className={inputClass}>
               {CATEGORIES.map((c) => (
                 <option key={c.value} value={c.value}>
                   {c.label}
-                </option>
-              ))}
-            </select>
-          </div>
-          <div>
-            <Label htmlFor="subject">Subject</Label>
-            <select id="subject" name="subject" defaultValue={product?.subject ?? "stem"} className={inputClass}>
-              {SUBJECTS.map((s) => (
-                <option key={s.value} value={s.value}>
-                  {s.label}
                 </option>
               ))}
             </select>

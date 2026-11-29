@@ -16,8 +16,8 @@ export function AboutSnippet() {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-4/3 sm:aspect-1/1 border-4 border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80"
-                alt="EduLab Engineering Team"
+                src="/images/physics-olympiad.jpg"
+                alt="Улсын физикийн XXVI олимпиадад туршилт хийж буй сурагч"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent" />

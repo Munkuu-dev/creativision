@@ -13,10 +13,8 @@ import {
   SearchIcon,
   MicroscopeIcon,
   ArrowRightIcon,
-  FileTextIcon,
   SparklesIcon,
 } from "@/components/ui/Icons";
-import instructionsData from "@/data/instructions.json";
 
 export function Header() {
   const { t, getLocalized } = useLanguage();
@@ -58,7 +56,6 @@ export function Header() {
   const navLinks = [
     { href: "/", label: t("nav.home") },
     { href: "/devices", label: t("nav.devices") },
-    { href: "/instructions", label: t("nav.instructions") },
     { href: "/news", label: t("nav.news") },
     { href: "/contact", label: t("nav.contact") },
   ];
@@ -72,13 +69,6 @@ export function Header() {
       ).slice(0, 3)
     : [];
 
-  const filteredInstructions = searchQuery.trim()
-    ? instructionsData.filter((i) =>
-        getLocalized(i.title).toLowerCase().includes(searchQuery.toLowerCase()) ||
-        getLocalized(i.deviceName).toLowerCase().includes(searchQuery.toLowerCase())
-      ).slice(0, 2)
-    : [];
-
   const filteredNews = searchQuery.trim()
     ? newsData.filter((n) =>
         getLocalized(n.title).toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -86,8 +76,7 @@ export function Header() {
       ).slice(0, 2)
     : [];
 
-  const hasSearchResults =
-    filteredDevices.length > 0 || filteredInstructions.length > 0 || filteredNews.length > 0;
+  const hasSearchResults = filteredDevices.length > 0 || filteredNews.length > 0;
 
   return (
     <header
@@ -115,8 +104,8 @@ export function Header() {
               <span className="font-extrabold text-2xl tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
                 creati<span className="text-sky-600 font-bold">Vision</span>
               </span>
-              <span className="text-[10px] uppercase font-bold tracking-widest text-slate-600 -mt-0.5">
-                Scientific Instruments
+              <span className="font-[Arial,Helvetica,sans-serif] text-[11px] font-bold text-slate-500 -mt-0.5">
+                Startup company at NUM
               </span>
             </div>
           </Link>
@@ -211,32 +200,6 @@ export function Header() {
                         </div>
                       )}
 
-                      {filteredInstructions.length > 0 && (
-                        <div className="border-t border-slate-100 pt-2">
-                          <div className="text-[10px] uppercase font-bold tracking-wider text-slate-600 px-2 py-1">
-                            {t("nav.instructions")}
-                          </div>
-                          {filteredInstructions.map((inst) => (
-                            <Link
-                              key={inst.id}
-                              href={`/instructions/${inst.slug}`}
-                              onClick={() => setSearchOpen(false)}
-                              className="flex items-center gap-3 p-2 rounded-xl hover:bg-slate-50 transition-colors group"
-                            >
-                              <div className="w-8 h-8 rounded-lg bg-teal-50 flex items-center justify-center text-teal-600 shrink-0">
-                                <FileTextIcon size={16} />
-                              </div>
-                              <div className="flex-1 min-w-0">
-                                <div className="text-xs font-semibold text-slate-900 truncate group-hover:text-teal-600">
-                                  {getLocalized(inst.title)}
-                                </div>
-                                <div className="text-[11px] text-slate-600">PDF • {inst.fileSize}</div>
-                              </div>
-                            </Link>
-                          ))}
-                        </div>
-                      )}
-
                       {filteredNews.length > 0 && (
                         <div className="border-t border-slate-100 pt-2">
                           <div className="text-[10px] uppercase font-bold tracking-wider text-slate-600 px-2 py-1">
@@ -273,8 +236,8 @@ export function Header() {
 
             {/* Quote Action */}
             <Link
-              href="/contact"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
+              href="/devices#select"
+              className="inline-flex items-center gap-1.5 px-4 py-2rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
             >
               <span>{t("nav.quote")}</span>
               <ArrowRightIcon size={14} />
@@ -323,15 +286,6 @@ export function Header() {
                   🔬 {getLocalized(d.name)}
                 </Link>
               ))}
-              {filteredInstructions.map((i) => (
-                <Link
-                  key={i.id}
-                  href={`/instructions/${i.slug}`}
-                  className="block py-1.5 text-xs font-semibold text-teal-700 hover:underline"
-                >
-                  📄 {getLocalized(i.title)}
-                </Link>
-              ))}
             </div>
           )}
 
@@ -356,8 +310,9 @@ export function Header() {
             })}
             <div className="pt-3">
               <Link
-                href="/contact"
-                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-sky-600 text-white text-sm font-semibold shadow-md active:scale-95 transition-transform"
+                href="/devices#select"
+                onClick={() => setMobileMenuOpen(false)}
+                className="w-full flexitems-center justify-center gap-2 py-3 rounded-xl bg-sky-600 text-white text-sm font-semibold shadow-md active:scale-95 transition-transform"
               >
                 <span>{t("nav.quote")}</span>
                 <ArrowRightIcon size={16} />

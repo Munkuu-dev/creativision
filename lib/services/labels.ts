@@ -3,10 +3,8 @@ import type { Device, NewsArticle } from "@/lib/types";
 /** Localised names for product / news categories and subjects (shared by admin and public site). */
 
 export const CATEGORY_NAMES: Record<Device["category"], Device["categoryName"]> = {
-  education: { en: "Education Tools", mn: "Сургалтын хэрэгсэл", ja: "教育機器" },
-  laboratory: { en: "Laboratory Tools", mn: "Лабораторийн хэрэгсэл", ja: "実験器具" },
-  analytical: { en: "Analytical Instruments", mn: "Аналитик багаж", ja: "分析機器" },
-  optics: { en: "Optical & Microscopy", mn: "Оптик ба Микроскоп", ja: "光学・顕微鏡" },
+  general: { en: "General Products", mn: "Энгийн бүтээгдэхүүн", ja: "一般製品" },
+  kenis: { en: "Kenis Products", mn: "Кенисийн бүтээгдэхүүн", ja: "ケニス製品" },
 };
 
 export const SUBJECT_NAMES: Record<Device["subject"], Device["subjectName"]> = {

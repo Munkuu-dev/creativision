@@ -21,7 +21,7 @@ export default async function AdminNewsPage() {
           .
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div className="overflow-x-auto border-y border-slate-200 bg-white">
           <table className="w-full min-w-[640px] text-sm">
             <thead className="bg-slate-50 text-left text-xs font-bold uppercase tracking-wider text-slate-500">
               <tr>
@@ -34,7 +34,8 @@ export default async function AdminNewsPage() {
             <tbody className="divide-y divide-slate-100">
               {items.map((n) => (
                 <tr key={n.id}>
-                  <td className="px-4 py-3">
+                  {/* w-full + max-w-0: take the leftover width so long titles can't push the actions off screen */}
+                  <td className="w-full max-w-0 px-4 py-3">
                     <div className="flex items-center gap-3">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={n.image} alt="" className="h-12 w-16 shrink-0 rounded-lg border border-slate-200 object-cover" />
@@ -45,7 +46,7 @@ export default async function AdminNewsPage() {
                     </div>
                   </td>
                   <td className="px-4 py-3 text-xs capitalize text-slate-600">{n.category}</td>
-                  <td className="px-4 py-3 text-xs text-slate-500">{n.publishedAt}</td>
+                  <td className="whitespace-nowrap px-4 py-3 text-xs text-slate-500">{n.publishedAt}</td>
                   <td className="px-4 py-3">
                     <div className="flex items-center justify-end gap-1">
                       <Link

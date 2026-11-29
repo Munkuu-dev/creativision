@@ -128,7 +128,7 @@ export default function NewsDetailPage() {
           </div>
 
           {/* Social Share Buttons */}
-          <ShareButtons title={getLocalized(article.title)} />
+          <ShareButtons />
         </div>
 
         {/* Previous / Next Article Navigation */}

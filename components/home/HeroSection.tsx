@@ -63,10 +63,6 @@ export function HeroSection() {
               </div>
               <div className="flex items-center gap-1.5">
                 <ShieldCheckIcon size={16} className="text-emerald-500" />
-                <span>CE & RoHS Compliant</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <ShieldCheckIcon size={16} className="text-emerald-500" />
                 <span>Bilingual PDF Guides</span>
               </div>
             </div>

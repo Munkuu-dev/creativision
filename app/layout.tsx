@@ -9,7 +9,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "creatiVision | Educational & Laboratory Instruments",
   description:
-    "Leading provider of high-precision laboratory and STEM educational equipment, instruction manuals with PDF viewing, and scientific equipment news across Mongolia and Asia.",
+    "Leading provider of high-precision laboratory and STEM educational equipment, instruction videos, and scientific equipment news across Mongolia and Asia.",
   keywords: [
     "laboratory equipment",
     "educational tools",

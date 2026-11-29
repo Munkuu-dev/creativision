@@ -1,21 +1,29 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useRef } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useContent } from "@/context/ContentContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
 import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
-import { SearchIcon, FilterIcon, AlertCircleIcon } from "@/components/ui/Icons";
+import {
+  SearchIcon,
+  AlertCircleIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+} from "@/components/ui/Icons";
+import { CATEGORY_NAMES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
+
+const PAGE_SIZE = 6;
 
 export default function DevicesPage() {
   const { t, getLocalized } = useLanguage();
   const { devices: devicesData } = useContent();
 
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
-  const [selectedSubject, setSelectedSubject] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [sortBy, setSortBy] = useState<"newest" | "nameAsc" | "nameDesc">("newest");
-  const [visibleCount, setVisibleCount] = useState<number>(6);
+  const [currentPage, setCurrentPage] = useState<number>(1);
+  const resultsRef = useRef<HTMLDivElement>(null);
   const [pickedIds, setPickedIds] = useState<string[]>([]);
   const [quoteOpen, setQuoteOpen] = useState(false);
   const togglePick = (id: string) =>
@@ -24,19 +32,7 @@ export default function DevicesPage() {
   // Categories list
   const categories = [
     { id: "all", label: t("devices.allCategories") },
-    { id: "education", label: "Education Tools / Сургалт" },
-    { id: "laboratory", label: "Laboratory Tools / Лаборатори" },
-    { id: "analytical", label: "Analytical / Аналитик" },
-    { id: "optics", label: "Optics & Microscopy / Оптик" },
-  ];
-
-  // Subjects list
-  const subjects = [
-    { id: "all", label: t("devices.allSubjects") },
-    { id: "physics", label: "Physics / Физик" },
-    { id: "chemistry", label: "Chemistry / Хими" },
-    { id: "biology", label: "Biology / Биологи" },
-    { id: "stem", label: "STEM / General" },
+    ...PRODUCT_CATEGORIES.map((id) => ({ id, label: getLocalized(CATEGORY_NAMES[id]) })),
   ];
 
   // Filter and sort devices
@@ -45,10 +41,6 @@ export default function DevicesPage() {
       .filter((device) => {
         // Category filter
         if (selectedCategory !== "all" && device.category !== selectedCategory) {
-          return false;
-        }
-        // Subject filter
-        if (selectedSubject !== "all" && device.subject !== selectedSubject) {
           return false;
         }
         // Search filter
@@ -77,17 +69,24 @@ export default function DevicesPage() {
         // newest (by id reverse)
         return b.id.localeCompare(a.id);
       });
-  }, [selectedCategory, selectedSubject, searchQuery, sortBy, getLocalized]);
+  }, [devicesData, selectedCategory, searchQuery, sortBy, getLocalized]);
 
-  const displayedDevices = filteredDevices.slice(0, visibleCount);
-  const hasMore = visibleCount < filteredDevices.length;
+  const totalPages = Math.max(1, Math.ceil(filteredDevices.length / PAGE_SIZE));
+  // Clamp in case the device list shrinks while on a later page
+  const page = Math.min(currentPage, totalPages);
+  const pageStart = (page - 1) * PAGE_SIZE;
+  const displayedDevices = filteredDevices.slice(pageStart, pageStart + PAGE_SIZE);
+
+  const goToPage = (next: number) => {
+    setCurrentPage(next);
+    resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   const handleResetFilters = () => {
     setSelectedCategory("all");
-    setSelectedSubject("all");
     setSearchQuery("");
     setSortBy("newest");
-    setVisibleCount(6);
+    setCurrentPage(1);
   };
 
   return (
@@ -101,13 +100,13 @@ export default function DevicesPage() {
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             {t("devices.title")}
           </h1>
-          <p className="mt-2 text-sm sm:text-base text-slate-600">
-            {t("devices.subtitle")}
-          </p>
         </div>
 
         {/* Filter Controls Bar */}
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs mb-10 space-y-4">
+        <div
+          id="select"
+          className="scroll-mt-24 bg-white p-5 rounded-2xl border border-slate-200 shadow-xs mb-10 space-y-4"
+        >
           {/* Top row: Search and Sort */}
           <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
             {/* Search Input */}
@@ -115,7 +114,10 @@ export default function DevicesPage() {
               <input
                 type="text"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  setCurrentPage(1);
+                }}
                 placeholder={t("devices.searchDevice")}
                 className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500"
               />
@@ -130,7 +132,10 @@ export default function DevicesPage() {
               <select
                 id="sort-select"
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as any)}
+                onChange={(e) => {
+                  setSortBy(e.target.value as any);
+                  setCurrentPage(1);
+                }}
                 className="px-3 py-2 text-xs font-medium rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 text-slate-700"
               >
                 <option value="newest">{t("devices.sortNewest")}</option>
@@ -140,8 +145,8 @@ export default function DevicesPage() {
             </div>
           </div>
 
-          {/* Bottom row: Category and Subject Pills */}
-          <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          {/* Bottom row: Category Pills */}
+          <div className="pt-3 border-t border-slate-100">
             {/* Category Pills */}
             <div className="flex flex-wrap items-center gap-1.5">
               <span className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mr-1">
@@ -154,7 +159,7 @@ export default function DevicesPage() {
                     key={cat.id}
                     onClick={() => {
                       setSelectedCategory(cat.id);
-                      setVisibleCount(6);
+                      setCurrentPage(1);
                     }}
                     className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
                       isActive
@@ -167,37 +172,25 @@ export default function DevicesPage() {
                 );
               })}
             </div>
-
-            {/* Subject Selector */}
-            <div className="flex items-center gap-2 shrink-0">
-              <span className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">
-                {t("devices.subjectLabel")}:
-              </span>
-              <select
-                value={selectedSubject}
-                onChange={(e) => {
-                  setSelectedSubject(e.target.value);
-                  setVisibleCount(6);
-                }}
-                className="px-3 py-1.5 text-xs font-semibold rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 text-slate-700"
-              >
-                {subjects.map((s) => (
-                  <option key={s.id} value={s.id}>
-                    {s.label}
-                  </option>
-                ))}
-              </select>
-            </div>
           </div>
         </div>
 
         {/* Results Count & Reset */}
-        <div className="flex items-center justify-between text-xs text-slate-500 mb-6">
+        <div
+          ref={resultsRef}
+          className="scroll-mt-24 flex items-center justify-between text-xs text-slate-500 mb-6"
+        >
           <span>
-            Showing <strong className="text-slate-800">{displayedDevices.length}</strong> of{" "}
+            Showing{" "}
+            <strong className="text-slate-800">
+              {displayedDevices.length > 0
+                ? `${pageStart + 1}–${pageStart + displayedDevices.length}`
+                : 0}
+            </strong>{" "}
+            of{" "}
             <strong className="text-slate-800">{filteredDevices.length}</strong> devices
           </span>
-          {(selectedCategory !== "all" || selectedSubject !== "all" || searchQuery) && (
+          {(selectedCategory !== "all" || searchQuery) && (
             <button
               onClick={handleResetFilters}
               className="font-semibold text-sky-600 hover:underline"
@@ -237,16 +230,43 @@ export default function DevicesPage() {
           </div>
         )}
 
-        {/* Load More Button */}
-        {hasMore && (
-          <div className="mt-12 text-center">
+        {/* Pagination */}
+        {totalPages > 1 && (
+          <nav aria-label="Pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">
             <button
-              onClick={() => setVisibleCount((prev) => prev + 6)}
-              className="px-6 py-3 rounded-2xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs sm:text-sm font-bold shadow-xs hover:shadow-md transition-all active:scale-95"
+              type="button"
+              onClick={() => goToPage(page - 1)}
+              disabled={page === 1}
+              aria-label={t("devices.prevPage")}
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors disabled:opacity-40 disabled:pointer-events-none"
             >
-              {t("devices.loadMore")}
+              <ChevronLeftIcon size={18} />
             </button>
-          </div>
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+              <button
+                key={n}
+                type="button"
+                onClick={() => goToPage(n)}
+                aria-current={n === page ? "page" : undefined}
+                className={`min-w-10 h-10 px-3 rounded-xl text-sm font-bold transition-colors ${
+                  n === page
+                    ? "bg-sky-600 text-white shadow-xs"
+                    : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100"
+                }`}
+              >
+                {n}
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={() => goToPage(page + 1)}
+              disabled={page === totalPages}
+              aria-label={t("devices.nextPage")}
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-colors disabled:opacity-40 disabled:pointer-events-none"
+            >
+              <ChevronRightIcon size={18} />
+            </button>
+          </nav>
         )}
       </div>
 

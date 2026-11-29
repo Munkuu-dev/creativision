@@ -10,13 +10,13 @@ import { DeviceSpecsTable } from "@/components/devices/DeviceSpecsTable";
 import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
 import { DeviceCard } from "@/components/devices/DeviceCard";
 import { VideoEmbed } from "@/components/instructions/VideoEmbed";
+import { Modal } from "@/components/ui/Modal";
+import { youTubeEmbedUrl } from "@/lib/youtube";
 import {
-  FileTextIcon,
+  PlayIcon,
   DownloadIcon,
   CheckIcon,
   ShieldCheckIcon,
-  ChevronLeftIcon,
-  ArrowRightIcon,
   MailIcon,
 } from "@/components/ui/Icons";
 
@@ -25,6 +25,7 @@ export default function DeviceDetailPage() {
   const { t, getLocalized } = useLanguage();
   const { devices: devicesData } = useContent();
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
+  const [videoModalOpen, setVideoModalOpen] = useState(false);
 
   const device = devicesData.find((d) => d.slug === slug);
 
@@ -36,6 +37,8 @@ export default function DeviceDetailPage() {
   const relatedDevices = devicesData
     .filter((d) => d.slug !== device.slug && (d.category === device.category || d.subject === device.subject))
     .slice(0, 3);
+
+  const videoEmbedUrl = device.videoUrl ? youTubeEmbedUrl(device.videoUrl, true) : null;
 
   // Manuals uploaded through the admin panel are real files; the seed data's
   // /docs/*.pdf paths don't exist, so those keep the generated placeholder.
@@ -140,24 +143,15 @@ export default function DeviceDetailPage() {
               </button>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {/* View Instructions Page */}
-                {device.instructionSlug ? (
-                  <Link
-                    href={`/instructions/${device.instructionSlug}`}
-                    className="py-3 px-4 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs border border-teal-200 transition-colors flex items-center justify-center gap-2 text-center"
-                  >
-                    <FileTextIcon size={16} className="text-teal-600" />
-                    <span>{t("devices.viewInstructions")}</span>
-                  </Link>
-                ) : (
-                  <Link
-                    href="/instructions"
-                    className="py-3 px-4 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs border border-teal-200 transition-colors flex items-center justify-center gap-2 text-center"
-                  >
-                    <FileTextIcon size={16} className="text-teal-600" />
-                    <span>{t("devices.viewInstructions")}</span>
-                  </Link>
-                )}
+                {/* Instruction video button */}
+                <button
+                  type="button"
+                  onClick={() => setVideoModalOpen(true)}
+                  className="py-3 px-4 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs border border-teal-200 transition-colors flex items-center justify-center gap-2 text-center"
+                >
+                  <PlayIcon size={16} className="text-teal-600" />
+                  <span>{t("devices.viewInstructions")}</span>
+                </button>
 
                 {/* Download PDF button */}
                 {uploadedManualUrl ? (
@@ -232,30 +226,6 @@ export default function DeviceDetailPage() {
               {t("devices.specs")}
             </h2>
             <DeviceSpecsTable specs={device.specs} />
-
-            {/* Related manual card callout */}
-            {device.instructionSlug && (
-              <div className="p-5 rounded-2xl bg-teal-900 text-white shadow-md space-y-2 mt-6">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-teal-300">
-                  Instruction Manual Available
-                </div>
-                <div className="text-sm font-bold">
-                  Interactive PDF Viewer & Protocol Steps
-                </div>
-                <p className="text-xs text-teal-100 leading-relaxed">
-                  Access step-by-step experiment instructions, safety precautions, and video tutorials for this device.
-                </p>
-                <div className="pt-2">
-                  <Link
-                    href={`/instructions/${device.instructionSlug}`}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-teal-200 hover:text-white underline underline-offset-4"
-                  >
-                    <span>Launch PDF Viewer</span>
-                    <ArrowRightIcon size={13} />
-                  </Link>
-                </div>
-              </div>
-            )}
           </div>
         </div>
 
@@ -273,6 +243,28 @@ export default function DeviceDetailPage() {
           </div>
         )}
       </div>
+
+      {/* Instruction Video Modal (unmounts on close, which stops playback) */}
+      <Modal
+        isOpen={videoModalOpen}
+        onClose={() => setVideoModalOpen(false)}
+        title={t("devices.viewInstructions")}
+        maxWidth="full"
+      >
+        {videoEmbedUrl ? (
+          <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-900">
+            <iframe
+              src={videoEmbedUrl}
+              title={getLocalized(device.name)}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="w-full h-full border-0"
+            />
+          </div>
+        ) : (
+          <p className="py-10 text-center text-sm text-slate-600">{t("devices.noVideo")}</p>
+        )}
+      </Modal>
 
       {/* Quote Request Modal */}
       <QuoteRequestModal

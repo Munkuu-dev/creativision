@@ -14,7 +14,7 @@ import {
   deleteUpload,
   saveUpload,
 } from "@/lib/services/upload.service";
-import { NEWS_CATEGORIES, PRODUCT_CATEGORIES, PRODUCT_SUBJECTS } from "@/lib/services/labels";
+import { NEWS_CATEGORIES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
 import { extractYouTubeId } from "@/lib/youtube";
 import type { AdminNews, AdminProduct } from "@/lib/types";
 
@@ -103,9 +103,7 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
   }
 
   const category = text(formData, "category") as AdminProduct["category"];
-  const subject = text(formData, "subject") as AdminProduct["subject"];
   if (!PRODUCT_CATEGORIES.includes(category)) return { error: "Choose a valid category." };
-  if (!PRODUCT_SUBJECTS.includes(subject)) return { error: "Choose a valid subject." };
 
   const videoUrl = text(formData, "videoUrl");
   if (videoUrl && !extractYouTubeId(videoUrl)) {
@@ -134,7 +132,8 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
     slug: existing?.slug ?? makeSlug(fields.name_en, "product"),
     ...fields,
     category,
-    subject,
+    // Not editable in the admin: keep the stored value, default for new products.
+    subject: existing?.subject ?? "stem",
     image: imageUrl,
     manualPdf: manualUrl,
     videoUrl: videoUrl || undefined,

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import companyData from "@/data/company.json";
 
@@ -38,6 +39,12 @@ const services = [
     },
   },
 ];
+
+const teamPhotoCaption = {
+  en: "The creatiVision team at the Faculty and Student Startup 2023 program (NUM Startup Lab 3.0)",
+  mn: "creatiVision баг “Багш, оюутны стартап-2023” (NUM Startup Lab 3.0) хөтөлбөрт",
+  ja: "「教員・学生スタートアップ2023」(NUM Startup Lab 3.0) でのcreatiVisionチーム",
+};
 
 export default function ContactPage() {
   const { t, getLocalized } = useLanguage();
@@ -107,7 +114,7 @@ export default function ContactPage() {
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <section id="faq" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
         <h2 className="text-2xl font-extrabold text-slate-900 mb-6">{t("contact.faqTitle")}</h2>
         <div className="space-y-4">
           {companyData.faqs.map((f) => (
@@ -116,6 +123,33 @@ export default function ContactPage() {
               <p className="mt-2 text-sm text-slate-600 leading-relaxed">{getLocalized(f.answer)}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* About us */}
+      <section id="about" className="bg-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 lg:grid-cols-2 items-center">
+          <div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
+              {t("nav.about")}
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+              {t("home.aboutSnippetText")}
+            </p>
+          </div>
+          <figure>
+            <Image
+              src="/images/team-startup-2023.jpg"
+              alt={getLocalized(teamPhotoCaption)}
+              width={2048}
+              height={1748}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="w-full h-auto rounded-3xl shadow-xl border-4 border-slate-100"
+            />
+            <figcaption className="mt-3 text-center text-xs text-slate-500">
+              {getLocalized(teamPhotoCaption)}
+            </figcaption>
+          </figure>
         </div>
       </section>
     </div>

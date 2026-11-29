@@ -11,8 +11,8 @@
   },
   "home": {
     "heroBadge": { "en": "Trusted Laboratory & STEM Partner", "mn": "Боловсрол & Лабораторийн Найдвартай Түнш", "ja": "信頼の理化学・教育機器パートナー" },
-    "heroTitle1": { "en": "Precision Equipment for", "mn": "Ирээдүйн Шинжлэх Ухаанд Зориулсан", "ja": "次世代の科学探究を支える" },
-    "heroTitle2": { "en": "Tomorrow's Scientific Minds", "mn": "Нарийвчлалт Төхөөрөмжүүд", "ja": "高精度ラボラトリー機器" },
+    "heroTitle1": { "en": "Making Education", "mn": "Боловсролыг чанартай,", "ja": "教育の質を高め、" },
+    "heroTitle2": { "en": "High-Quality and Accessible", "mn": "хүртээмжтэй болгоно", "ja": "誰もが学べるものに" },
     "heroDescription": { "en": "Empowering schools, universities, and research institutes across Mongolia and Asia with certified laboratory devices, comprehensive experimental manuals, and dedicated technical support.", "mn": "Монгол улс болон бүс нутгийн сургууль, их сургууль, эрдэм шинжилгээний хүрээлэнгүүдэд олон улсын стандартад нийцсэн лабораторийн тоног төхөөрөмж, зааварчилгаа болон техникийн үйлчилгээ үзүүлж байна.", "ja": "学校、大学、研究所向けに、国際認証を取得した理化学実験機器、詳細な実験マニュアル、充実した技術サポートを提供しています。" },
     "exploreCatalog": { "en": "Explore Product Catalog", "mn": "Бүтээгдэхүүн үзэх", "ja": "製品カタログを見る" },
     "contactSales": { "en": "Contact Us", "mn": "Холбоо барих", "ja": "お問い合わせ" },
@@ -20,7 +20,7 @@
     "featuredSubtitle": { "en": "Carefully selected high-precision educational and research equipment for modern laboratories.", "mn": "Орчин үеийн лаборатори болон сургалтын орчинд зориулагдсан өндөр нарийвчлалтай тоног төхөөрөмжүүд.", "ja": "教育現場から最先端研究まで対応する、信頼性の高い理化学機器。" },
     "viewAllDevices": { "en": "View All Products", "mn": "Бүх бүтээгдэхүүнийг үзэх", "ja": "すべての製品を見る" },
     "aboutSnippetTitle": { "en": "Advancing STEM Education & Scientific Discovery", "mn": "STEM Боловсрол ба Шинжлэх Ухааны Хөгжил", "ja": "STEM教育と科学的探究の発展に貢献" },
-    "aboutSnippetText": { "en": "Since 2012, EduLab Technologies has been bridging the gap between theoretical knowledge and practical experimentation. We supply certified devices, calibrate instruments to precision standards, and provide native-language manuals for Mongolian educators and students.", "mn": "2012 оноос хойш EduLab компани нь онолын мэдлэгийг бодит туршилттай холбох зорилготой ажиллаж байна. Бид баталгаажсан тоног төхөөрөмж нийлүүлж, монгол хэл дээрх гарын авлага, сургалтыг багш судлаачдад хүргэдэг.", "ja": "2012年の設立以来、EduLabは理論と実践を結ぶ架け橋として、教育・研究現場に最適な計測・実験機器と多言語マニュアルをお届けしています。" },
+    "aboutSnippetText": { "en": "creatiVision LLC is a startup company founded in 2023 at the National University of Mongolia by a joint team of faculty members and students. To improve the quality and accessibility of natural science and engineering technology courses, the company set out to manufacture and put into use subject-specific teaching aids built on modern, advanced technology.", "mn": "Гарааны Креативишн ХХК нь Монгол Улсын Их Сургуулийн дэргэд багш, оюутны хамтарсан бүрэлдэхүүнтэйгээр 2023 онд үүсгэн байгуулагдсан. Тус компани нь байгалийн ухаан, инженер технологийн хичээлийн сургалтын чанар, хүртээмжийг дээшлүүлэх зорилгоор тухайн судлагдахуун сэдвийн хүрээнд ашиглагдах сургалтын хэрэглэгдэхүүнүүдийг орчин үеийн дэвшилтэт технологид суурилан үйлдвэрлэж, хэрэглээнд нэвтрүүлэх зорилт тавин үйл ажиллагаа эхлүүлсэн.", "ja": "スタートアップ企業であるcreatiVision LLCは、教員と学生の共同チームにより、2023年にモンゴル国立大学で設立されました。当社は、自然科学および工学技術分野の授業の質とアクセス向上を目的として、各学習テーマに対応した教材を最新の先端技術に基づいて製造し、教育現場に導入することを目標に事業を開始しました。" },
     "learnMoreAbout": { "en": "Learn More About Us", "mn": "Бидний тухай дэлгэрэнгүй", "ja": "会社案内を見る" },
     "stats": {
       "experience": { "label": { "en": "Years of Experience", "mn": "Жилийн туршлага", "ja": "年の実績" }, "value": "14+" },
@@ -39,11 +39,8 @@
   },
   "devices": {
     "title": { "en": "Product Catalog", "mn": "Бүтээгдэхүүний каталог", "ja": "製品カタログ" },
-    "subtitle": { "en": "Browse precision instruments for physics, chemistry, biology, and STEM education.", "mn": "Физик, хими, биологи болон STEM боловсролын нарийвчлалт төхөөрөмжүүдтэй танилцана уу.", "ja": "物理、化学、生物、STEM教育に対応した高精度理化学機器をご覧いただけます。" },
     "allCategories": { "en": "All Categories", "mn": "Бүх ангилал", "ja": "すべてのカテゴリ" },
-    "allSubjects": { "en": "All Subjects", "mn": "Бүх хичээл", "ja": "すべての科目" },
     "categoryLabel": { "en": "Category", "mn": "Ангилал", "ja": "カテゴリ" },
-    "subjectLabel": { "en": "Subject", "mn": "Хичээл/Салбар", "ja": "分野" },
     "sortBy": { "en": "Sort by", "mn": "Эрэмбэлэх", "ja": "並び替え" },
     "sortNewest": { "en": "Newest", "mn": "Шинэ нь эхэндээ", "ja": "新着順" },
     "sortNameAsc": { "en": "Name (A–Z)", "mn": "Нэрээр (А–Я)", "ja": "名前順 (昇順)" },
@@ -52,6 +49,7 @@
     "viewDetails": { "en": "View Details", "mn": "Дэлгэрэнгүй үзэх", "ja": "詳細を見る" },
     "downloadManual": { "en": "Download Manual (PDF)", "mn": "Гарын авлага татах (PDF)", "ja": "マニュアルDL (PDF)" },
     "viewInstructions": { "en": "View Instructions", "mn": "Зааварчилгаа үзэх", "ja": "手順書を見る" },
+    "noVideo": { "en": "No instruction video has been added for this product yet.", "mn": "Энэ бүтээгдэхүүний зааварчилгааны видео хараахан нэмэгдээгүй байна.", "ja": "この製品の説明動画はまだ登録されていません。" },
     "selectProducts": { "en": "Select products", "mn": "Бүтээгдэхүүн сонгох", "ja": "製品を選択" },
     "selectAtLeastOne": { "en": "Please select at least one product.", "mn": "Дор хаяж нэг бүтээгдэхүүн сонгоно уу.", "ja": "製品を1つ以上選択してください。" },
     "select": { "en": "Select", "mn": "Сонгох", "ja": "選択" },
@@ -63,7 +61,8 @@
     "relatedProducts": { "en": "Related Products", "mn": "Холбоотой төхөөрөмжүүд", "ja": "関連製品" },
     "noProductsFound": { "en": "No devices match your search criteria.", "mn": "Таны хайлтад тохирох төхөөрөмж олдсонгүй.", "ja": "該当する製品が見つかりませんでした。" },
     "resetFilters": { "en": "Reset Filters", "mn": "Шүүлтүүр цэвэрлэх", "ja": "フィルターをリセット" },
-    "loadMore": { "en": "Load More Products", "mn": "Цааш үзэх", "ja": "さらに読み込む" }
+    "prevPage": { "en": "Previous page", "mn": "Өмнөх хуудас", "ja": "前のページ" },
+    "nextPage": { "en": "Next page", "mn": "Дараагийн хуудас", "ja": "次のページ" }
   },
   "instructions": {
     "title": { "en": "Instruction Manuals & Documentation", "mn": "Төхөөрөмжийн заавар ба баримт бичиг", "ja": "取扱説明書・ドキュメント" },
@@ -128,7 +127,7 @@
     "sending": { "en": "Sending...", "mn": "Илгээж байна...", "ja": "送信中..." },
     "successMessage": { "en": "Thank you! Your inquiry has been sent successfully. Our team will contact you within 24 business hours.", "mn": "Баярлалаа! Таны хүсэлтийг хүлээн авлаа. Манай инженерийн баг ажлын 24 цагийн дотор эргэн холбогдох болно.", "ja": "お問い合わせありがとうございます。内容を確認の上、通常24時間以内に担当者よりご連絡いたします。" },
     "addressTitle": { "en": "Headquarters & Demonstration Lab", "mn": "Төв оффис ба Туршилтын Лаборатори", "ja": "本社・デモルーム" },
-    "addressValue": { "en": "Lab 401, University Street 1, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, or Room 401, Building I, National University of Mongolia", "mn": "Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их сургуулийн гудамж - 1, Лаб 401 эсвэл Монгол Улсын Их Сургуулийн хичээлийн I байр, 401 тоот", "ja": "ウランバートル市スフバートル区第8ホロー 大学通り1 ラボ401（モンゴル国立大学 第1校舎401号室）" },
+    "addressValue": { "en": "University Street, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, Room 401, Building I, National University of Mongolia", "mn": "Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их сургуулийн гудамж, Монгол Улсын Их Сургуулийн хичээлийн I байр, 401 тоот", "ja": "ウランバートル市スフバートル区第8ホロー 大学通り モンゴル国立大学 第1校舎401号室" },
     "hoursTitle": { "en": "Working Hours", "mn": "Ажлын цаг", "ja": "営業時間" },
     "hoursValue": { "en": "Monday – Friday: 09:00 – 18:00 (GMT+8)", "mn": "Даваа – Баасан: 09:00 – 18:00", "ja": "月曜日〜金曜日: 09:00〜18:00" },
     "faqTitle": { "en": "Frequently Asked Questions", "mn": "Түгээмэл асуултууд", "ja": "よくあるご質問" }

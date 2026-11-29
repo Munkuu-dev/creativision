@@ -13,7 +13,8 @@ function rowToProduct(r: Row): AdminProduct {
     description: String(r.description),
     description_en: String(r.description_en),
     description_jp: String(r.description_jp),
-    category: r.category as AdminProduct["category"],
+    // Rows saved under the former categories count as general products.
+    category: r.category === "kenis" ? "kenis" : "general",
     subject: r.subject as AdminProduct["subject"],
     image: String(r.image),
     manualPdf: optional(r.manual_pdf),

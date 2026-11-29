@@ -3,7 +3,7 @@
 1. Open the sheet → **Extensions → Apps Script**, replace the code with:
 
 ```js
-const SECRET = "CHANGE_ME"; // same value as GOOGLE_SHEET_SECRET in .env.local
+const SECRET = "CHANGE_ME"; // same value as SECRET in .env
 
 function doPost(e) {
   const d = JSON.parse(e.postData.contents);
@@ -22,9 +22,11 @@ function out(o) {
 ```
 
 2. **Deploy → New deployment → Web app**; Execute as: **Me**, Who has access: **Anyone**. Copy the `/exec` URL.
-3. Add to `.env.local` and restart `next dev`:
+3. Add to `.env` or `.env.local` and restart `next dev`:
 
 ```
-GOOGLE_SHEET_WEBHOOK_URL=https://script.google.com/macros/s/XXXX/exec
-GOOGLE_SHEET_SECRET=CHANGE_ME
+SHEET=https://script.google.com/macros/s/XXXX/exec
+SECRET=CHANGE_ME
 ```
+
+`GOOGLE_SHEET_WEBHOOK_URL` and `GOOGLE_SHEET_SECRET` are still read as fallbacks when `SHEET` / `SECRET` are not set.

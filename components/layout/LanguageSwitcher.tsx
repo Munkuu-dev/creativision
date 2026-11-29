@@ -10,10 +10,10 @@ export function LanguageSwitcher() {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const languages: { code: Language; label: string; flag: string }[] = [
-    { code: "en", label: "English", flag: "🇬🇧" },
-    { code: "mn", label: "Монгол", flag: "🇲🇳" },
-    { code: "ja", label: "日本語", flag: "🇯🇵" },
+  const languages: { code: Language; label: string }[] = [
+    { code: "mn", label: "MN" },
+    { code: "en", label: "EN" },
+    { code: "ja", label: "JP" },
   ];
 
   const currentLang = languages.find((l) => l.code === language) || languages[0];
@@ -37,13 +37,13 @@ export function LanguageSwitcher() {
         aria-expanded={isOpen}
         aria-label="Select language"
       >
-        <span className="text-sm">{currentLang.flag}</span>
-        <span className="uppercase tracking-wider">{currentLang.code === "mn" ? "МОН" : currentLang.code.toUpperCase()}</span>
+        <GlobeIcon size={16} className="text-sky-600" />
+        <span className="tracking-wider">{currentLang.label}</span>
         <ChevronDownIcon size={14} className={`text-slate-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-40 rounded-xl bg-white shadow-xl ring-1 ring-black/5 divide-y divide-slate-100 z-50 animate-fade-in border border-slate-100 overflow-hidden">
+        <div className="absolute right-0 mt-2 w-24rounded-xl bg-white shadow-xl ring-1 ring-black/5 divide-y divide-slate-100 z-50 animate-fade-in border border-slate-100 overflow-hidden">
           <div className="py-1">
             {languages.map((lang) => {
               const isSelected = lang.code === language;
@@ -58,10 +58,7 @@ export function LanguageSwitcher() {
                     isSelected ? "bg-sky-50 text-sky-700 font-bold" : "text-slate-700 hover:bg-slate-50"
                   }`}
                 >
-                  <span className="flex items-center gap-2">
-                    <span className="text-base">{lang.flag}</span>
-                    <span>{lang.label}</span>
-                  </span>
+                  <span className="tracking-wider">{lang.label}</span>
                   {isSelected && <CheckIcon size={14} className="text-sky-600" />}
                 </button>
               );

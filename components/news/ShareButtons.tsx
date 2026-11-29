@@ -1,18 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import {
-  CopyIcon,
-  CheckIcon,
-  SocialTwitterIcon,
-  SocialLinkedinIcon,
-  SocialFacebookIcon,
-  ShareIcon,
-} from "@/components/ui/Icons";
+import { CopyIcon, ShareIcon } from "@/components/ui/Icons";
 import { Toast } from "@/components/ui/Toast";
 import { useLanguage } from "@/context/LanguageContext";
 
-export function ShareButtons({ title }: { title: string }) {
+export function ShareButtons() {
   const { t } = useLanguage();
   const [toastOpen, setToastOpen] = useState(false);
 
@@ -22,8 +15,6 @@ export function ShareButtons({ title }: { title: string }) {
       setToastOpen(true);
     }
   };
-
-  const getUrl = () => (typeof window !== "undefined" ? window.location.href : "");
 
   return (
     <>
@@ -42,39 +33,6 @@ export function ShareButtons({ title }: { title: string }) {
           <CopyIcon size={14} />
           <span>{t("news.copyLink")}</span>
         </button>
-
-        {/* Twitter */}
-        <a
-          href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(getUrl())}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="p-2 rounded-lg border border-slate-200 bg-white hover:bg-sky-50 hover:text-sky-600 text-slate-700 transition-colors shadow-sm"
-          aria-label="Share on Twitter"
-        >
-          <SocialTwitterIcon size={14} />
-        </a>
-
-        {/* LinkedIn */}
-        <a
-          href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(getUrl())}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="p-2 rounded-lg border border-slate-200 bg-white hover:bg-sky-50 hover:text-sky-700 text-slate-700 transition-colors shadow-sm"
-          aria-label="Share on LinkedIn"
-        >
-          <SocialLinkedinIcon size={14} />
-        </a>
-
-        {/* Facebook */}
-        <a
-          href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(getUrl())}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="p-2 rounded-lg border border-slate-200 bg-white hover:bg-blue-50 hover:text-blue-600 text-slate-700 transition-colors shadow-sm"
-          aria-label="Share on Facebook"
-        >
-          <SocialFacebookIcon size={14} />
-        </a>
       </div>
 
       <Toast

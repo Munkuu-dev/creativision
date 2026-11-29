@@ -9,9 +9,8 @@ import {
   MailIcon,
   PhoneIcon,
   MapPinIcon,
-  SocialTwitterIcon,
-  SocialLinkedinIcon,
   SocialFacebookIcon,
+  SocialInstagramIcon,
   ShieldCheckIcon,
 } from "@/components/ui/Icons";
 import { Modal } from "@/components/ui/Modal";
@@ -19,7 +18,6 @@ import companyData from "@/data/company.json";
 
 export function Footer() {
   const { t, getLocalized } = useLanguage();
-  const [privacyOpen, setPrivacyOpen] = useState(false);
   const [termsOpen, setTermsOpen] = useState(false);
 
   return (
@@ -43,7 +41,7 @@ export function Footer() {
                   creati<span className="text-sky-400 font-bold">Vision</span>
                 </span>
                 <span className="text-[10px] uppercase font-bold tracking-widest text-slate-400 -mt-0.5">
-                  Scientific Instruments
+                  Startup company at NUM
                 </span>
               </div>
             </Link>
@@ -59,31 +57,22 @@ export function Footer() {
             {/* Social Icons */}
             <div className="flex items-center gap-3 pt-3">
               <a
-                href="https://twitter.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-slate-800 hover:bg-sky-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors"
-                aria-label="Twitter"
-              >
-                <SocialTwitterIcon size={16} />
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-slate-800 hover:bg-sky-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors"
-                aria-label="LinkedIn"
-              >
-                <SocialLinkedinIcon size={16} />
-              </a>
-              <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/creativision.NUMTEK"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-lg bg-slate-800 hover:bg-blue-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors"
                 aria-label="Facebook"
               >
                 <SocialFacebookIcon size={16} />
+              </a>
+              <a
+                href="https://www.instagram.com/creativision.num/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-slate-800 hover:bg-pink-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors"
+                aria-label="Instagram"
+              >
+                <SocialInstagramIcon size={16} />
               </a>
             </div>
           </div>
@@ -105,11 +94,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/instructions" className="hover:text-sky-400 transition-colors">
-                  {t("nav.instructions")}
-                </Link>
-              </li>
-              <li>
                 <Link href="/news" className="hover:text-sky-400 transition-colors">
                   {t("nav.news")}
                 </Link>
@@ -128,26 +112,6 @@ export function Footer() {
               {t("footer.support")}
             </h3>
             <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link href="/instructions" className="hover:text-teal-400 transition-colors">
-                  {t("instructions.title")}
-                </Link>
-              </li>
-              <li>
-                <Link href="/instructions/biostellar-1000-manual" className="hover:text-teal-400 transition-colors">
-                  Microscope Guide (PDF)
-                </Link>
-              </li>
-              <li>
-                <Link href="/instructions/spectrovis-721-manual" className="hover:text-teal-400 transition-colors">
-                  Spectrophotometer Manual
-                </Link>
-              </li>
-              <li>
-                <Link href="/instructions/linear-air-track-manual" className="hover:text-teal-400 transition-colors">
-                  Air Track Kinematics Setup
-                </Link>
-              </li>
               <li>
                 <Link href="/contact#faq" className="hover:text-teal-400 transition-colors">
                   FAQ & Installation
@@ -194,12 +158,6 @@ export function Footer() {
           <p>{t("footer.copyright")}</p>
           <div className="flex items-center space-x-6">
             <button
-              onClick={() => setPrivacyOpen(true)}
-              className="hover:text-slate-300 transition-colors underline-offset-4 hover:underline"
-            >
-              {t("footer.privacy")}
-            </button>
-            <button
               onClick={() => setTermsOpen(true)}
               className="hover:text-slate-300 transition-colors underline-offset-4 hover:underline"
             >
@@ -208,30 +166,6 @@ export function Footer() {
           </div>
         </div>
       </div>
-
-      {/* Privacy Policy Modal */}
-      <Modal
-        isOpen={privacyOpen}
-        onClose={() => setPrivacyOpen(false)}
-        title={t("footer.privacy")}
-        maxWidth="lg"
-      >
-        <div className="space-y-3 text-sm text-slate-600 leading-relaxed max-h-[60vh] overflow-y-auto pr-2">
-          <p className="font-semibold text-slate-900">
-            EduLab Technologies Data Protection & Privacy Commitment
-          </p>
-          <p>
-            We take your privacy seriously. Any inquiry information submitted through quote requests
-            or technical documentation downloads is strictly utilized for direct customer support,
-            warranty verification, and service logistics.
-          </p>
-          <p>
-            We never sell, rent, or distribute personal information or institutional records to
-            third-party marketers. All sensitive data is handled in compliance with international
-            privacy standards.
-          </p>
-        </div>
-      </Modal>
 
       {/* Terms Modal */}
       <Modal

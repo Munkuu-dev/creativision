@@ -1,44 +1,18 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useContent } from "@/context/ContentContext";
 import { NewsCard } from "@/components/news/NewsCard";
-import { SearchIcon } from "@/components/ui/Icons";
 
 export default function NewsListPage() {
-  const { t, getLocalized } = useLanguage();
+  const { t } = useLanguage();
   const { news: newsData } = useContent();
 
-  const [selectedCategory, setSelectedCategory] = useState("all");
-  const [searchQuery, setSearchQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(6);
 
-  const categories = [
-    { id: "all", label: t("news.allNews") },
-    { id: "education", label: "Education & STEM / Сургалт" },
-    { id: "product", label: "Product Launches / Шинэ бүтээгдэхүүн" },
-    { id: "event", label: "Events & Workshops / Чуулган" },
-    { id: "research", label: "Quality & Standards / Чанар" },
-  ];
-
-  const filteredNews = useMemo(() => {
-    return newsData.filter((article) => {
-      if (selectedCategory !== "all" && article.category !== selectedCategory) {
-        return false;
-      }
-      if (searchQuery.trim()) {
-        const q = searchQuery.toLowerCase();
-        const title = getLocalized(article.title).toLowerCase();
-        const excerpt = getLocalized(article.excerpt).toLowerCase();
-        return title.includes(q) || excerpt.includes(q);
-      }
-      return true;
-    });
-  }, [selectedCategory, searchQuery, getLocalized]);
-
-  const displayedArticles = filteredNews.slice(0, visibleCount);
-  const hasMore = visibleCount < filteredNews.length;
+  const displayedArticles = newsData.slice(0, visibleCount);
+  const hasMore = visibleCount < newsData.length;
 
   return (
     <div className="py-12 bg-slate-50 min-h-screen">
@@ -54,44 +28,6 @@ export default function NewsListPage() {
           <p className="mt-2 text-sm sm:text-base text-slate-600">
             {t("news.subtitle")}
           </p>
-        </div>
-
-        {/* Filter & Search Bar */}
-        <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs mb-10 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
-          {/* Search */}
-          <div className="relative flex-1 max-w-md">
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search news, articles, and workshops..."
-              className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500"
-            />
-            <SearchIcon size={18} className="absolute left-3.5 top-3 text-slate-600" />
-          </div>
-
-          {/* Categories */}
-          <div className="flex flex-wrap items-center gap-1.5">
-            {categories.map((cat) => {
-              const isActive = selectedCategory === cat.id;
-              return (
-                <button
-                  key={cat.id}
-                  onClick={() => {
-                    setSelectedCategory(cat.id);
-                    setVisibleCount(6);
-                  }}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
-                    isActive
-                      ? "bg-sky-600 text-white shadow-xs"
-                      : "bg-slate-100 text-slate-600 hover:bg-slate-200/70"
-                  }`}
-                >
-                  {cat.label}
-                </button>
-              );
-            })}
-          </div>
         </div>
 
         {/* Articles Grid */}

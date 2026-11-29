@@ -16,9 +16,9 @@ const clip = (v: unknown, n: number) => String(v ?? "").trim().slice(0, n);
 
 /** Validates a quote request and appends it as a row to the Google Sheet (via an Apps Script web app). */
 export async function submitQuote(input: QuoteInput): Promise<QuoteState> {
-  const url = process.env.GOOGLE_SHEET_WEBHOOK_URL;
-  const secret = process.env.GOOGLE_SHEET_SECRET ?? "";
-  if (!url) return { ok: false, error: "Quote form is not configured (GOOGLE_SHEET_WEBHOOK_URL)." };
+  const url = process.env.SHEET || process.env.GOOGLE_SHEET_WEBHOOK_URL;
+  const secret = process.env.SECRET || process.env.GOOGLE_SHEET_SECRET || "";
+  if (!url) return { ok: false, error: "Quote form is not configured (SHEET)." };
 
   const name = clip(input.name, 200);
   const email = clip(input.email, 200);

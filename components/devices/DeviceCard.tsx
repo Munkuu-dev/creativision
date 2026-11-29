@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Device } from "@/lib/types";
 import { useLanguage } from "@/context/LanguageContext";
-import { ArrowRightIcon, FileTextIcon, ShieldCheckIcon } from "@/components/ui/Icons";
+import { ArrowRightIcon, ShieldCheckIcon } from "@/components/ui/Icons";
 import { QuoteRequestModal } from "./QuoteRequestModal";
 
 interface DeviceCardProps {
@@ -86,24 +86,13 @@ export function DeviceCard({ device, selected = false, onToggleSelect }: DeviceC
 
           {/* Action Row */}
           <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
-            {device.instructionSlug ? (
-              <Link
-                href={`/instructions/${device.instructionSlug}`}
-                className="inline-flex items-center gap-1 text-xs font-semibold text-teal-600 hover:text-teal-700 transition-colors"
-                title="View PDF Manual"
-              >
-                <FileTextIcon size={14} />
-                <span>Manual</span>
-              </Link>
-            ) : (
-              <button
-                type="button"
-                onClick={() => setQuoteModalOpen(true)}
-                className="text-xs font-semibold text-slate-500 hover:text-sky-600 transition-colors"
-              >
-                Quote
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => setQuoteModalOpen(true)}
+              className="text-xs font-semibold text-slate-500 hover:text-sky-600 transition-colors"
+            >
+              Quote
+            </button>
 
             <Link
               href={`/devices/${device.slug}`}

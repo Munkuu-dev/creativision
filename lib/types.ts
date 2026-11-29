@@ -18,7 +18,7 @@ export interface Device {
   modelNumber: string;
   shortDescription: LocalizedString;
   fullDescription: LocalizedString;
-  category: "education" | "laboratory" | "analytical" | "optics";
+  category: "general" | "kenis";
   categoryName: LocalizedString;
   subject: "physics" | "chemistry" | "biology" | "stem";
   subjectName: LocalizedString;
@@ -26,40 +26,10 @@ export interface Device {
   images: string[];
   specs: SpecificationItem[];
   features: LocalizedString[];
-  instructionSlug?: string;
   manualFileSize?: string;
   pdfManualUrl?: string;
   videoUrl?: string;
   tags: string[];
-}
-
-export interface InstructionStep {
-  stepNumber: number;
-  title: LocalizedString;
-  description: LocalizedString;
-  tip?: LocalizedString;
-}
-
-export interface InstructionManual {
-  id: string;
-  slug: string;
-  title: LocalizedString;
-  deviceSlug: string;
-  deviceName: LocalizedString;
-  category: string;
-  subject: string;
-  fileSize: string;
-  version: string;
-  updatedAt: string;
-  supportedLanguages: ("EN" | "МОН" | "日本語")[];
-  totalPages: number;
-  pdfUrl: string;
-  videoEmbedUrl?: string;
-  videoTitle?: LocalizedString;
-  overview: LocalizedString;
-  safetyAdvisories: LocalizedString[];
-  steps: InstructionStep[];
-  troubleshooting: { issue: LocalizedString; solution: LocalizedString }[];
 }
 
 export interface NewsArticle {
