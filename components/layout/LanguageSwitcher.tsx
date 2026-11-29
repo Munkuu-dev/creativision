@@ -43,7 +43,7 @@ export function LanguageSwitcher() {
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 mt-2 w-24rounded-xl bg-white shadow-xl ring-1 ring-black/5 divide-y divide-slate-100 z-50 animate-fade-in border border-slate-100 overflow-hidden">
+        <div className="absolute right-0 mt-2 w-24 rounded-xl bg-white shadow-xl ring-1 ring-black/5 divide-y divide-slate-100 z-50 animate-fade-in border border-slate-100 overflow-hidden">
           <div className="py-1">
             {languages.map((lang) => {
               const isSelected = lang.code === language;

@@ -237,7 +237,7 @@ export function Header() {
             {/* Quote Action */}
             <Link
               href="/devices#select"
-              className="inline-flex items-center gap-1.5 px-4 py-2rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
             >
               <span>{t("nav.quote")}</span>
               <ArrowRightIcon size={14} />
@@ -312,7 +312,7 @@ export function Header() {
               <Link
                 href="/devices#select"
                 onClick={() => setMobileMenuOpen(false)}
-                className="w-full flexitems-center justify-center gap-2 py-3 rounded-xl bg-sky-600 text-white text-sm font-semibold shadow-md active:scale-95 transition-transform"
+                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-sky-600 text-white text-sm font-semibold shadow-md active:scale-95 transition-transform"
               >
                 <span>{t("nav.quote")}</span>
                 <ArrowRightIcon size={16} />
