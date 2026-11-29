@@ -41,9 +41,9 @@ const services = [
 ];
 
 const teamPhotoCaption = {
-  en: "The creatiVision team at the Faculty and Student Startup 2023 program (NUM Startup Lab 3.0)",
-  mn: "creatiVision баг “Багш, оюутны стартап-2023” (NUM Startup Lab 3.0) хөтөлбөрт",
-  ja: "「教員・学生スタートアップ2023」(NUM Startup Lab 3.0) でのcreatiVisionチーム",
+  en: "The CreatiVision team at the Faculty and Student Startup 2023 program (NUM Startup Lab 3.0)",
+  mn: "CreatiVision баг “Багш, оюутны стартап-2023” (NUM Startup Lab 3.0) хөтөлбөрт",
+  ja: "「教員・学生スタートアップ2023」(NUM Startup Lab 3.0) でのCreatiVisionチーム",
 };
 
 export default function ContactPage() {
@@ -52,13 +52,38 @@ export default function ContactPage() {
 
   return (
     <div className="bg-slate-50">
-      {/* Header */}
-      <section className="bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            {t("contact.title")}
-          </h1>
-          <p className="mt-3 text-slate-600 max-w-2xl">{t("about.subtitle")}</p>
+      {/* About us */}
+      <section
+        id="about"
+        className="relative overflow-hidden bg-gradient-to-br from-indigo-700 via-sky-700 to-teal-600 text-white"
+      >
+        {/* Decorative colour glows */}
+        <div aria-hidden="true" className="pointer-events-none absolute -top-24 -left-24 h-80 w-80 rounded-full bg-fuchsia-500/40 blur-3xl" />
+        <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 right-0 h-96 w-96 rounded-full bg-amber-300/30 blur-3xl" />
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 lg:grid-cols-2 items-center">
+          <div>
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
+              {t("nav.about")}
+            </h1>
+            <div aria-hidden="true" className="mt-3 mb-6 h-1.5 w-24 rounded-full bg-gradient-to-r from-amber-300 via-pink-400 to-fuchsia-400" />
+            <p className="rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md p-5 sm:p-6 text-sm sm:text-base text-white leading-relaxed shadow-lg">
+              {t("home.aboutSnippetText")}
+            </p>
+          </div>
+          <figure>
+            <Image
+              src="/images/team-startup-2023.jpg"
+              alt={getLocalized(teamPhotoCaption)}
+              width={2048}
+              height={1748}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="w-full h-auto rounded-3xl shadow-2xl border-4 border-white/40"
+            />
+            <figcaption className="mt-3 text-center text-xs text-white/90">
+              {getLocalized(teamPhotoCaption)}
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -123,33 +148,6 @@ export default function ContactPage() {
               <p className="mt-2 text-sm text-slate-600 leading-relaxed">{getLocalized(f.answer)}</p>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* About us */}
-      <section id="about" className="bg-white border-t border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 lg:grid-cols-2 items-center">
-          <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
-              {t("nav.about")}
-            </h2>
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              {t("home.aboutSnippetText")}
-            </p>
-          </div>
-          <figure>
-            <Image
-              src="/images/team-startup-2023.jpg"
-              alt={getLocalized(teamPhotoCaption)}
-              width={2048}
-              height={1748}
-              sizes="(min-width: 1024px) 50vw, 100vw"
-              className="w-full h-auto rounded-3xl shadow-xl border-4 border-slate-100"
-            />
-            <figcaption className="mt-3 text-center text-xs text-slate-500">
-              {getLocalized(teamPhotoCaption)}
-            </figcaption>
-          </figure>
         </div>
       </section>
     </div>

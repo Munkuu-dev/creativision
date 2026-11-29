@@ -93,7 +93,7 @@ export function Header() {
             <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-white border border-slate-200/90 p-1 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
               <Image
                 src="/logo.png"
-                alt="creatiVision Logo"
+                alt="CreatiVision Logo"
                 width={56}
                 height={56}
                 className="w-full h-full object-contain"
@@ -102,7 +102,7 @@ export function Header() {
             </div>
             <div className="flex flex-col">
               <span className="font-extrabold text-2xl tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
-                creati<span className="text-sky-600 font-bold">Vision</span>
+                Creati<span className="text-sky-600 font-bold">Vision</span>
               </span>
               <span className="font-[Arial,Helvetica,sans-serif] text-[11px] font-bold text-slate-500 -mt-0.5">
                 Startup company at NUM

@@ -5,7 +5,7 @@ import { logout } from "@/app/admin/actions";
 import { AdminNavLinks } from "./AdminNavLinks";
 
 export const metadata: Metadata = {
-  title: "Admin | creatiVision",
+  title: "Admin | CreatiVision",
   robots: { index: false, follow: false },
 };
 

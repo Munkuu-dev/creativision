@@ -20,12 +20,12 @@
     "featuredSubtitle": { "en": "Carefully selected high-precision educational and research equipment for modern laboratories.", "mn": "Орчин үеийн лаборатори болон сургалтын орчинд зориулагдсан өндөр нарийвчлалтай тоног төхөөрөмжүүд.", "ja": "教育現場から最先端研究まで対応する、信頼性の高い理化学機器。" },
     "viewAllDevices": { "en": "View All Products", "mn": "Бүх бүтээгдэхүүнийг үзэх", "ja": "すべての製品を見る" },
     "aboutSnippetTitle": { "en": "Advancing STEM Education & Scientific Discovery", "mn": "STEM Боловсрол ба Шинжлэх Ухааны Хөгжил", "ja": "STEM教育と科学的探究の発展に貢献" },
-    "aboutSnippetText": { "en": "creatiVision LLC is a startup company founded in 2023 at the National University of Mongolia by a joint team of faculty members and students. To improve the quality and accessibility of natural science and engineering technology courses, the company set out to manufacture and put into use subject-specific teaching aids built on modern, advanced technology.", "mn": "Гарааны Креативишн ХХК нь Монгол Улсын Их Сургуулийн дэргэд багш, оюутны хамтарсан бүрэлдэхүүнтэйгээр 2023 онд үүсгэн байгуулагдсан. Тус компани нь байгалийн ухаан, инженер технологийн хичээлийн сургалтын чанар, хүртээмжийг дээшлүүлэх зорилгоор тухайн судлагдахуун сэдвийн хүрээнд ашиглагдах сургалтын хэрэглэгдэхүүнүүдийг орчин үеийн дэвшилтэт технологид суурилан үйлдвэрлэж, хэрэглээнд нэвтрүүлэх зорилт тавин үйл ажиллагаа эхлүүлсэн.", "ja": "スタートアップ企業であるcreatiVision LLCは、教員と学生の共同チームにより、2023年にモンゴル国立大学で設立されました。当社は、自然科学および工学技術分野の授業の質とアクセス向上を目的として、各学習テーマに対応した教材を最新の先端技術に基づいて製造し、教育現場に導入することを目標に事業を開始しました。" },
+    "aboutSnippetText": { "en": "CreatiVision LLC is a startup company founded in 2023 at the National University of Mongolia by a joint team of faculty members and students. To improve the quality and accessibility of natural science and engineering technology courses, the company set out to manufacture and put into use subject-specific teaching aids built on modern, advanced technology.", "mn": "Гарааны Креативишн ХХК нь МУИС-ийн дэргэд багш, оюутны хамтарсан бүрэлдэхүүнтэйгээр 2023 онд үүсгэн байгуулагдсан. Тус компани нь байгалийн ухаан, инженер технологийн хичээлийн сургалтын чанар, хүртээмжийг дээшлүүлэх зорилгоор тухайн судлагдахуун сэдвийн хүрээнд ашиглагдах сургалтын хэрэглэгдэхүүнүүдийг орчин үеийн дэвшилтэт технологид суурилан үйлдвэрлэж, хэрэглээнд нэвтрүүлэх зорилт тавин үйл ажиллагаа эхлүүлсэн.", "ja": "スタートアップ企業であるCreatiVision LLCは、教員と学生の共同チームにより、2023年にモンゴル国立大学で設立されました。当社は、自然科学および工学技術分野の授業の質とアクセス向上を目的として、各学習テーマに対応した教材を最新の先端技術に基づいて製造し、教育現場に導入することを目標に事業を開始しました。" },
     "learnMoreAbout": { "en": "Learn More About Us", "mn": "Бидний тухай дэлгэрэнгүй", "ja": "会社案内を見る" },
     "stats": {
-      "experience": { "label": { "en": "Years of Experience", "mn": "Жилийн туршлага", "ja": "年の実績" }, "value": "14+" },
-      "products": { "label": { "en": "Certified Instruments", "mn": "Баталгаат төхөөрөмжүүд", "ja": "認証機器ラインナップ" }, "value": "260+" },
-      "clients": { "label": { "en": "Schools & Research Labs", "mn": "Сургууль, Хүрээлэнгүүд", "ja": "導入校・研究機関" }, "value": "480+" },
+      "experience": { "label": { "en": "Years of Experience", "mn": "Жилийн туршлага", "ja": "年の実績" }, "value": "3+" },
+      "products": { "label": { "en": "Certified Instruments", "mn": "Баталгаат төхөөрөмжүүд", "ja": "認証機器ラインナップ" }, "value": "20+" },
+      "warranty": { "label": { "en": "Warranty Period (Months)", "mn": "Баталгаат хугацаа (сар)", "ja": "保証期間（ヶ月）" }, "value": "24+" },
       "satisfaction": { "label": { "en": "Client Satisfaction Rate", "mn": "Хэрэглэгчийн сэтгэл ханамж", "ja": "顧客満足度" }, "value": "99.4%" }
     },
     "instructionsTitle": { "en": "Instruction Manuals & Interactive Guides", "mn": "Гарын авлага, Зааварчилгаа", "ja": "取扱説明書・オンラインガイド" },
@@ -101,7 +101,7 @@
     "minRead": { "en": "min read", "mn": "мин унших", "ja": "分で読める" }
   },
   "about": {
-    "title": { "en": "About creatiVision", "mn": "creatiVision Компанийн Тухай", "ja": "creatiVisionについて" },
+    "title": { "en": "About CreatiVision", "mn": "CreatiVision Компанийн Тухай", "ja": "CreatiVisionについて" },
     "subtitle": { "en": "Equipping the next generation of scientists and engineers with world-class laboratory instruments.", "mn": "Ирээдүйн шинжлэх ухааны мэргэжилтнүүд, инженерүүдийг дэлхийн жишигт нийцсэн лабораторийн төхөөрөмжөөр хангаж байна.", "ja": "世界水準の理化学機器で、次世代の科学者・エンジニアの育成を支えます。" },
     "missionTitle": { "en": "Our Mission", "mn": "Бидний Эрхэм Зорилго", "ja": "私たちのミッション" },
     "missionText": { "en": "To accelerate scientific education and research excellence by providing certified, reliable, and accessible laboratory instruments alongside practical learning documentation.", "mn": "Баталгаажсан, найдвартай, хүртээмжтэй лабораторийн тоног төхөөрөмж болон монгол хэл дээрх туршилтын гарын авлагаар хангах замаар байгалийн ухааны боловсролын чанарыг ахиулах.", "ja": "信頼性の高い認証機器とわかりやすいマニュアルを通じて、科学教育の質の向上と研究の発展を促進します。" },
@@ -139,6 +139,6 @@
     "contactInfo": { "en": "Contact Information", "mn": "Холбоо барих", "ja": "お問い合わせ先" },
     "privacy": { "en": "Privacy Policy", "mn": "Нууцлалын бодлого", "ja": "プライバシーポリシー" },
     "terms": { "en": "Terms of Service", "mn": "Үйлчилгээний нөхцөл", "ja": "利用規約" },
-    "copyright": { "en": "© 2026 creatiVision Co., Ltd. All rights reserved.", "mn": "© 2026 creatiVision ХХК. Бүх эрх хуулиар хамгаалагдсан.", "ja": "© 2026 creatiVision Co., Ltd. All rights reserved." }
+    "copyright": { "en": "© 2026 CreatiVision Co., Ltd. All rights reserved.", "mn": "© 2026 CreatiVision ХХК. Бүх эрх хуулиар хамгаалагдсан.", "ja": "© 2026 CreatiVision Co., Ltd. All rights reserved." }
   }
 }

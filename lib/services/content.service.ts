@@ -60,7 +60,7 @@ export function adminNewsToArticle(n: AdminNews): NewsArticle {
     categoryName: NEWS_CATEGORY_NAMES[n.category],
     publishedAt: n.publishedAt,
     author: x.author ?? {
-      name: { en: "creatiVision", mn: "creatiVision", ja: "creatiVision" },
+      name: { en: "CreatiVision", mn: "CreatiVision", ja: "CreatiVision" },
       role: { en: "Newsroom", mn: "Мэдээний алба", ja: "ニュース編集部" },
       avatar: "/logo.png",
     },

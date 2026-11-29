@@ -30,7 +30,7 @@ export function Footer() {
               <div className="w-13 h-13 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-lg overflow-hidden">
                 <Image
                   src="/logo.png"
-                  alt="creatiVision Logo"
+                  alt="CreatiVision Logo"
                   width={52}
                   height={52}
                   className="w-full h-full object-contain"
@@ -38,7 +38,7 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-2xl tracking-tight text-white">
-                  creati<span className="text-sky-400 font-bold">Vision</span>
+                  Creati<span className="text-sky-400 font-bold">Vision</span>
                 </span>
                 <span className="text-[10px] uppercase font-bold tracking-widest text-slate-400 -mt-0.5">
                   Startup company at NUM

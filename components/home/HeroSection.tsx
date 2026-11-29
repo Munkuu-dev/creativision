@@ -25,10 +25,9 @@ export function HeroSection() {
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
-              <span>{t("home.heroTitle1")} </span>
-              <span className="bg-gradient-to-r from-sky-600 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
-                {t("home.heroTitle2")}
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black italic tracking-tight leading-[1.12]">
+              <span className="text-flow-gradient">
+                {t("home.heroTitle1")} {t("home.heroTitle2")}
               </span>
             </h1>
 

@@ -7,7 +7,7 @@ import { getAllDevices, getAllNews } from "@/lib/services/content.service";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "creatiVision | Educational & Laboratory Instruments",
+  title: "CreatiVision | Educational & Laboratory Instruments",
   description:
     "Leading provider of high-precision laboratory and STEM educational equipment, instruction videos, and scientific equipment news across Mongolia and Asia.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "Mongolia lab instruments",
   ],
   openGraph: {
-    title: "creatiVision | Educational & Laboratory Instruments",
+    title: "CreatiVision | Educational & Laboratory Instruments",
     description:
       "Modern educational and research laboratory equipment, manuals with in-page PDF viewer, and scientific news.",
     type: "website",

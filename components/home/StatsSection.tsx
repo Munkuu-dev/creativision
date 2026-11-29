@@ -6,7 +6,7 @@ import { AwardIcon, MicroscopeIcon, SparklesIcon, ShieldCheckIcon } from "@/comp
 
 export function StatsSection() {
   const { t } = useLanguage();
-  const [counts, setCounts] = useState({ exp: 0, prod: 0, client: 0, sat: 0 });
+  const [counts, setCounts] = useState({ exp: 0, prod: 0, warranty: 0, sat: 0 });
 
   useEffect(() => {
     const duration = 1200;
@@ -18,15 +18,15 @@ export function StatsSection() {
       step++;
       const progress = step / steps;
       setCounts({
-        exp: Math.round(14 * progress),
-        prod: Math.round(260 * progress),
-        client: Math.round(480 * progress),
+        exp: Math.round(3 * progress),
+        prod: Math.round(20 * progress),
+        warranty: Math.round(24 * progress),
         sat: +(99.4 * progress).toFixed(1),
       });
 
       if (step >= steps) {
         clearInterval(timer);
-        setCounts({ exp: 14, prod: 260, client: 480, sat: 99.4 });
+        setCounts({ exp: 3, prod: 20, warranty: 24, sat: 99.4 });
       }
     }, intervalTime);
 
@@ -38,7 +38,7 @@ export function StatsSection() {
       value: `${counts.exp}+`,
       label: t("home.stats.experience.label"),
       icon: "🏆",
-      subtext: "Since 2012",
+      subtext: "Since 2023",
     },
     {
       value: `${counts.prod}+`,
@@ -47,10 +47,10 @@ export function StatsSection() {
       subtext: "Precision Devices",
     },
     {
-      value: `${counts.client}+`,
-      label: t("home.stats.clients.label"),
-      icon: "🏫",
-      subtext: "Schools & Research Institutes",
+      value: `${counts.warranty}+`,
+      label: t("home.stats.warranty.label"),
+      icon: "🛡️",
+      subtext: "Months Warranty",
     },
     {
       value: `${counts.sat}%`,
