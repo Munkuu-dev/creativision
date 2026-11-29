@@ -3,7 +3,7 @@ import type { Device, NewsArticle } from "@/lib/types";
 /** Localised names for product / news categories and subjects (shared by admin and public site). */
 
 export const CATEGORY_NAMES: Record<Device["category"], Device["categoryName"]> = {
-  general: { en: "General Products", mn: "Энгийн бүтээгдэхүүн", ja: "一般製品" },
+  general: { en: "NUMTEK Products", mn: "NUMTEK бүтээгдэхүүн", ja: "NUMTEK製品" },
   kenis: { en: "Kenis Products", mn: "Кенисийн бүтээгдэхүүн", ja: "ケニス製品" },
 };
 
@@ -25,6 +25,6 @@ export const NEWS_CATEGORY_NAMES: Record<NewsArticle["category"], NewsArticle["c
 export const DEFAULT_WARRANTY_MONTHS = 24;
 export const MAX_WARRANTY_MONTHS = 600;
 
-export const PRODUCT_CATEGORIES =Object.keys(CATEGORY_NAMES) as Device["category"][];
+export const PRODUCT_CATEGORIES = Object.keys(CATEGORY_NAMES) as Device["category"][];
 export const PRODUCT_SUBJECTS = Object.keys(SUBJECT_NAMES) as Device["subject"][];
 export const NEWS_CATEGORIES = Object.keys(NEWS_CATEGORY_NAMES) as NewsArticle["category"][];

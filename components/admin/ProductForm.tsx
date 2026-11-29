@@ -20,7 +20,7 @@ const MAX_IMAGE = 10 * 1024 * 1024;
 const MAX_PDF = 50 * 1024 * 1024;
 
 const CATEGORIES: { value: AdminProduct["category"]; label: string }[] = [
-  { value: "general", label: "General Products" },
+  { value: "general", label: "NUMTEK Products" },
   { value: "kenis", label: "Kenis Products" },
 ];
 

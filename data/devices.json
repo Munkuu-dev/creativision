@@ -19,7 +19,7 @@
       "ja": "BioStellar-1000は、大学の生物学部、医学教育機関、高等学校向けに設計された本格派顕微鏡です。4X、10X、40X、100X（油浸）のアクロマート対物レンズ、2層式メカニカルステージ、無段階調光の3W LED照明を装備。30度傾斜・360度回転ヘッドにより長時間の観察でも快適です。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "biology",
     "subjectName": { "en": "Biology", "mn": "Биологи", "ja": "生物学" },
     "featured": true,
@@ -101,7 +101,7 @@
       "ja": "定量化学分析、生化学反応測定、水質検査、学生実習に最適な信頼モデル。1200本/mmのホログラフィック回折格子を採用し、低迷光（0.2%T未満）と優れた波長精度を実現。10〜50mmセル対応の4連セルホルダーを標準装備。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "chemistry",
     "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
     "featured": true,
@@ -183,7 +183,7 @@
       "ja": "ニュートンの運動の法則、運動量保存の法則、弾性・非弾性衝突を検証する物理教育の必須装置。微細エア孔を高精度加工した2mレール、0.1ms精度の光電式デジタルタイマー2基、静音可変速ブロアーをパッケージ。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "physics",
     "subjectName": { "en": "Physics", "mn": "Физик", "ja": "物理学" },
     "featured": true,
@@ -261,7 +261,7 @@
       "ja": "化学分析、食品安全検査、環境水質調査に不可欠な精密電極測定器。8種類の標準緩衝液を自動認識し、GLP対応の500データメモリを内蔵。耐久性の高い複合ガラス電極と独立型ステンレス温度プローブが付属します。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "chemistry",
     "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
     "featured": true,
@@ -339,7 +339,7 @@
       "ja": "静電誘導、クーロン力、電界の可視化、放電現象を劇的に実演できる静電気実験の定番。シームレスな鏡面仕上げステンレス球、高品質シリコンベルト、アース付き放電球ロッドを装備。スピード調整機能付き。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "physics",
     "subjectName": { "en": "Physics", "mn": "Физик", "ja": "物理学" },
     "featured": true,
@@ -413,7 +413,7 @@
       "ja": "臨床生化学、血液分離、細胞沈殿、学生実験に最適な汎用モデル。15ml×8本用アングルローターを標準装備。ブラシレスDCモーターにより静音性とメンテナンスフリーを実現。フタ開放防止ロックやアンバランス検知機能を搭載。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "biology",
     "subjectName": { "en": "Biology", "mn": "Биологи", "ja": "生物学" },
     "featured": true,
@@ -491,7 +491,7 @@
       "ja": "中高大のプログラミング教育およびIoT技術実習に対応。環境データロガーや自律走行ロボットを作成可能。初心者向けのブロックプログラミングからPython/C++による本格開発まで対応。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "stem",
     "subjectName": { "en": "STEM / General", "mn": "STEM / Ерөнхий", "ja": "STEM・総合科学" },
     "featured": false,
@@ -560,7 +560,7 @@
       "ja": "試薬調合や微量サンプル計量に不可欠な電磁平衡式センサーを採用。安定所要時間わずか2.5秒。温度変化を検知して自動校正する内部分銅を搭載し、常に確かな測定値を保証します。"
     },
     "category": "general",
-    "categoryName": { "en": "General Products", "mn": "Энгийн бүтээгдэхүүн", "ja": "一般製品" },
+    "categoryName": { "en": "NUMTEK Products", "mn": "NUMTEK бүтээгдэхүүн", "ja": "NUMTEK製品" },
     "subject": "chemistry",
     "subjectName": { "en": "Chemistry", "mn": "Хими", "ja": "化学" },
     "featured": false,
