@@ -14,9 +14,9 @@ import {
   deleteUpload,
   saveUpload,
 } from "@/lib/services/upload.service";
-import { NEWS_CATEGORIES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
+import { MAX_WARRANTY_MONTHS, NEWS_CATEGORIES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
 import { extractYouTubeId } from "@/lib/youtube";
-import type { AdminNews, AdminProduct } from "@/lib/types";
+import type { AdminNews, AdminProduct, SpecificationItem } from "@/lib/types";
 
 export type FormState = { error?: string } | undefined;
 
@@ -80,6 +80,28 @@ function checkFile(f: File, allowed: Record<string, string>, max: number, label:
 // Products
 // ---------------------------------------------------------------------------
 
+/**
+ * Reads the repeated spec_* inputs. Fully empty rows are skipped. Mongolian is
+ * required; blank English / Japanese text falls back to another language on the site.
+ */
+function readSpecs(formData: FormData): SpecificationItem[] | { error: string } {
+  const column = (name: string) => formData.getAll(name).map((v) => String(v).trim());
+  const keys = { mn: column("spec_key"), en: column("spec_key_en"), ja: column("spec_key_jp") };
+  const values = { mn: column("spec_value"), en: column("spec_value_en"), ja: column("spec_value_jp") };
+
+  const specs: SpecificationItem[] = [];
+  for (let i = 0; i < keys.mn.length; i++) {
+    const at = (c: typeof keys) => ({ mn: c.mn[i] ?? "", en: c.en[i] ?? "", ja: c.ja[i] ?? "" });
+    const item = { key: at(keys), value: at(values) };
+    if (![...Object.values(item.key), ...Object.values(item.value)].some(Boolean)) continue;
+    if (!item.key.mn || !item.value.mn) {
+      return { error: `Specification ${i + 1}: the Mongolian name and value are required.` };
+    }
+    specs.push(item);
+  }
+  return specs;
+}
+
 export async function saveProduct(formData: FormData): Promise<FormState> {
   await requireAdmin();
 
@@ -110,6 +132,15 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
     return { error: "Video URL must be a YouTube link (e.g. https://www.youtube.com/watch?v=…)." };
   }
 
+  const warrantyText = text(formData, "warrantyMonths");
+  const warrantyMonths = Number(warrantyText);
+  if (!/^\d+$/.test(warrantyText) || warrantyMonths > MAX_WARRANTY_MONTHS) {
+    return { error: `Warranty must be a whole number of months from 0 to ${MAX_WARRANTY_MONTHS}.` };
+  }
+
+  const specs = readSpecs(formData);
+  if ("error" in specs) return specs;
+
   const image = file(formData, "image");
   const manual = file(formData, "manualPdf");
   const removeManual = formData.get("removeManual") === "on";
@@ -137,6 +168,7 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
     image: imageUrl,
     manualPdf: manualUrl,
     videoUrl: videoUrl || undefined,
+    extra: { ...existing?.extra, warrantyMonths, specs },
     createdAt: existing?.createdAt ?? now,
     updatedAt: now,
   };

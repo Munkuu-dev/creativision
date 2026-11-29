@@ -40,6 +40,9 @@ export default function DeviceDetailPage() {
 
   const videoEmbedUrl = device.videoUrl ? youTubeEmbedUrl(device.videoUrl, true) : null;
 
+  // Without a video or features the specs table takes the full row
+  const hasMediaColumn = Boolean(device.videoUrl) || Boolean(device.features?.length);
+
   // Manuals uploaded through the admin panel are real files; the seed data's
   // /docs/*.pdf paths don't exist, so those keep the generated placeholder.
   const uploadedManualUrl = device.pdfManualUrl?.startsWith("/uploads/")
@@ -117,12 +120,14 @@ export default function DeviceDetailPage() {
 
               {/* Warranty and Certification Badges */}
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2 text-xs text-slate-600">
-                <div className="flex items-center gap-2">
-                  <ShieldCheckIcon size={16} className="text-emerald-500 shrink-0" />
-                  <span className="font-semibold text-slate-800">
-                    24-Month Manufacturer Warranty & Calibration Guarantee
-                  </span>
-                </div>
+                {device.warrantyMonths > 0 && (
+                  <div className="flex items-center gap-2">
+                    <ShieldCheckIcon size={16} className="text-emerald-500 shrink-0" />
+                    <span className="font-semibold text-slate-800">
+                      {device.warrantyMonths}-Month Manufacturer Warranty & Calibration Guarantee
+                    </span>
+                  </div>
+                )}
                 <div className="flex items-center gap-2">
                   <CheckIcon size={16} className="text-sky-500 shrink-0" />
                   <span>Includes serialized metrology inspection certificate</span>
@@ -179,54 +184,48 @@ export default function DeviceDetailPage() {
           </div>
         </div>
 
-        {/* Detailed Description & Features & Specifications Section */}
+        {/* Video, Features & Specifications Section */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16">
-          {/* Left Column: Full Description and Key Features (7 cols) */}
-          <div className="lg:col-span-7 space-y-8">
-            {/* Overview */}
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-4">
-              <h2 className="text-lg sm:text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
-                Description & Application
-              </h2>
-              <p className="text-sm text-slate-700 leading-relaxed text-justify">
-                {getLocalized(device.fullDescription)}
-              </p>
+          {/* Left Column: Video and Key Features (7 cols) */}
+          {hasMediaColumn && (
+            <div className="lg:col-span-7 space-y-8">
+              {/* Product Video */}
+              {device.videoUrl && (
+                <VideoEmbed videoUrl={device.videoUrl} videoTitle={getLocalized(device.name)} showMeta={false} />
+              )}
+
+              {/* Key Features */}
+              {device.features && device.features.length > 0 && (
+                <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-4">
+                  <h2 className="text-lg sm:text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
+                    {t("devices.features")}
+                  </h2>
+                  <ul className="space-y-3">
+                    {device.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-start gap-3">
+                        <div className="w-5 h-5 rounded-full bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 mt-0.5">
+                          <CheckIcon size={13} />
+                        </div>
+                        <span className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                          {getLocalized(feature)}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
+          )}
 
-            {/* Product Video */}
-            {device.videoUrl && (
-              <VideoEmbed videoUrl={device.videoUrl} videoTitle={getLocalized(device.name)} showMeta={false} />
-            )}
-
-            {/* Key Features */}
-            {device.features && device.features.length > 0 && (
-              <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-4">
-                <h2 className="text-lg sm:text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
-                  {t("devices.features")}
-                </h2>
-                <ul className="space-y-3">
-                  {device.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-start gap-3">
-                      <div className="w-5 h-5 rounded-full bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 mt-0.5">
-                        <CheckIcon size={13} />
-                      </div>
-                      <span className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                        {getLocalized(feature)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </div>
-
-          {/* Right Column: Technical Specifications Table (5 cols) */}
-          <div className="lg:col-span-5 space-y-4">
-            <h2 className="text-lg sm:text-xl font-bold text-slate-900 px-1">
-              {t("devices.specs")}
-            </h2>
-            <DeviceSpecsTable specs={device.specs} />
-          </div>
+          {/* Technical Specifications Table (right 5 cols, or full width) */}
+          {device.specs.length > 0 && (
+            <div className={`${hasMediaColumn ? "lg:col-span-5" : "lg:col-span-12"} space-y-4`}>
+              <h2 className="text-lg sm:text-xl font-bold text-slate-900 px-1">
+                {t("devices.specs")}
+              </h2>
+              <DeviceSpecsTable specs={device.specs} />
+            </div>
+          )}
         </div>
 
         {/* Related Products */}

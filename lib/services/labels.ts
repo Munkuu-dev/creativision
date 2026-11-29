@@ -21,6 +21,10 @@ export const NEWS_CATEGORY_NAMES: Record<NewsArticle["category"], NewsArticle["c
   event: { en: "Event", mn: "Арга хэмжээ", ja: "イベント" },
 };
 
-export const PRODUCT_CATEGORIES = Object.keys(CATEGORY_NAMES) as Device["category"][];
+/** Shown for products whose warranty has never been set in the admin. */
+export const DEFAULT_WARRANTY_MONTHS = 24;
+export const MAX_WARRANTY_MONTHS = 600;
+
+export const PRODUCT_CATEGORIES =Object.keys(CATEGORY_NAMES) as Device["category"][];
 export const PRODUCT_SUBJECTS = Object.keys(SUBJECT_NAMES) as Device["subject"][];
 export const NEWS_CATEGORIES = Object.keys(NEWS_CATEGORY_NAMES) as NewsArticle["category"][];

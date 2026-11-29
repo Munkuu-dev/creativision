@@ -1,6 +1,6 @@
 import { listNews } from "./news.service";
 import { listProducts } from "./product.service";
-import { CATEGORY_NAMES, NEWS_CATEGORY_NAMES, SUBJECT_NAMES } from "./labels";
+import { CATEGORY_NAMES, DEFAULT_WARRANTY_MONTHS, NEWS_CATEGORY_NAMES, SUBJECT_NAMES } from "./labels";
 import type { AdminNews, AdminProduct, Device, NewsArticle } from "@/lib/types";
 
 /**
@@ -29,6 +29,7 @@ export function productToDevice(p: AdminProduct): Device {
     images: [p.image, ...(x.images?.slice(1) ?? [])],
     specs: x.specs ?? [],
     features: x.features ?? [],
+    warrantyMonths: x.warrantyMonths ?? DEFAULT_WARRANTY_MONTHS,
     pdfManualUrl: p.manualPdf,
     videoUrl: p.videoUrl,
     tags: x.tags ?? [],

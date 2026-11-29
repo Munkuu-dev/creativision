@@ -13,6 +13,8 @@ import {
   formatBytes,
   inputClass,
 } from "@/components/admin/FormParts";
+import { SpecsEditor } from "@/components/admin/SpecsEditor";
+import { DEFAULT_WARRANTY_MONTHS, MAX_WARRANTY_MONTHS } from "@/lib/services/labels";
 
 const MAX_IMAGE = 10 * 1024 * 1024;
 const MAX_PDF = 50 * 1024 * 1024;
@@ -90,6 +92,33 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
             </select>
           </div>
         </div>
+      </Section>
+
+      <Section title="Warranty" hint="Shown on the product detail page. Enter 0 to hide it.">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <Label htmlFor="warrantyMonths">Warranty (months)</Label>
+            <input
+              id="warrantyMonths"
+              name="warrantyMonths"
+              type="number"
+              inputMode="numeric"
+              min={0}
+              max={MAX_WARRANTY_MONTHS}
+              step={1}
+              required
+              defaultValue={product?.extra?.warrantyMonths ?? DEFAULT_WARRANTY_MONTHS}
+              className={inputClass}
+            />
+          </div>
+        </div>
+      </Section>
+
+      <Section
+        title="Technical specifications"
+        hint="Name and value of each row. Mongolian is required; empty English or Japanese falls back to another language."
+      >
+        <SpecsEditor specs={product?.extra?.specs ?? []} />
       </Section>
 
       <Section title="Media">

@@ -26,6 +26,8 @@ export interface Device {
   images: string[];
   specs: SpecificationItem[];
   features: LocalizedString[];
+  /** 0 hides the warranty line on the product page. */
+  warrantyMonths: number;
   manualFileSize?: string;
   pdfManualUrl?: string;
   videoUrl?: string;
@@ -79,8 +81,12 @@ export interface Partner {
 // "name" / "description" etc. without a suffix hold the Mongolian text.
 // ---------------------------------------------------------------------------
 
-/** Rich catalogue data that the admin form does not edit (imported from the original static devices). */
+/**
+ * Rich catalogue data stored as JSON. The admin form edits `specs` and `warrantyMonths`;
+ * the rest comes from the import of the original static devices.
+ */
 export interface ProductExtra {
+  warrantyMonths?: number;
   modelNumber?: string;
   shortDescription?: LocalizedString;
   images?: string[];

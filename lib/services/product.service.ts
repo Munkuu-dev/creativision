@@ -43,19 +43,19 @@ export async function upsertProduct(p: AdminProduct): Promise<void> {
   await q`
     INSERT INTO products (
       id, slug, name, name_en, name_jp, description, description_en, description_jp,
-      category, subject, image, manual_pdf, video_url, created_at, updated_at
+      category, subject, image, manual_pdf, video_url, extra, created_at, updated_at
     ) VALUES (
       ${p.id}, ${p.slug}, ${p.name}, ${p.name_en}, ${p.name_jp},
       ${p.description}, ${p.description_en}, ${p.description_jp},
       ${p.category}, ${p.subject}, ${p.image}, ${p.manualPdf ?? null}, ${p.videoUrl ?? null},
-      ${p.createdAt}, ${p.updatedAt}
+      ${p.extra ? JSON.stringify(p.extra) : null}::jsonb, ${p.createdAt}, ${p.updatedAt}
     )
     ON CONFLICT (id) DO UPDATE SET
       name = EXCLUDED.name, name_en = EXCLUDED.name_en, name_jp = EXCLUDED.name_jp,
       description = EXCLUDED.description, description_en = EXCLUDED.description_en,
       description_jp = EXCLUDED.description_jp, category = EXCLUDED.category,
       subject = EXCLUDED.subject, image = EXCLUDED.image, manual_pdf = EXCLUDED.manual_pdf,
-      video_url = EXCLUDED.video_url, updated_at = EXCLUDED.updated_at`;
+      video_url = EXCLUDED.video_url, extra = EXCLUDED.extra, updated_at = EXCLUDED.updated_at`;
 }
 
 export async function removeProduct(id: string): Promise<AdminProduct | undefined> {
