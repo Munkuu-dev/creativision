@@ -102,7 +102,7 @@ export default function NewsDetailPage() {
               )}
 
               {section.paragraphs.map((p, pIdx) => (
-                <p key={pIdx} className="text-sm sm:text-base text-slate-700 leading-relaxed text-justify whitespace-pre-line">
+                <p key={pIdx} className="text-sm sm:text-base text-slate-700 leading-relaxed sm:text-justify whitespace-pre-line">
                   {getLocalized(p)}
                 </p>
               ))}
@@ -141,7 +141,7 @@ export default function NewsDetailPage() {
               <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400 block mb-1">
                 ← Previous Article
               </span>
-              <span className="text-sm font-bold text-slate-900 group-hover:text-sky-600 line-clamp-1">
+              <span className="text-sm font-bold text-slate-900 group-hover:text-sky-600 line-clamp-2">
                 {getLocalized(prevArticle.title)}
               </span>
             </Link>
@@ -155,7 +155,7 @@ export default function NewsDetailPage() {
               <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400 block mb-1">
                 Next Article →
               </span>
-              <span className="text-sm font-bold text-slate-900 group-hover:text-sky-600 line-clamp-1">
+              <span className="text-sm font-bold text-slate-900 group-hover:text-sky-600 line-clamp-2">
                 {getLocalized(nextArticle.title)}
               </span>
             </Link>

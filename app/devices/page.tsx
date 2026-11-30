@@ -161,7 +161,7 @@ export default function DevicesPage() {
                       setSelectedCategory(cat.id);
                       setCurrentPage(1);
                     }}
-                    className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
+                    className={`px-3 py-2.5 sm:py-1.5 rounded-xl text-xs font-semibold transition-all ${
                       isActive
                         ? "bg-sky-600 text-white shadow-xs"
                         : "bg-slate-100 text-slate-600 hover:bg-slate-200/70"
@@ -271,11 +271,12 @@ export default function DevicesPage() {
       </div>
 
       {pickedIds.length > 0 && (
-        <div className="fixed bottom-4 inset-x-4 z-40 mx-auto max-w-xl flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-slate-900 text-white shadow-2xl">
+        // Sticky rather than fixed, so it stops above the footer instead of covering it
+        <div className="sticky bottom-4 z-40 mt-8 mx-4 sm:mx-auto max-w-xl flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-slate-900 text-white shadow-2xl">
           <span className="text-sm font-semibold">
             {t("devices.select")}: {pickedIds.length}
           </span>
-          <div className="flex items-center gap-2">
+          <div className="ml-auto flex items-center gap-2">
             <button
               type="button"
               onClick={() => setPickedIds([])}

@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import { ArrowRightIcon, ShieldCheckIcon, MicroscopeIcon, SparklesIcon } from "@/components/ui/Icons";
+import { ArrowRightIcon, MicroscopeIcon, SparklesIcon } from "@/components/ui/Icons";
 
 export function HeroSection() {
   const { t } = useLanguage();
@@ -53,18 +53,6 @@ export function HeroSection() {
                 <span>{t("home.contactSales")}</span>
               </Link>
             </div>
-
-            {/* Quality Seals */}
-            <div className="pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-slate-500 font-medium">
-              <div className="flex items-center gap-1.5">
-                <ShieldCheckIcon size={16} className="text-emerald-500" />
-                <span>ISO 9001:2015 Calibration</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <ShieldCheckIcon size={16} className="text-emerald-500" />
-                <span>Bilingual PDF Guides</span>
-              </div>
-            </div>
           </div>
 
           {/* Right Column: Hero Visual Graphic (5 cols) */}
@@ -80,11 +68,8 @@ export function HeroSection() {
 
                 {/* Glassmorphic floating card 2 */}
                 <div className="absolute bottom-4 right-4 p-3.5 rounded-2xl bg-slate-900/90 text-white backdrop-blur-md border border-slate-700 shadow-xl max-w-[220px]">
-                  <div className="text-[10px] font-mono text-cyan-400 font-semibold mb-0.5">
-                    MODEL: EL-SPEC-721G
-                  </div>
-                  <div className="text-xs font-bold">1200 lines/mm Holographic Grating</div>
-                  <div className="text-[10px] text-slate-300 mt-1">Stray light &lt;0.2%T</div>
+                  <div className="text-xs font-bold">{t("home.heroCardTitle")}</div>
+                  <div className="text-[10px] text-slate-300 mt-1">{t("home.heroCardText")}</div>
                 </div>
               </div>
             </div>

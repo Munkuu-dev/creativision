@@ -89,14 +89,14 @@ export function DeviceCard({ device, selected = false, onToggleSelect }: DeviceC
             <button
               type="button"
               onClick={() => setQuoteModalOpen(true)}
-              className="text-xs font-semibold text-slate-500 hover:text-sky-600 transition-colors"
+              className="-ml-3 px-3 py-2.5 text-xs font-semibold text-slate-500 hover:text-sky-600 transition-colors"
             >
               Quote
             </button>
 
             <Link
               href={`/devices/${device.slug}`}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-900 text-white hover:bg-sky-600 text-xs font-semibold transition-colors shadow-sm"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 sm:py-1.5 rounded-xl bg-slate-900 text-white hover:bg-sky-600 text-xs font-semibold transition-colors shadow-sm"
             >
               <span>{t("devices.viewDetails")}</span>
               <ArrowRightIcon size={13} />

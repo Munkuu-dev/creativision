@@ -33,11 +33,11 @@ export function LanguageSwitcher() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-sky-500"
+        className="inline-flex items-center gap-1 min-[400px]:gap-1.5 px-2.5 min-[400px]:px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-700 shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-sky-500"
         aria-expanded={isOpen}
         aria-label="Select language"
       >
-        <GlobeIcon size={16} className="text-sky-600" />
+        <GlobeIcon size={16} className="hidden min-[360px]:block text-sky-600" />
         <span className="tracking-wider">{currentLang.label}</span>
         <ChevronDownIcon size={14} className={`text-slate-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
       </button>

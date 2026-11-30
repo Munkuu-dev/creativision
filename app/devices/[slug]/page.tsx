@@ -52,7 +52,7 @@ export default function DeviceDetailPage() {
   const handleDownloadManual = () => {
     // Generate clean downloadable file data or download link
     const element = document.createElement("a");
-    const sampleContent = `%PDF-1.4\n% EduLab Technologies Device Manual\nDevice: ${getLocalized(
+    const sampleContent = `%PDF-1.4\n% CreatiVision LLC Device Manual\nDevice: ${getLocalized(
       device.name
     )}\nModel: ${device.modelNumber}\nSpecs:\n${device.specs
       .map((s) => `${getLocalized(s.key)}: ${getLocalized(s.value)}`)

@@ -23,10 +23,10 @@ export function AboutSnippet() {
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/50">
                 <div className="text-xs font-bold text-slate-900">
-                  Ulaanbaatar Metrology & Calibration Hub
+                  {t("home.aboutCardTitle")}
                 </div>
                 <div className="text-[11px] text-slate-500 mt-0.5">
-                  Pre-delivery verification for 100% of dispatched instruments
+                  {t("home.aboutCardText")}
                 </div>
               </div>
             </div>

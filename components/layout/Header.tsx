@@ -87,10 +87,14 @@ export function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20 gap-4">
+        <div className="flex items-center justify-between h-20 gap-2 min-[400px]:gap-4">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3.5 group shrink-0">
-            <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-white border border-slate-200/90 p-1 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
+          <Link
+            href="/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex items-center gap-2 min-[360px]:gap-2.5 min-[400px]:gap-3.5 group shrink-0"
+          >
+            <div className="w-10 h-10 min-[360px]:w-11 min-[360px]:h-11 min-[400px]:w-13 min-[400px]:h-13 sm:w-14 sm:h-14 rounded-2xl bg-white border border-slate-200/90 p-1 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
               <Image
                 src="/logo.png"
                 alt="CreatiVision Logo"
@@ -101,10 +105,10 @@ export function Header() {
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-extrabold text-2xl tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
+              <span className="font-extrabold text-lg min-[360px]:text-xl min-[400px]:text-2xl tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
                 Creati<span className="text-sky-600 font-bold">Vision</span>
               </span>
-              <span className="font-[Arial,Helvetica,sans-serif] text-[11px] font-bold text-slate-500 -mt-0.5">
+              <span className="font-[Arial,Helvetica,sans-serif] text-[9px] min-[360px]:text-[10px] min-[400px]:text-[11px] font-bold text-slate-500 -mt-0.5">
                 Startup company at NUM
               </span>
             </div>
@@ -119,7 +123,7 @@ export function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                  className={`whitespace-nowrap px-2 xl:px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                     isActive
                       ? "text-sky-600 bg-sky-50/80 font-semibold"
                       : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
@@ -132,7 +136,7 @@ export function Header() {
           </nav>
 
           {/* Desktop Right Actions: Search + Lang + CTA */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-3">
             {/* Live Search Input */}
             <div className="relative" ref={searchContainerRef}>
               <div className="relative flex items-center">
@@ -145,7 +149,7 @@ export function Header() {
                   }}
                   onFocus={() => setSearchOpen(true)}
                   placeholder={t("nav.searchPlaceholder")}
-                  className="w-48 lg:w-60 xl:w-72 pl-9 pr-3 py-1.5 text-xs rounded-full border border-slate-200 bg-slate-50/80 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-transparent transition-all placeholder:text-slate-600"
+                  className="w-32 xl:w-72 pl-9 pr-3 py-1.5 text-xs rounded-full border border-slate-200 bg-slate-50/80 focus:bg-white focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-transparent transition-all placeholder:text-slate-600"
                 />
                 <SearchIcon
                   size={15}
@@ -237,7 +241,7 @@ export function Header() {
             {/* Quote Action */}
             <Link
               href="/devices#select"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
             >
               <span>{t("nav.quote")}</span>
               <ArrowRightIcon size={14} />
@@ -245,7 +249,7 @@ export function Header() {
           </div>
 
           {/* Mobile menu and search button */}
-          <div className="flex items-center gap-2 md:hidden">
+          <div className="flex items-center gap-2 lg:hidden">
             <LanguageSwitcher />
             <button
               type="button"
@@ -261,7 +265,7 @@ export function Header() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-b border-slate-200 bg-white/95 backdrop-blur-lg px-4 pt-3 pb-6 animate-fade-in">
+        <div className="lg:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain border-b border-slate-200 bg-white/95 backdrop-blur-lg px-4 pt-3 pb-6 animate-fade-in">
           {/* Mobile Search */}
           <div className="relative mb-4">
             <input
@@ -281,6 +285,7 @@ export function Header() {
                 <Link
                   key={d.id}
                   href={`/devices/${d.slug}`}
+                  onClick={() => setMobileMenuOpen(false)}
                   className="block py-1.5 text-xs font-semibold text-slate-800 hover:text-sky-600"
                 >
                   🔬 {getLocalized(d.name)}
@@ -298,6 +303,7 @@ export function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  onClick={() => setMobileMenuOpen(false)}
                   className={`px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${
                     isActive
                       ? "bg-sky-50 text-sky-700 font-bold"

@@ -14,6 +14,16 @@ body {
   background-color: #f8fafc;
 }
 
+/* iOS Safari zooms the page when a focused field's text is smaller than 16px.
+   Unlayered, so it wins over the Tailwind text-size utilities. */
+@media (pointer: coarse) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

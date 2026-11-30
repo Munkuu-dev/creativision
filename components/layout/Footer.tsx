@@ -16,6 +16,17 @@ import {
 import { Modal } from "@/components/ui/Modal";
 import companyData from "@/data/company.json";
 
+const patents = [
+  {
+    number: "20-0003614",
+    classes: ["G 09B 23/18(2006.01)", "G 09B 23/00(2006.01)"],
+  },
+  {
+    number: "20-0003613",
+    classes: ["G 01D 5/00(2006.01)", "G 01N 27/72(2006.01)", "G 01R 33/00(2006.01)"],
+  },
+];
+
 export function Footer() {
   const { t, getLocalized } = useLanguage();
   const [termsOpen, setTermsOpen] = useState(false);
@@ -48,11 +59,33 @@ export function Footer() {
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
               {t("footer.desc")}
             </p>
-            <div className="flex items-center gap-3 pt-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-medium text-emerald-400">
-                <ShieldCheckIcon size={14} />
-                <span>ISO 9001:2015 & CE Certified</span>
-              </span>
+            {/* Patented Devices */}
+            <div className="max-w-sm rounded-2xl bg-slate-800/60 border border-slate-700 p-4">
+              <div className="flex items-start gap-2 text-xs font-semibold text-emerald-400">
+                <ShieldCheckIcon size={16} className="shrink-0" />
+                <span>{t("footer.patentsTitle")}</span>
+              </div>
+              <ul className="mt-3 divide-y divide-slate-700/70">
+                {patents.map((patent) => (
+                  <li key={patent.number} className="py-2.5 first:pt-0 last:pb-0">
+                    <div className="text-xs text-slate-300">
+                      {t("footer.patentNumber")}:{" "}
+                      <span className="font-mono font-semibold text-white whitespace-nowrap">
+                        {patent.number}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-[11px] text-slate-400 leading-relaxed">
+                      {t("footer.patentClass")}:{" "}
+                      {patent.classes.map((code, index) => (
+                        <React.Fragment key={code}>
+                          {index > 0 && ", "}
+                          <span className="whitespace-nowrap">{code}</span>
+                        </React.Fragment>
+                      ))}
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
             {/* Social Icons */}
             <div className="flex items-center gap-3 pt-3">
@@ -177,7 +210,7 @@ export function Footer() {
         <div className="space-y-3 text-sm text-slate-600 leading-relaxed max-h-[60vh] overflow-y-auto pr-2">
           <p className="font-semibold text-slate-900">Equipment Warranty & Usage Terms</p>
           <p>
-            All educational and laboratory devices supplied by EduLab Technologies include a 24-month
+            All educational and laboratory devices supplied by CreatiVision LLC include a 24-month
             comprehensive manufacturer warranty against mechanical or electronic defects.
           </p>
           <p>
