@@ -48,7 +48,7 @@ export function NewsCard({ article }: { article: NewsArticle }) {
         </p>
 
         {/* Author & Read More Footer */}
-        <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+        <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <img
               src={article.author.avatar}
@@ -64,7 +64,7 @@ export function NewsCard({ article }: { article: NewsArticle }) {
 
           <Link
             href={`/news/${article.slug}`}
-            className="inline-flex items-center gap-1 text-xs font-semibold text-sky-600 group-hover:text-sky-700 transition-colors"
+            className="ml-auto inline-flex items-center gap-1 whitespace-nowrap text-xs font-semibold text-sky-600 group-hover:text-sky-700 transition-colors"
           >
             <span>{t("news.readMore")}</span>
             <ArrowRightIcon size={14} className="transition-transform group-hover:translate-x-1" />
