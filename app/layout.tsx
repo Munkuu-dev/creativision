@@ -6,7 +6,15 @@ import { getAllDevices, getAllNews } from "@/lib/services/content.service";
 // Admin saves revalidate immediately; this also picks up edits made directly in the database.
 export const revalidate = 300;
 
+// Absolute base for og:image links. Set SITE_URL to the public domain in production.
+const siteUrl =
+  process.env.SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "CreatiVision | Educational & Laboratory Instruments",
   description:
     "Leading provider of high-precision laboratory and STEM educational equipment, instruction videos, and scientific equipment news across Mongolia and Asia.",
@@ -28,6 +36,8 @@ export const metadata: Metadata = {
       "Modern educational and research laboratory equipment, manuals with in-page PDF viewer, and scientific news.",
     type: "website",
     locale: "en_US",
+    siteName: "CreatiVision",
+    images: ["/images/team-startup-2023.jpg"],
   },
 };
 
