@@ -8,13 +8,28 @@ export async function generateMetadata({ params }: PageProps<"/news/[slug]">): P
   if (!item) return {};
 
   const title = item.title.mn || item.title.en;
-  const description = (item.excerpt.mn || item.excerpt.en).slice(0, 200);
-  const images = [item.coverImage].filter(Boolean);
+  const bodyText = item.body.sections
+    .flatMap((s) => s.paragraphs.map((p) => p.mn || p.en))
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const description =
+    (item.excerpt.mn || item.excerpt.en || item.body.lead.mn || bodyText || title).slice(0, 200);
+  const images = [{ url: item.coverImage, width: 1200, height: 630 }].filter((i) => i.url);
 
   return {
     title: `${title} | CreatiVision`,
     description,
-    openGraph: { title, description, images, type: "article", siteName: "CreatiVision", locale: "mn_MN" },
+    alternates: { canonical: `/news/${slug}` },
+    openGraph: {
+      title,
+      description,
+      images,
+      url: `/news/${slug}`,
+      type: "article",
+      siteName: "CreatiVision",
+      locale: "mn_MN",
+    },
     twitter: { card: "summary_large_image", title, description, images },
   };
 }
