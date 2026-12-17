@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/og-image";
 import { getAllNews } from "@/lib/services/content.service";
 import NewsDetail from "./NewsDetail";
 
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/news/[slug]">): P
     .trim();
   const description =
     (item.excerpt.mn || item.excerpt.en || item.body.lead.mn || bodyText || title).slice(0, 200);
-  const images = [{ url: item.coverImage, width: 1200, height: 630 }].filter((i) => i.url);
+  const images = ogImage(item.coverImage);
 
   return {
     title: `${title} | CreatiVision`,
