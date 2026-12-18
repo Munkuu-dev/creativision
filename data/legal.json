@@ -7,7 +7,7 @@
         "title": { "en": "1. General Provisions", "mn": "1. Нийтлэг үндэслэл", "ja": "1. 総則" },
         "numbered": true,
         "items": [
-          { "text": { "en": "These Terms of Service (the \"Terms\") govern the relationship between users and Garaanii Creativision LLC (the \"Company\") in connection with obtaining product information and requesting price quotations through the Company's official website https://www.creativision.mn/ (the \"Website\").", "mn": "Энэхүү Үйлчилгээний нөхцөл (цаашид \"Нөхцөл\" гэх) нь Гарааны Креативишн ХХК (цаашид \"Компани\" гэх)-ийн албан ёсны https://www.creativision.mn/ вэбсайт (цаашид \"Вэбсайт\" гэх)-аар дамжуулан бараа, бүтээгдэхүүний мэдээлэл авах, үнийн санал хүсэхтэй холбоотой харилцааг зохицуулна.", "ja": "本利用規約（以下「本規約」）は、Garaanii Creativision LLC（以下「当社」）の公式ウェブサイト https://www.creativision.mn/（以下「本ウェブサイト」）を通じた、商品・製品情報の取得および見積依頼に関する関係を定めるものです。" } },
+          { "text": { "en": "These Terms of Service (the \"Terms\") govern the relationship between users and Startup Creativision LLC (the \"Company\") in connection with obtaining product information and requesting price quotations through the Company's official website https://www.creativision.mn/ (the \"Website\").", "mn": "Энэхүү Үйлчилгээний нөхцөл (цаашид \"Нөхцөл\" гэх) нь Гарааны Креативишн ХХК (цаашид \"Компани\" гэх)-ийн албан ёсны https://www.creativision.mn/ вэбсайт (цаашид \"Вэбсайт\" гэх)-аар дамжуулан бараа, бүтээгдэхүүний мэдээлэл авах, үнийн санал хүсэхтэй холбоотой харилцааг зохицуулна.", "ja": "本利用規約（以下「本規約」）は、Startup Creativision LLC（以下「当社」）の公式ウェブサイト https://www.creativision.mn/（以下「本ウェブサイト」）を通じた、商品・製品情報の取得および見積依頼に関する関係を定めるものです。" } },
           { "text": { "en": "By visiting the Website, viewing products, or submitting a quotation request, the user is deemed to have accepted these Terms.", "mn": "Хэрэглэгч Вэбсайтад зочлох, бүтээгдэхүүн үзэх болон үнийн санал авах хүсэлт илгээснээр энэхүү Нөхцөлийг хүлээн зөвшөөрсөнд тооцно.", "ja": "ユーザーは、本ウェブサイトの閲覧、製品の閲覧、または見積依頼の送信をもって、本規約に同意したものとみなされます。" } }
         ]
       },
@@ -100,7 +100,7 @@
         "numbered": false,
         "items": [
           { "text": { "en": "For matters relating to products, services, and these Terms, please contact us at the details below:", "mn": "Бүтээгдэхүүн, үйлчилгээ болон энэхүү Нөхцөлтэй холбоотой асуудлаар доорх хаягаар холбогдоно уу:", "ja": "製品、サービス、および本規約に関するお問い合わせは、下記までご連絡ください。" } },
-          { "text": { "en": "Company name: Garaanii Creativision LLC, Registration No.: 7036513", "mn": "Компанийн нэр: Гарааны Креативишн ХХК, РД: 7036513", "ja": "会社名：Garaanii Creativision LLC、登録番号：7036513" } },
+          { "text": { "en": "Company name: Startup Creativision LLC, Registration No.: 7036513", "mn": "Компанийн нэр: Гарааны Креативишн ХХК, РД: 7036513", "ja": "会社名：Startup Creativision LLC、登録番号：7036513" } },
           { "text": { "en": "Address: 401, 1 University Street, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, Mongolia", "mn": "Хаяг: Монгол Улс, Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их Сургуулийн гудамж 1, 401 тоот", "ja": "住所：モンゴル国 ウランバートル市 スフバートル区 第8ホロー 大学通り1、401号室" } },
           { "text": { "en": "Phone: +976 89064608", "mn": "Утас: +976 89064608", "ja": "電話：+976 89064608" } },
           { "text": { "en": "Email: creativision.num@gmail.com", "mn": "Имэйл: creativision.num@gmail.com", "ja": "メール：creativision.num@gmail.com" } }
@@ -111,7 +111,7 @@
   "privacy": {
     "title": { "en": "Privacy Policy", "mn": "Нууцлалын бодлого", "ja": "プライバシーポリシー" },
     "updated": { "en": "Last updated: December 18, 2026", "mn": "Сүүлд шинэчилсэн огноо: 2026.12.18", "ja": "最終更新日：2026年12月18日" },
-    "intro": { "en": "Garaanii Creativision LLC (the \"Company\") respects the personal information of its partners and users, and protects its confidentiality in accordance with Mongolia's Law on the Protection of Personal Information and other applicable legislation.", "mn": "Гарааны Креативишн ХХК (цаашид \"Компани\" гэх) нь харилцагч, хэрэглэгч таны хувийн мэдээллийг хүндэтгэн, Монгол Улсын \"Хүний хувийн мэдээлэл хамгаалах тухай хууль\" болон бусад холбогдох хууль тогтоомжийн дагуу нууцлалыг чандлан хамгаална.", "ja": "Garaanii Creativision LLC（以下「当社」）は、お取引先およびユーザーの皆様の個人情報を尊重し、モンゴル国の「個人情報保護法」およびその他の関連法令に従い、その機密性を厳重に保護します。" },
+    "intro": { "en": "Startup Creativision LLC (the \"Company\") respects the personal information of its partners and users, and protects its confidentiality in accordance with Mongolia's Law on the Protection of Personal Information and other applicable legislation.", "mn": "Гарааны Креативишн ХХК (цаашид \"Компани\" гэх) нь харилцагч, хэрэглэгч таны хувийн мэдээллийг хүндэтгэн, Монгол Улсын \"Хүний хувийн мэдээлэл хамгаалах тухай хууль\" болон бусад холбогдох хууль тогтоомжийн дагуу нууцлалыг чандлан хамгаална.", "ja": "Startup Creativision LLC（以下「当社」）は、お取引先およびユーザーの皆様の個人情報を尊重し、モンゴル国の「個人情報保護法」およびその他の関連法令に従い、その機密性を厳重に保護します。" },
     "sections": [
       {
         "title": { "en": "1. What information do we collect?", "mn": "1. Бид ямар мэдээлэл цуглуулдаг вэ?", "ja": "1. 収集する情報" },
