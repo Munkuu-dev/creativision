@@ -1,0 +1,178 @@
+{
+  "terms": {
+    "title": { "en": "Terms of Service", "mn": "Үйлчилгээний нөхцөл", "ja": "利用規約" },
+    "updated": { "en": "Last updated: December 18, 2026", "mn": "Сүүлд шинэчилсэн огноо: 2026.12.18", "ja": "最終更新日：2026年12月18日" },
+    "sections": [
+      {
+        "title": { "en": "1. General Provisions", "mn": "1. Нийтлэг үндэслэл", "ja": "1. 総則" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "These Terms of Service (the \"Terms\") govern the relationship between users and Garaanii Creativision LLC (the \"Company\") in connection with obtaining product information and requesting price quotations through the Company's official website https://www.creativision.mn/ (the \"Website\").", "mn": "Энэхүү Үйлчилгээний нөхцөл (цаашид \"Нөхцөл\" гэх) нь Гарааны Креативишн ХХК (цаашид \"Компани\" гэх)-ийн албан ёсны https://www.creativision.mn/ вэбсайт (цаашид \"Вэбсайт\" гэх)-аар дамжуулан бараа, бүтээгдэхүүний мэдээлэл авах, үнийн санал хүсэхтэй холбоотой харилцааг зохицуулна.", "ja": "本利用規約（以下「本規約」）は、Garaanii Creativision LLC（以下「当社」）の公式ウェブサイト https://www.creativision.mn/（以下「本ウェブサイト」）を通じた、商品・製品情報の取得および見積依頼に関する関係を定めるものです。" } },
+          { "text": { "en": "By visiting the Website, viewing products, or submitting a quotation request, the user is deemed to have accepted these Terms.", "mn": "Хэрэглэгч Вэбсайтад зочлох, бүтээгдэхүүн үзэх болон үнийн санал авах хүсэлт илгээснээр энэхүү Нөхцөлийг хүлээн зөвшөөрсөнд тооцно.", "ja": "ユーザーは、本ウェブサイトの閲覧、製品の閲覧、または見積依頼の送信をもって、本規約に同意したものとみなされます。" } }
+        ]
+      },
+      {
+        "title": { "en": "2. Product Information", "mn": "2. Бараа, бүтээгдэхүүний мэдээлэл", "ja": "2. 製品情報" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "Images, technical specifications, and descriptions of goods and products on the Website are provided for presentation and information purposes only.", "mn": "Вэбсайт дээр байршуулсан бараа, бүтээгдэхүүний зураг, техникийн үзүүлэлт, тайлбар нь зөвхөн танилцуулах, мэдээлэл өгөх зорилготой.", "ja": "本ウェブサイトに掲載されている商品・製品の画像、技術仕様、説明は、紹介および情報提供のみを目的としています。" } },
+          { "text": { "en": "Due to manufacturer updates, technical changes, and differences in screen colors, the actual product may differ slightly from the images and specifications shown on the Website.", "mn": "Үйлдвэрлэгчийн шинэчлэл, техникийн өөрчлөлт болон дэлгэцийн өнгөний ялгаа зэргээс шалтгаалан бодит бүтээгдэхүүн нь Вэбсайт дээрх зураг, үзүүлэлтээс бага зэрэг зөрүүтэй байж болно.", "ja": "メーカーによる更新、技術的変更、画面の色の違いなどにより、実際の製品は本ウェブサイト上の画像や仕様と若干異なる場合があります。" } },
+          { "text": { "en": "The Company reserves the right to update or change product names, types, and descriptions on the Website without prior notice.", "mn": "Компани нь Вэбсайт дээрх бүтээгдэхүүний нэр төрөл, тодорхойлолтыг урьдчилан мэдэгдэлгүйгээр шинэчлэх, өөрчлөх эрхтэй.", "ja": "当社は、本ウェブサイト上の製品名、種類、説明を事前の通知なく更新または変更する権利を有します。" } }
+        ]
+      },
+      {
+        "title": { "en": "3. Requesting a Quotation (RFQ) and Concluding a Contract", "mn": "3. Үнийн санал авах (RFQ) ба Гэрээ байгуулах", "ja": "3. 見積依頼（RFQ）と契約の締結" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "Submitting a quotation request through the Website does not constitute a direct purchase or a contract to order goods.", "mn": "Вэбсайтаар дамжуулан үнийн санал авах хүсэлт илгээх нь шууд худалдан авалт хийсэн эсвэл бараа захиалсан гэрээ болж тооцогдохгүй.", "ja": "本ウェブサイトを通じた見積依頼の送信は、直接の購入または商品の注文契約には該当しません。" } },
+          { "text": { "en": "The Company's sales manager will send an official quotation by email or phone within 1–2 business days after receiving the user's request.", "mn": "Компанийн борлуулалтын менежер Хэрэглэгчийн илгээсэн хүсэлтийг хүлээн авснаас хойш ажлын 1-2 хоногийн дотор албан ёсны үнийн саналыг имэйл эсвэл утсаар илгээнэ.", "ja": "当社の営業担当者は、ユーザーの依頼を受領してから営業日1〜2日以内に、正式な見積をメールまたは電話でお送りします。" } },
+          { "text": { "en": "An official quotation is valid for the period stated in the quotation (for example, 7 or 14 days from the date of issue) and may change depending on exchange rates and shipping conditions.", "mn": "Албан ёсны үнийн санал нь тухайн саналд заасан хугацаанд (жишээ нь: илгээснээс хойш 7 эсвэл 14 хоног) хүчинтэй байх ба валютын ханш, тээвэрлэлтийн нөхцөлөөс хамаарч өөрчлөгдөж болно.", "ja": "正式な見積は、見積書に記載された期間（例：発行日から7日または14日）有効であり、為替レートや輸送条件により変更される場合があります。" } },
+          { "text": { "en": "An order is confirmed when the parties agree on the quotation and enter into a separate sales and purchase agreement (or when payment is made against an invoice).", "mn": "Талууд үнийн саналыг харилцан зөвшөөрч, тусдаа Худалдах, худалдан авах гэрээ байгуулснаар (эсвэл нэхэмжлэхийн дагуу төлбөр төлснөөр) захиалга баталгаажна.", "ja": "注文は、両当事者が見積に合意し、別途売買契約を締結した時点（または請求書に基づき支払いが行われた時点）で確定します。" } }
+        ]
+      },
+      {
+        "title": { "en": "4. Terms for Made-to-Order and Imported Goods", "mn": "4. Захиалгат болон Импортын барааны нөхцөл", "ja": "4. 受注生産品および輸入品に関する条件" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "Goods marked \"Made to order\" on the Website, or goods not in stock, are sourced by the Company from foreign or domestic manufacturers based on the user's order and advance payment.", "mn": "Вэбсайт дээр \"Захиалгаар нийлүүлнэ\" гэж тэмдэглэсэн эсвэл агуулахад бэлэн бус барааг Компани нь Хэрэглэгчийн захиалга, урьдчилгаа төлбөрийг үндэслэн гадаад, дотоодын үйлдвэрлэгчээс татан авч нийлүүлнэ.", "ja": "本ウェブサイトで「受注生産」と表示された商品、または在庫のない商品は、ユーザーの注文および前払金に基づき、当社が国内外のメーカーから調達して納品します。" } },
+          { "text": { "en": "Delivery times for made-to-order goods may vary from the initial estimate due to production progress, international freight and logistics, and customs clearance. The Company will notify the user whenever this occurs.", "mn": "Захиалгат барааны нийлүүлэх хугацаа нь үйлдвэрлэлийн явц, олон улсын тээвэр ложистик болон гаалийн бүрдүүлэлтээс шалтгаалан урьдчилан тооцоолсноос хэлбэлзэж болох ба энэ тухай Компани Хэрэглэгчид тухай бүр мэдэгдэнэ.", "ja": "受注生産品の納期は、生産の進捗、国際輸送・物流、通関手続きなどにより、当初の見込みから変動する場合があります。その場合、当社はその都度ユーザーに通知します。" } },
+          { "text": { "en": "Goods manufactured or imported to the user's special order (custom size, color, or technical specifications) cannot be returned or exchanged unless they have a factory defect or fault.", "mn": "Хэрэглэгчийн тусгай захиалгаар (хэмжээ, өнгө, техникийн тусгай үзүүлэлтээр) үйлдвэрлүүлсэн болон импортолсон барааг үйлдвэрийн гэмтэл, доголдолгүй тохиолдолд буцаах, солих боломжгүй.", "ja": "ユーザーの特別注文（サイズ、色、特殊な技術仕様）により製造または輸入された商品は、製造上の欠陥や不具合がない限り、返品・交換はできません。" } }
+        ]
+      },
+      {
+        "title": { "en": "5. Warranty and After-Sales Service", "mn": "5. Баталгаат хугацаа ба Борлуулалтын дараах үйлчилгээ", "ja": "5. 保証とアフターサービス" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "Goods and equipment supplied by the Company carry a warranty for the period set by the manufacturer or specified in the agreement between the parties.", "mn": "Компаниас нийлүүлж буй бараа, тоног төхөөрөмжид үйлдвэрлэгчээс тогтоосон эсвэл талуудын байгуулсан гэрээнд заасан хугацаанд Баталгаат хугацаа олгоно.", "ja": "当社が供給する商品・機器には、メーカーが定めた期間、または当事者間の契約に定められた期間の保証が付与されます。" } },
+          { "text": { "en": "If a manufacturing defect or component failure occurs during the warranty period, the Company will repair the item free of charge or replace it with an equivalent product.", "mn": "Баталгаат хугацаанд үйлдвэрийн технологийн алдаа, эд ангийн гэмтэл гарсан тохиолдолд Компани үнэ төлбөргүй засварлах буюу ижил төрлийн бүтээгдэхүүнээр сольж өгнө.", "ja": "保証期間中に製造上の不具合または部品の故障が生じた場合、当社は無償で修理するか、同等の製品と交換します。" } },
+          {
+            "text": { "en": "The warranty becomes void in the following cases:", "mn": "Дараах тохиолдолд баталгаат хугацааны үйлчилгээ хүчингүй болно:", "ja": "次の場合、保証は無効となります。" },
+            "bullets": [
+              { "en": "The operating instructions or safety rules were violated;", "mn": "Ашиглалтын заавар, аюулгүй ажиллагааны дүрэм зөрчсөн;", "ja": "取扱説明書または安全規則に違反した場合；" },
+              { "en": "External mechanical damage, liquid spills, or damage caused by power fluctuations;", "mn": "Гаднын механик гэмтэл учруулсан, шингэн зүйл асгасан, цахилгааны хэлбэлзлээс шалтгаалж гэмтсэн;", "ja": "外部からの機械的損傷、液体のこぼれ、または電源の変動による損傷；" },
+              { "en": "Anyone other than an authorized engineer or repair technician of the Company attempted to disassemble or repair the item.", "mn": "Компанийн эрх бүхий инженер, засварчнаас өөр этгээд задалж, засварлах оролдлого хийсэн.", "ja": "当社の正規のエンジニアまたは修理担当者以外の者が分解・修理を試みた場合。" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": { "en": "6. User Obligations and Accuracy of Information", "mn": "6. Хэрэглэгчийн үүрэг ба Мэдээллийн үнэн зөв байдал", "ja": "6. ユーザーの義務と情報の正確性" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "When filling in the quotation request form, the user must provide accurate information, including their own and their organization's name, phone number, and email address.", "mn": "Хэрэглэгч үнийн санал авах маягтыг бөглөхдөө өөрийн болон байгууллагын нэр, утасны дугаар, имэйл хаяг зэрэг мэдээллийг үнэн зөв оруулах үүрэгтэй.", "ja": "ユーザーは見積依頼フォームの入力にあたり、ご自身および組織の名称、電話番号、メールアドレスなどの情報を正確に入力する義務があります。" } },
+          { "text": { "en": "The Company is not liable if a quotation cannot be delivered because the user provided incorrect, incomplete, or false information.", "mn": "Хэрэглэгч буруу, дутуу эсвэл хуурамч мэдээлэл оруулсны улмаас үнийн санал хүргэгдээгүй тохиолдолд Компани хариуцлага хүлээхгүй.", "ja": "ユーザーが誤った、不完全な、または虚偽の情報を入力したために見積が届かなかった場合、当社は責任を負いません。" } },
+          { "text": { "en": "Interfering with the normal operation of the Website, sending spam requests in bulk, and unauthorized data scraping are prohibited.", "mn": "Вэбсайтын хэвийн үйл ажиллагаанд саад учруулах, спам хүсэлт олноор илгээх, зөвшөөрөлгүй өгөгдөл татахыг хориглоно.", "ja": "本ウェブサイトの正常な運営を妨げる行為、スパム依頼の大量送信、無断でのデータ取得は禁止します。" } }
+        ]
+      },
+      {
+        "title": { "en": "7. Intellectual Property", "mn": "7. Оюуны өмч", "ja": "7. 知的財産" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "The Company's logo, trademarks, product images, catalogs, text, and other content on the Website are the intellectual property of the Company and its official partners.", "mn": "Вэбсайт дээрх компанийн лого, барааны тэмдэг, бүтээгдэхүүний зураг, каталог, текст болон бусад агуулга нь Компани болон түүний албан ёсны түншүүдийн оюуны өмч болно.", "ja": "本ウェブサイト上の当社のロゴ、商標、製品画像、カタログ、テキストその他のコンテンツは、当社および公式パートナーの知的財産です。" } },
+          { "text": { "en": "Copying, modifying, or using the above materials for commercial purposes without the Company's written permission is prohibited.", "mn": "Компанийн бичгээр олгосон зөвшөөрөлгүйгээр дээрх материалыг хуулбарлах, өөрчлөх, арилжааны зорилгоор ашиглахыг хориглоно.", "ja": "当社の書面による許可なく、上記の素材を複製、改変、または商業目的で使用することを禁止します。" } }
+        ]
+      },
+      {
+        "title": { "en": "8. Confidentiality", "mn": "8. Нууцлал", "ja": "8. 機密保持" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "The Company will use the contact information and organization-related confidential information submitted by the user during the quotation process solely for preparing quotations and communicating with the user, and will not disclose it to third parties. See the Privacy Policy for details.", "mn": "Үнийн санал авах явцад Хэрэглэгчийн илгээсэн холбоо барих мэдээлэл болон байгууллагын нууцлалтай холбоотой мэдээллийг Компани зөвхөн үнийн санал боловсруулах, харилцаа холбоо тогтоох зорилгоор ашиглах ба гуравдагч этгээдэд задруулахгүй. Дэлгэрэнгүйг Нууцлалын бодлого хэсгээс үзнэ үү.", "ja": "当社は、見積の過程でユーザーから提供された連絡先情報および組織の機密に関する情報を、見積の作成およびユーザーとの連絡の目的にのみ使用し、第三者に開示しません。詳細はプライバシーポリシーをご覧ください。" } }
+        ]
+      },
+      {
+        "title": { "en": "9. Limitation of Liability", "mn": "9. Хариуцлагын хязгаарлалт", "ja": "9. 責任の制限" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "The Company strives to keep the information on the Website accurate and up to date, but does not rule out accidental technical or typographical errors and is not liable for indirect damages arising from them.", "mn": "Компани нь Вэбсайт дахь мэдээллийг аль болох үнэн зөв, шинэчилсэн байлгахыг эрмэлзэх боловч техникийн болон бичвэрийн санамсаргүй алдаа гарах магадлалыг үгүйсгэхгүй бөгөөд үүнээс үүдэн гарсан шууд бус хохирлыг хариуцахгүй.", "ja": "当社は本ウェブサイトの情報を可能な限り正確かつ最新に保つよう努めますが、技術的または記載上の偶発的な誤りが生じる可能性を排除するものではなく、それに起因する間接的な損害について責任を負いません。" } },
+          { "text": { "en": "Where the Website links to third-party websites (for example, a manufacturer's website), the Company is not responsible for the content or security of those external sites.", "mn": "Вэбсайтаас гуравдагч этгээдийн (жишээ нь: үйлдвэрлэгчийн) вэбсайт руу шилжих холбоос байгаа тохиолдолд тухайн гаднын сайтын агуулга, аюулгүй байдалд Компани хариуцлага хүлээхгүй.", "ja": "本ウェブサイトから第三者（例：メーカー）のウェブサイトへのリンクがある場合、当社はそれらの外部サイトの内容および安全性について責任を負いません。" } }
+        ]
+      },
+      {
+        "title": { "en": "10. Dispute Resolution and Amendments to the Terms", "mn": "10. Маргаан шийдвэрлэх ба Нөхцөлд өөрчлөлт оруулах", "ja": "10. 紛争解決および規約の変更" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "The Company may add to or amend these Terms at any time, and the updated version takes effect as soon as it is published on the Website.", "mn": "Компани нь энэхүү Нөхцөлд хэдийд ч нэмэлт, өөрчлөлт оруулах эрхтэй ба шинэчилсэн хувилбар Вэбсайтад нийтлэгдсэн даруй хүчин төгөлдөр болно.", "ja": "当社は本規約をいつでも追加・変更することができ、更新版は本ウェブサイトに掲載された時点で効力を生じます。" } },
+          { "text": { "en": "Any dispute relating to these Terms shall be resolved amicably between the parties; if no agreement is reached, it shall be resolved in accordance with the laws of Mongolia.", "mn": "Энэхүү Нөхцөлтэй холбоотой аливаа маргааныг талууд эвийн журмаар шийдвэрлэх бөгөөд тохиролцоонд хүрээгүй тохиолдолд Монгол Улсын хууль тогтоомжийн дагуу шийдвэрлүүлнэ.", "ja": "本規約に関する紛争は、当事者間の話し合いにより円満に解決するものとし、合意に至らない場合はモンゴル国の法令に従って解決します。" } }
+        ]
+      },
+      {
+        "title": { "en": "11. Contact", "mn": "11. Холбоо барих", "ja": "11. お問い合わせ" },
+        "numbered": false,
+        "items": [
+          { "text": { "en": "For matters relating to products, services, and these Terms, please contact us at the details below:", "mn": "Бүтээгдэхүүн, үйлчилгээ болон энэхүү Нөхцөлтэй холбоотой асуудлаар доорх хаягаар холбогдоно уу:", "ja": "製品、サービス、および本規約に関するお問い合わせは、下記までご連絡ください。" } },
+          { "text": { "en": "Company name: Garaanii Creativision LLC, Registration No.: 7036513", "mn": "Компанийн нэр: Гарааны Креативишн ХХК, РД: 7036513", "ja": "会社名：Garaanii Creativision LLC、登録番号：7036513" } },
+          { "text": { "en": "Address: 401, 1 University Street, 8th Khoroo, Sukhbaatar District, Ulaanbaatar, Mongolia", "mn": "Хаяг: Монгол Улс, Улаанбаатар хот, Сүхбаатар дүүрэг, 8-р хороо, Их Сургуулийн гудамж 1, 401 тоот", "ja": "住所：モンゴル国 ウランバートル市 スフバートル区 第8ホロー 大学通り1、401号室" } },
+          { "text": { "en": "Phone: +976 89064608", "mn": "Утас: +976 89064608", "ja": "電話：+976 89064608" } },
+          { "text": { "en": "Email: creativision.num@gmail.com", "mn": "Имэйл: creativision.num@gmail.com", "ja": "メール：creativision.num@gmail.com" } }
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": { "en": "Privacy Policy", "mn": "Нууцлалын бодлого", "ja": "プライバシーポリシー" },
+    "updated": { "en": "Last updated: December 18, 2026", "mn": "Сүүлд шинэчилсэн огноо: 2026.12.18", "ja": "最終更新日：2026年12月18日" },
+    "intro": { "en": "Garaanii Creativision LLC (the \"Company\") respects the personal information of its partners and users, and protects its confidentiality in accordance with Mongolia's Law on the Protection of Personal Information and other applicable legislation.", "mn": "Гарааны Креативишн ХХК (цаашид \"Компани\" гэх) нь харилцагч, хэрэглэгч таны хувийн мэдээллийг хүндэтгэн, Монгол Улсын \"Хүний хувийн мэдээлэл хамгаалах тухай хууль\" болон бусад холбогдох хууль тогтоомжийн дагуу нууцлалыг чандлан хамгаална.", "ja": "Garaanii Creativision LLC（以下「当社」）は、お取引先およびユーザーの皆様の個人情報を尊重し、モンゴル国の「個人情報保護法」およびその他の関連法令に従い、その機密性を厳重に保護します。" },
+    "sections": [
+      {
+        "title": { "en": "1. What information do we collect?", "mn": "1. Бид ямар мэдээлэл цуглуулдаг вэ?", "ja": "1. 収集する情報" },
+        "numbered": false,
+        "items": [
+          {
+            "text": { "en": "When you visit our website https://www.creativision.mn/ or fill in the \"Request a Quote\" form, we collect the following information:", "mn": "Та манай https://www.creativision.mn/ вэбсайтад зочлох болон \"Үнийн санал авах\" маягтыг бөглөх үед бид дараах мэдээллийг цуглуулна:", "ja": "当社のウェブサイト https://www.creativision.mn/ にアクセスされた際、または「見積依頼」フォームに入力された際に、以下の情報を収集します。" },
+            "bullets": [
+              { "en": "Information you provide: full name, organization name, job title, phone number, email address, and a description of the goods and quantities you are requesting a quote for.", "mn": "Хэрэглэгчийн оруулсан мэдээлэл: Овог нэр, байгууллагын нэр, албан тушаал, утасны дугаар, имэйл хаяг болон үнийн санал хүсэж буй бараа, тоо ширхэгтэй холбоотой тайлбар.", "ja": "ユーザーが入力する情報：氏名、組織名、役職、電話番号、メールアドレス、および見積を希望する商品・数量に関する説明。" },
+              { "en": "Technical information collected automatically: IP address, browser type, device information, and cookie data used to improve the website.", "mn": "Автоматаар цугларах техникийн мэдээлэл: IP хаяг, хөтчийн төрөл, төхөөрөмжийн мэдээлэл болон вэбсайтын ашиглалтыг сайжруулах зорилготой күүки (Cookies) өгөгдөл.", "ja": "自動的に収集される技術情報：IPアドレス、ブラウザの種類、デバイス情報、およびウェブサイトの利用改善を目的としたクッキー（Cookie）データ。" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": { "en": "2. How do we use the information?", "mn": "2. Мэдээллийг ямар зорилгоор ашиглах вэ?", "ja": "2. 情報の利用目的" },
+        "numbered": false,
+        "items": [
+          {
+            "text": { "en": "We use your information solely for the following purposes:", "mn": "Бид таны мэдээллийг зөвхөн дараах зорилгоор ашиглана:", "ja": "当社は、お客様の情報を以下の目的にのみ使用します。" },
+            "bullets": [
+              { "en": "Preparing and sending an official quotation at your request;", "mn": "Таны хүсэлтийн дагуу албан ёсны үнийн санал боловсруулж илгээх;", "ja": "ご依頼に基づく正式な見積の作成・送付；" },
+              { "en": "Advising on goods and products and following up with you;", "mn": "Бараа бүтээгдэхүүний талаар зөвлөгөө өгөх, эргэн холбогдох;", "ja": "商品・製品に関するご相談への対応およびご連絡；" },
+              { "en": "Preparing sales and purchase agreements and invoices;", "mn": "Худалдах, худалдан авах гэрээ болон нэхэмжлэх бэлтгэх;", "ja": "売買契約書および請求書の作成；" },
+              { "en": "Improving the website's operation and the user experience.", "mn": "Вэбсайтын үйл ажиллагаа, хэрэглэгчийн туршлагыг сайжруулах.", "ja": "ウェブサイトの運営およびユーザー体験の改善。" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": { "en": "3. Sharing Information with Third Parties", "mn": "3. Мэдээллийг гуравдагч этгээдэд дамжуулах", "ja": "3. 第三者への情報提供" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "The Company will not sell, rent, or disclose your personal information to others for commercial purposes.", "mn": "Компани нь таны хувийн мэдээллийг арилжааны зорилгоор бусдад худалдахгүй, түрээслэхгүй, задруулахгүй.", "ja": "当社は、お客様の個人情報を商業目的で第三者に販売、貸与、開示することはありません。" } },
+          { "text": { "en": "Information may be provided only on grounds set out in law at the request of an authorized government body, or, with your consent, to transport and delivery service partners to the extent necessary.", "mn": "Зөвхөн хууль тогтоомжид заасан үндэслэлээр эрх бүхий төрийн байгууллагын шаардлагаар, эсвэл таны зөвшөөрснөөр тээвэр, хүргэлтийн үйлчилгээ үзүүлэгч түнш байгууллагад шаардлагатай хэмжээгээр дамжуулж болно.", "ja": "法令に定められた根拠に基づく権限ある政府機関からの要請があった場合、またはお客様の同意を得た場合に限り、必要な範囲で輸送・配送サービスのパートナーに提供することがあります。" } }
+        ]
+      },
+      {
+        "title": { "en": "4. Information Security and Retention Period", "mn": "4. Мэдээллийн аюулгүй байдал ба Хадгалах хугацаа", "ja": "4. 情報セキュリティと保存期間" },
+        "numbered": true,
+        "items": [
+          { "text": { "en": "We implement appropriate technical and organizational safeguards (such as SSL encryption) to prevent unauthorized access to and loss of your information.", "mn": "Бид таны мэдээллийг зөвшөөрөлгүй хандах, алдагдахаас сэргийлж техникийн болон зохион байгуулалтын зохих хамгаалалтыг (SSL шифрлэлт гэх мэт) хэрэгжүүлдэг.", "ja": "当社は、お客様の情報への不正アクセスや紛失を防ぐため、適切な技術的・組織的保護措置（SSL暗号化など）を講じています。" } },
+          { "text": { "en": "Your information is retained for as long as needed to fulfil the purposes of preparing quotations and communicating with you, or for the archival period required by law.", "mn": "Таны мэдээллийг үнийн санал боловсруулах болон харилцаа холбоо тогтоох зорилго биелэх хугацаанд буюу хуульд заасан архивын хугацаанд хадгална.", "ja": "お客様の情報は、見積の作成および連絡という目的が達成されるまでの期間、または法令で定められた保存期間にわたり保管します。" } }
+        ]
+      },
+      {
+        "title": { "en": "5. User Rights", "mn": "5. Хэрэглэгчийн эрх", "ja": "5. ユーザーの権利" },
+        "numbered": false,
+        "items": [
+          { "text": { "en": "You have the right at any time to access your information, to have incorrect information corrected, or to request its deletion from our systems, by contacting us at the details below.", "mn": "Та өөрийн мэдээлэлтэй танилцах, буруу ташаа мэдээллийг засуулах, эсвэл системээс устгуулах хүсэлтийг хэдийд ч доорх хаягаар илгээх эрхтэй.", "ja": "お客様は、ご自身の情報の確認、誤った情報の訂正、またはシステムからの削除を、いつでも下記の連絡先に請求する権利があります。" } }
+        ]
+      },
+      {
+        "title": { "en": "6. Contact", "mn": "6. Холбоо барих", "ja": "6. お問い合わせ" },
+        "numbered": false,
+        "items": [
+          { "text": { "en": "Please send questions and requests about this Privacy Policy to:", "mn": "Нууцлалын бодлоготой холбоотой асуулт, хүсэлтээ дараах хаягаар ирүүлнэ үү:", "ja": "本プライバシーポリシーに関するご質問・ご要望は、下記までお寄せください。" } },
+          { "text": { "en": "Email: creativision.num@gmail.com", "mn": "Имэйл: creativision.num@gmail.com", "ja": "メール：creativision.num@gmail.com" } },
+          { "text": { "en": "Phone: +976 89064608", "mn": "Утас: +976 89064608", "ja": "電話：+976 89064608" } }
+        ]
+      }
+    ]
+  }
+}

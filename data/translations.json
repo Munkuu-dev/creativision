@@ -146,6 +146,7 @@
     "contactInfo": { "en": "Contact Information", "mn": "Холбоо барих", "ja": "お問い合わせ先" },
     "privacy": { "en": "Privacy Policy", "mn": "Нууцлалын бодлого", "ja": "プライバシーポリシー" },
     "terms": { "en": "Terms of Service", "mn": "Үйлчилгээний нөхцөл", "ja": "利用規約" },
+    "privacy": { "en": "Privacy Policy", "mn": "Нууцлалын бодлого", "ja": "プライバシーポリシー" },
     "copyright": { "en": "© 2026 CreatiVision Co., Ltd. All rights reserved.", "mn": "© 2026 CreatiVision ХХК. Бүх эрх хуулиар хамгаалагдсан.", "ja": "© 2026 CreatiVision Co., Ltd. All rights reserved." }
   }
 }

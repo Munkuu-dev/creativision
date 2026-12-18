@@ -14,6 +14,8 @@ import {
   ShieldCheckIcon,
 } from "@/components/ui/Icons";
 import { Modal } from "@/components/ui/Modal";
+import { LegalContent } from "@/components/layout/LegalContent";
+import legalData from "@/data/legal.json";
 import companyData from "@/data/company.json";
 
 const patents = [
@@ -29,7 +31,7 @@ const patents = [
 
 export function Footer() {
   const { t, getLocalized } = useLanguage();
-  const [termsOpen, setTermsOpen] = useState(false);
+  const [legalDoc, setLegalDoc] = useState<"terms" | "privacy" | null>(null);
 
   return (
     <footer className="bg-slate-900 text-slate-300 border-t border-slate-800">
@@ -190,34 +192,27 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>{t("footer.copyright")}</p>
           <div className="flex items-center space-x-6">
-            <button
-              onClick={() => setTermsOpen(true)}
-              className="hover:text-slate-300 transition-colors underline-offset-4 hover:underline"
-            >
-              {t("footer.terms")}
-            </button>
+            {(["terms", "privacy"] as const).map((doc) => (
+              <button
+                key={doc}
+                onClick={() => setLegalDoc(doc)}
+                className="hover:text-slate-300 transition-colors underline-offset-4 hover:underline"
+              >
+                {t(`footer.${doc}`)}
+              </button>
+            ))}
           </div>
         </div>
       </div>
 
-      {/* Terms Modal */}
+      {/* Terms / Privacy Modal */}
       <Modal
-        isOpen={termsOpen}
-        onClose={() => setTermsOpen(false)}
-        title={t("footer.terms")}
-        maxWidth="lg"
+        isOpen={legalDoc !== null}
+        onClose={() => setLegalDoc(null)}
+        title={legalDoc ? getLocalized(legalData[legalDoc].title) : undefined}
+        maxWidth="2xl"
       >
-        <div className="space-y-3 text-sm text-slate-600 leading-relaxed max-h-[60vh] overflow-y-auto pr-2">
-          <p className="font-semibold text-slate-900">Equipment Warranty & Usage Terms</p>
-          <p>
-            All educational and laboratory devices supplied by CreatiVision LLC include a 24-month
-            comprehensive manufacturer warranty against mechanical or electronic defects.
-          </p>
-          <p>
-            Users are requested to follow official laboratory safety protocols, power specifications,
-            and instructional guidelines outlined in the provided device manuals.
-          </p>
-        </div>
+        {legalDoc && <LegalContent doc={legalData[legalDoc]} />}
       </Modal>
     </footer>
   );
