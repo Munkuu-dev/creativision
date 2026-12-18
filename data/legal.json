@@ -121,7 +121,7 @@
             "text": { "en": "When you visit our website https://www.creativision.mn/ or fill in the \"Request a Quote\" form, we collect the following information:", "mn": "Та манай https://www.creativision.mn/ вэбсайтад зочлох болон \"Үнийн санал авах\" маягтыг бөглөх үед бид дараах мэдээллийг цуглуулна:", "ja": "当社のウェブサイト https://www.creativision.mn/ にアクセスされた際、または「見積依頼」フォームに入力された際に、以下の情報を収集します。" },
             "bullets": [
               { "en": "Information you provide: full name, organization name, job title, phone number, email address, and a description of the goods and quantities you are requesting a quote for.", "mn": "Хэрэглэгчийн оруулсан мэдээлэл: Овог нэр, байгууллагын нэр, албан тушаал, утасны дугаар, имэйл хаяг болон үнийн санал хүсэж буй бараа, тоо ширхэгтэй холбоотой тайлбар.", "ja": "ユーザーが入力する情報：氏名、組織名、役職、電話番号、メールアドレス、および見積を希望する商品・数量に関する説明。" },
-              { "en": "Technical information collected automatically: IP address, browser type, device information, and cookie data used to improve the website.", "mn": "Автоматаар цугларах техникийн мэдээлэл: IP хаяг, хөтчийн төрөл, төхөөрөмжийн мэдээлэл болон вэбсайтын ашиглалтыг сайжруулах зорилготой күүки (Cookies) өгөгдөл.", "ja": "自動的に収集される技術情報：IPアドレス、ブラウザの種類、デバイス情報、およびウェブサイトの利用改善を目的としたクッキー（Cookie）データ。" }
+              { "en": "Technical information collected automatically: browser type, device information, and cookie data used to improve the website.", "mn": "Автоматаар цугларах техникийн мэдээлэл: хөтчийн төрөл, төхөөрөмжийн мэдээлэл болон вэбсайтын ашиглалтыг сайжруулах зорилготой күүки (Cookies) өгөгдөл.", "ja": "自動的に収集される技術情報：ブラウザの種類、デバイス情報、およびウェブサイトの利用改善を目的としたクッキー（Cookie）データ。" }
             ]
           }
         ]
@@ -153,7 +153,6 @@
         "title": { "en": "4. Information Security and Retention Period", "mn": "4. Мэдээллийн аюулгүй байдал ба Хадгалах хугацаа", "ja": "4. 情報セキュリティと保存期間" },
         "numbered": true,
         "items": [
-          { "text": { "en": "We implement appropriate technical and organizational safeguards (such as SSL encryption) to prevent unauthorized access to and loss of your information.", "mn": "Бид таны мэдээллийг зөвшөөрөлгүй хандах, алдагдахаас сэргийлж техникийн болон зохион байгуулалтын зохих хамгаалалтыг (SSL шифрлэлт гэх мэт) хэрэгжүүлдэг.", "ja": "当社は、お客様の情報への不正アクセスや紛失を防ぐため、適切な技術的・組織的保護措置（SSL暗号化など）を講じています。" } },
           { "text": { "en": "Your information is retained for as long as needed to fulfil the purposes of preparing quotations and communicating with you, or for the archival period required by law.", "mn": "Таны мэдээллийг үнийн санал боловсруулах болон харилцаа холбоо тогтоох зорилго биелэх хугацаанд буюу хуульд заасан архивын хугацаанд хадгална.", "ja": "お客様の情報は、見積の作成および連絡という目的が達成されるまでの期間、または法令で定められた保存期間にわたり保管します。" } }
         ]
       },
