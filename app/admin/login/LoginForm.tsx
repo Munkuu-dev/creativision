@@ -11,13 +11,24 @@ export function LoginForm() {
     <form action={action} className="space-y-4">
       <ErrorBanner message={state?.error} />
       <div>
+        <Label htmlFor="email">Email</Label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          required
+          autoFocus
+          autoComplete="username"
+          className={inputClass}
+        />
+      </div>
+      <div>
         <Label htmlFor="password">Password</Label>
         <input
           id="password"
           name="password"
           type="password"
           required
-          autoFocus
           autoComplete="current-password"
           className={inputClass}
         />

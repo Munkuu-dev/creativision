@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default async function AdminPanelLayout({ children }: { children: React.ReactNode }) {
-  await requireAdmin();
+  const email = await requireAdmin();
 
   return (
     <div className="min-h-screen bg-slate-100">
@@ -23,6 +23,9 @@ export default async function AdminPanelLayout({ children }: { children: React.R
           </Link>
           <AdminNavLinks />
           <div className="ml-auto flex items-center gap-2">
+            <span className="hidden max-w-48 truncate text-xs text-slate-500 sm:block" title={email}>
+              {email}
+            </span>
             <Link
               href="/"
               target="_blank"

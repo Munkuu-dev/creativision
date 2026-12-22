@@ -45,3 +45,10 @@ CREATE TABLE IF NOT EXISTS news (
 CREATE INDEX IF NOT EXISTS news_published_at_idx ON news (published_at DESC);
 
 ALTER TABLE news ADD COLUMN IF NOT EXISTS extra jsonb;
+
+-- Emails allowed to sign in to the admin panel (shared ADMIN_PASSWORD).
+CREATE TABLE IF NOT EXISTS admin_users (
+  email      text PRIMARY KEY,
+  added_by   text,
+  created_at timestamptz NOT NULL DEFAULT now()
+);

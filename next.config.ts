@@ -4,8 +4,8 @@ const nextConfig: NextConfig = {
   experimental: {
     turbopackPluginRuntimeStrategy: "forceWorkerThreads",
     serverActions: {
-      // Admin uploads: image (≤10 MB) + manual PDF (≤50 MB) + form overhead.
-      bodySizeLimit: "62mb",
+      // Admin uploads: 4 images (≤10 MB each) + manual PDF (≤50 MB) + form overhead.
+      bodySizeLimit: "95mb",
     },
   },
 };

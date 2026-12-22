@@ -7,7 +7,8 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useContent } from "@/context/ContentContext";
 import { DeviceGallery } from "@/components/devices/DeviceGallery";
 import { DeviceSpecsTable } from "@/components/devices/DeviceSpecsTable";
-import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
+import { AddToCartControl } from "@/components/cart/CartButtons";
+import { useCart } from "@/context/CartContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
 import { VideoEmbed } from "@/components/instructions/VideoEmbed";
 import { Modal } from "@/components/ui/Modal";
@@ -17,14 +18,13 @@ import {
   DownloadIcon,
   CheckIcon,
   ShieldCheckIcon,
-  MailIcon,
 } from "@/components/ui/Icons";
 
 export default function DeviceDetail() {
   const { slug } = useParams() as { slug: string };
   const { t, getLocalized } = useLanguage();
   const { devices: devicesData } = useContent();
-  const [quoteModalOpen, setQuoteModalOpen] = useState(false);
+  const { items: cartItems } = useCart();
   const [videoModalOpen, setVideoModalOpen] = useState(false);
 
   const device = devicesData.find((d) => d.slug === slug);
@@ -32,6 +32,8 @@ export default function DeviceDetail() {
   if (!device) {
     notFound();
   }
+
+  const inCart = cartItems.find((i) => i.id === device.id)?.qty ?? 0;
 
   // Related products based on category or subject
   const relatedDevices = devicesData
@@ -135,17 +137,18 @@ export default function DeviceDetail() {
               </div>
             </div>
 
-            {/* CTAs: Request Quote + Manual Action Buttons */}
+            {/* CTAs: Add to cart + Manual Action Buttons */}
             <div className="space-y-3 pt-4 border-t border-slate-100">
-              {/* Request a Quote Button */}
-              <button
-                type="button"
-                onClick={() => setQuoteModalOpen(true)}
-                className="w-full py-3.5 px-6 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm shadow-md shadow-sky-600/20 transition-all active:scale-95 flex items-center justify-center gap-2"
-              >
-                <MailIcon size={18} />
-                <span>{t("devices.requestQuote")}</span>
-              </button>
+              {/* Add to cart; becomes − n + once the product is in the cart */}
+              <AddToCartControl deviceId={device.id} size="lg" />
+              {inCart > 0 && (
+                <Link
+                  href="/cart"
+                  className="block w-full text-center text-xs font-semibold text-sky-700 hover:underline"
+                >
+                  {t("cart.inCart")}: {inCart} {t("cart.items")} · {t("cart.viewCart")} →
+                </Link>
+              )}
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {/* Instruction video button */}
@@ -264,14 +267,6 @@ export default function DeviceDetail() {
           <p className="py-10 text-center text-sm text-slate-600">{t("devices.noVideo")}</p>
         )}
       </Modal>
-
-      {/* Quote Request Modal */}
-      <QuoteRequestModal
-        isOpen={quoteModalOpen}
-        onClose={() => setQuoteModalOpen(false)}
-        deviceName={getLocalized(device.name)}
-        modelNumber={device.modelNumber}
-      />
     </div>
   );
 }

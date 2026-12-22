@@ -17,6 +17,15 @@ import {
 import { MAX_WARRANTY_MONTHS, NEWS_CATEGORIES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
 import { extractYouTubeId } from "@/lib/youtube";
 import type { AdminNews, AdminProduct, SpecificationItem } from "@/lib/types";
+import { MAX_PRODUCT_IMAGES, productImages } from "@/lib/product-images";
+import {
+  addAdminUser,
+  envAdminEmails,
+  isAllowedAdminEmail,
+  isValidEmail,
+  normalizeEmail,
+  removeAdminUser,
+} from "@/lib/services/admin-user.service";
 
 export type FormState = { error?: string } | undefined;
 
@@ -28,9 +37,19 @@ export async function login(_prev: FormState, formData: FormData): Promise<FormS
   if (!isAdminConfigured()) {
     return { error: "Admin is not configured. Set ADMIN_PASSWORD in .env.local and restart the server." };
   }
+  const email = normalizeEmail(String(formData.get("email") ?? ""));
   const password = String(formData.get("password") ?? "");
-  if (!checkPassword(password)) return { error: "Incorrect password." };
-  await createSession();
+  // Same message for a wrong email or password, so the form does not reveal which emails are admins.
+  let allowed = false;
+  if (checkPassword(password) && isValidEmail(email)) {
+    try {
+      allowed = await isAllowedAdminEmail(email);
+    } catch {
+      return { error: "Could not reach the database. Please try again." };
+    }
+  }
+  if (!allowed) return { error: "Incorrect email or password." };
+  await createSession(email);
   redirect("/admin");
 }
 
@@ -141,18 +160,34 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
   const specs = readSpecs(formData);
   if ("error" in specs) return specs;
 
-  const image = file(formData, "image");
+  // Images arrive in display order as "keep:<url>" (already saved) or "new:<n>" (n-th newImages file).
+  const oldImages = existing ? productImages(existing) : [];
+  const newFiles = formData.getAll("newImages").filter((v): v is File => v instanceof File && v.size > 0);
+  const order = formData.getAll("imageOrder").map(String);
+  if (order.length === 0) return { error: "Add at least one product image." };
+  if (order.length > MAX_PRODUCT_IMAGES) return { error: `Up to ${MAX_PRODUCT_IMAGES} images per product.` };
+  const usedNew = new Set<number>();
+  for (const entry of order) {
+    if (entry.startsWith("keep:")) {
+      if (!oldImages.includes(entry.slice(5))) return { error: "An image no longer exists; reload the page." };
+    } else {
+      const n = Number(entry.slice(4));
+      if (!entry.startsWith("new:") || !newFiles[n] || usedNew.has(n)) return { error: "Invalid image list." };
+      usedNew.add(n);
+    }
+  }
+
   const manual = file(formData, "manualPdf");
   const removeManual = formData.get("removeManual") === "on";
 
-  if (!image && !existing) return { error: "Product image is required." };
   const fileError =
-    (image && checkFile(image, IMAGE_TYPES, MAX_IMAGE_BYTES, "Image")) ||
+    newFiles.map((f) => checkFile(f, IMAGE_TYPES, MAX_IMAGE_BYTES, "Image")).find(Boolean) ||
     (manual && checkFile(manual, PDF_TYPES, MAX_PDF_BYTES, "Manual")) ||
     null;
   if (fileError) return { error: fileError };
 
-  const imageUrl = image ? await saveUpload(image, IMAGE_TYPES) : existing!.image;
+  const uploaded = await Promise.all(newFiles.map((f) => saveUpload(f, IMAGE_TYPES)));
+  const images = order.map((entry) => (entry.startsWith("keep:") ? entry.slice(5) : uploaded[Number(entry.slice(4))]));
   let manualUrl = existing?.manualPdf;
   if (manual) manualUrl = await saveUpload(manual, PDF_TYPES);
   else if (removeManual) manualUrl = undefined;
@@ -165,17 +200,17 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
     category,
     // Not editable in the admin: keep the stored value, default for new products.
     subject: existing?.subject ?? "stem",
-    image: imageUrl,
+    image: images[0],
     manualPdf: manualUrl,
     videoUrl: videoUrl || undefined,
-    extra: { ...existing?.extra, warrantyMonths, specs },
+    extra: { ...existing?.extra, warrantyMonths, specs, images },
     createdAt: existing?.createdAt ?? now,
     updatedAt: now,
   };
   await upsertProduct(product);
 
   // Clean up files that were replaced.
-  if (existing && existing.image !== product.image) await deleteUpload(existing.image);
+  for (const url of oldImages) if (!images.includes(url)) await deleteUpload(url);
   if (existing?.manualPdf && existing.manualPdf !== product.manualPdf) await deleteUpload(existing.manualPdf);
 
   refreshSite();
@@ -186,7 +221,7 @@ export async function deleteProduct(formData: FormData): Promise<void> {
   await requireAdmin();
   const removed = await removeProduct(text(formData, "id"));
   if (removed) {
-    await deleteUpload(removed.image);
+    for (const url of productImages(removed)) await deleteUpload(url);
     await deleteUpload(removed.manualPdf);
   }
   refreshSite();
@@ -272,4 +307,25 @@ export async function deleteNews(formData: FormData): Promise<void> {
   if (removed) await deleteUpload(removed.image);
   refreshSite();
   redirect("/admin/news");
+}
+
+// ---------------------------------------------------------------------------
+// Admin users
+// ---------------------------------------------------------------------------
+
+export async function addAdmin(_prev: FormState, formData: FormData): Promise<FormState> {
+  const me = await requireAdmin();
+  const email = normalizeEmail(text(formData, "email"));
+  if (!isValidEmail(email)) return { error: "Enter a valid email address." };
+  await addAdminUser(email, me);
+  revalidatePath("/admin/admins");
+  return undefined;
+}
+
+export async function removeAdmin(formData: FormData): Promise<void> {
+  const me = await requireAdmin();
+  const email = normalizeEmail(text(formData, "id"));
+  // Removing yourself would end your own session; ADMIN_EMAILS entries are not in the database.
+  if (email !== me && !envAdminEmails().includes(email)) await removeAdminUser(email);
+  revalidatePath("/admin/admins");
 }

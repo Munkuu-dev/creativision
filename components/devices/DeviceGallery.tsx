@@ -17,11 +17,11 @@ export function DeviceGallery({ images, title }: DeviceGalleryProps) {
   return (
     <div className="space-y-4">
       {/* Main Image Frame */}
-      <div className="relative group aspect-4/3 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 shadow-sm flex items-center justify-center">
+      <div className="relative group aspect-4/3 rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm flex items-center justify-center">
         <img
           src={activeImage}
           alt={`${title} - view ${selectedIndex + 1}`}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
         />
 
         {/* Zoom Button Trigger */}
@@ -42,13 +42,14 @@ export function DeviceGallery({ images, title }: DeviceGalleryProps) {
 
       {/* Thumbnails Row */}
       {images.length > 1 && (
-        <div className="flex items-center gap-3 overflow-x-auto pb-1">
-          {images.map((img, idx) => (
+        // Fixed 4-column grid (products have at most 4 images), so thumbnails are always the same size
+        <div className="grid grid-cols-4 gap-2 sm:gap-3">
+          {images.slice(0, 4).map((img, idx) => (
             <button
               key={idx}
               type="button"
               onClick={() => setSelectedIndex(idx)}
-              className={`relative aspect-4/3 w-20 rounded-xl overflow-hidden border-2 transition-all shrink-0 ${
+              className={`relative aspect-4/3 w-full rounded-xl overflow-hidden border-2 bg-white transition-all ${
                 selectedIndex === idx
                   ? "border-sky-500 ring-2 ring-sky-500/20"
                   : "border-slate-200 opacity-70 hover:opacity-100"
@@ -57,7 +58,7 @@ export function DeviceGallery({ images, title }: DeviceGalleryProps) {
               <img
                 src={img}
                 alt={`${title} thumbnail ${idx + 1}`}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain"
               />
             </button>
           ))}

@@ -39,7 +39,7 @@ export function LanguageSwitcher() {
       >
         <GlobeIcon size={16} className="hidden min-[360px]:block text-sky-600" />
         <span className="tracking-wider">{currentLang.label}</span>
-        <ChevronDownIcon size={14} className={`text-slate-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
+        <ChevronDownIcon size={14} className={`hidden min-[400px]:block lg:block text-slate-400 transition-transform ${isOpen ? "rotate-180" : ""}`} />
       </button>
 
       {isOpen && (

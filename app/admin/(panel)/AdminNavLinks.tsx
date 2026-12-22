@@ -7,6 +7,7 @@ const LINKS = [
   { href: "/admin", label: "Dashboard", exact: true },
   { href: "/admin/products", label: "Products" },
   { href: "/admin/news", label: "News" },
+  { href: "/admin/admins", label: "Admins" },
 ];
 
 export function AdminNavLinks() {

@@ -7,6 +7,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
 import { useContent } from "@/context/ContentContext";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { CartButton } from "@/components/cart/CartButtons";
 import {
   MenuIcon,
   CloseIcon,
@@ -238,9 +239,12 @@ export function Header() {
             {/* Language Switcher */}
             <LanguageSwitcher />
 
+            {/* Cart */}
+            <CartButton />
+
             {/* Quote Action */}
             <Link
-              href="/devices#select"
+              href="/devices"
               className="inline-flex items-center gap-1.5 whitespace-nowrap px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-sm hover:shadow-md hover:shadow-sky-500/20 transition-all active:scale-95"
             >
               <span>{t("nav.quote")}</span>
@@ -249,12 +253,13 @@ export function Header() {
           </div>
 
           {/* Mobile menu and search button */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-1 min-[400px]:gap-2 lg:hidden">
             <LanguageSwitcher />
+            <CartButton />
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 focus:outline-none"
+              className="p-1.5 min-[400px]:p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 focus:outline-none"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <CloseIcon size={22} /> : <MenuIcon size={22} />}
@@ -316,7 +321,7 @@ export function Header() {
             })}
             <div className="pt-3">
               <Link
-                href="/devices#select"
+                href="/devices"
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-sky-600 text-white text-sm font-semibold shadow-md active:scale-95 transition-transform"
               >

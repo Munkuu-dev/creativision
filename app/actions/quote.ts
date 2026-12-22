@@ -8,7 +8,7 @@ export interface QuoteInput {
   email: string;
   phone: string;
   message: string;
-  products: { name: string; modelNumber: string }[];
+  products: { name: string; modelNumber: string; quantity?: number }[];
 }
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -25,7 +25,11 @@ export async function submitQuote(input: QuoteInput): Promise<QuoteState> {
   const phone = clip(input.phone, 50);
   const products = (Array.isArray(input.products) ? input.products : [])
     .slice(0, 100)
-    .map((p) => ({ name: clip(p?.name, 300), modelNumber: clip(p?.modelNumber, 100) }))
+    .map((p) => ({
+      name: clip(p?.name, 300),
+      modelNumber: clip(p?.modelNumber, 100),
+      quantity: Math.max(1, Math.min(999, Math.floor(Number(p?.quantity)) || 1)),
+    }))
     .filter((p) => p.name);
 
   if (!name || !EMAIL_RE.test(email) || phone.replace(/\D/g, "").length < 6) {
@@ -45,8 +49,11 @@ export async function submitQuote(input: QuoteInput): Promise<QuoteState> {
         email,
         phone,
         message: clip(input.message, 2000),
-        products: products.map((p) => (p.modelNumber ? `${p.name} (${p.modelNumber})` : p.name)).join("\n"),
-        count: products.length,
+        products: products
+          .map((p) => `${p.modelNumber ? `${p.name} (${p.modelNumber})` : p.name} × ${p.quantity}`)
+          .join("\n"),
+        // Total units across all products
+        count: products.reduce((sum, p) => sum + p.quantity, 0),
       }),
       cache: "no-store",
     });

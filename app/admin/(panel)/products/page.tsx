@@ -39,7 +39,7 @@ export default async function AdminProductsPage() {
                   <td className="w-full max-w-0 px-4 py-3">
                     <div className="flex items-center gap-3">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={p.image} alt="" className="h-12 w-12 shrink-0 rounded-lg border border-slate-200 object-cover" />
+                      <img src={p.image} alt="" className="h-12 w-12 shrink-0 rounded-lg border border-slate-200 bg-white object-contain" />
                       <div className="min-w-0">
                         <div className="font-semibold text-slate-900">{p.name}</div>
                         <div className="truncate text-xs text-slate-500">

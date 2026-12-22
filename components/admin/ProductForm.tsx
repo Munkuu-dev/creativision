@@ -14,9 +14,10 @@ import {
   inputClass,
 } from "@/components/admin/FormParts";
 import { SpecsEditor } from "@/components/admin/SpecsEditor";
+import { ImagesEditor, appendImages, slotsFromUrls, type ImageSlot } from "@/components/admin/ImagesEditor";
+import { productImages } from "@/lib/product-images";
 import { DEFAULT_WARRANTY_MONTHS, MAX_WARRANTY_MONTHS } from "@/lib/services/labels";
 
-const MAX_IMAGE = 10 * 1024 * 1024;
 const MAX_PDF = 50 * 1024 * 1024;
 
 const CATEGORIES: { value: AdminProduct["category"]; label: string }[] = [
@@ -27,24 +28,13 @@ const CATEGORIES: { value: AdminProduct["category"]; label: string }[] = [
 export function ProductForm({ product }: { product?: AdminProduct }) {
   const [state, setState] = useState<FormState>();
   const [pending, startTransition] = useTransition();
-  const [imagePreview, setImagePreview] = useState<string | undefined>(product?.image);
+  const [images, setImages] = useState<ImageSlot[]>(() => (product ? slotsFromUrls(productImages(product)) : []));
   const [pdfName, setPdfName] = useState<string | undefined>();
   const [videoUrl, setVideoUrl] = useState(product?.videoUrl ?? "");
 
   const values = (product ?? {}) as Record<string, string | undefined>;
   const videoThumb = videoUrl ? youTubeThumbnail(videoUrl) : null;
   const videoInvalid = videoUrl.trim() !== "" && !extractYouTubeId(videoUrl);
-
-  function onImageChange(e: React.ChangeEvent<HTMLInputElement>) {
-    const f = e.target.files?.[0];
-    if (!f) return setImagePreview(product?.image);
-    if (f.size > MAX_IMAGE) {
-      e.target.value = "";
-      setState({ error: `Image is ${formatBytes(f.size)}; the limit is 10 MB.` });
-      return;
-    }
-    setImagePreview(URL.createObjectURL(f));
-  }
 
   function onPdfChange(e: React.ChangeEvent<HTMLInputElement>) {
     const f = e.target.files?.[0];
@@ -58,7 +48,12 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (images.length === 0) {
+      setState({ error: "Add at least one product image." });
+      return;
+    }
     const formData = new FormData(e.currentTarget);
+    appendImages(formData, images);
     setState(undefined);
     startTransition(async () => {
       const result = await saveProduct(formData);
@@ -121,31 +116,12 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
         <SpecsEditor specs={product?.extra?.specs ?? []} />
       </Section>
 
+      <Section title="Images" hint="Up to 4 images. Use the arrows to reorder; the first is the cover.">
+        <ImagesEditor slots={images} onChange={setImages} onError={(error) => setState({ error })} />
+      </Section>
+
       <Section title="Media">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Image */}
-          <div className="space-y-3">
-            <Label htmlFor="image">Product image {product ? "(leave empty to keep current)" : ""}</Label>
-            <div className="aspect-4/3 w-full overflow-hidden rounded-xl border border-dashed border-slate-300 bg-slate-50 flex items-center justify-center">
-              {imagePreview ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={imagePreview} alt="" className="h-full w-full object-contain" />
-              ) : (
-                <span className="text-xs text-slate-400">No image selected</span>
-              )}
-            </div>
-            <input
-              id="image"
-              name="image"
-              type="file"
-              accept="image/jpeg,image/png,image/webp,image/gif,image/avif"
-              required={!product}
-              onChange={onImageChange}
-              className="block w-full text-sm text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-slate-900 file:px-3 file:py-2 file:text-xs file:font-semibold file:text-white hover:file:bg-slate-700"
-            />
-            <p className="text-[11px] text-slate-500">JPG, PNG, WebP, GIF or AVIF, up to 10 MB.</p>
-          </div>
-
           <div className="space-y-6">
             {/* Manual PDF */}
             <div className="space-y-2">

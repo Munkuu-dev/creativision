@@ -2,6 +2,7 @@ import { listNews } from "./news.service";
 import { listProducts } from "./product.service";
 import { CATEGORY_NAMES, DEFAULT_WARRANTY_MONTHS, NEWS_CATEGORY_NAMES, SUBJECT_NAMES } from "./labels";
 import type { AdminNews, AdminProduct, Device, NewsArticle } from "@/lib/types";
+import { productImages } from "@/lib/product-images";
 
 /**
  * Public-site content service: reads products and news from the same database
@@ -25,8 +26,7 @@ export function productToDevice(p: AdminProduct): Device {
     subject: p.subject,
     subjectName: SUBJECT_NAMES[p.subject],
     featured: x.featured ?? true,
-    // The first image is the admin-editable one; extras come from the import.
-    images: [p.image, ...(x.images?.slice(1) ?? [])],
+    images: productImages(p),
     specs: x.specs ?? [],
     features: x.features ?? [],
     warrantyMonths: x.warrantyMonths ?? DEFAULT_WARRANTY_MONTHS,

@@ -4,7 +4,6 @@ import React, { useState, useMemo, useRef } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { useContent } from "@/context/ContentContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
-import { QuoteRequestModal } from "@/components/devices/QuoteRequestModal";
 import {
   SearchIcon,
   AlertCircleIcon,
@@ -24,10 +23,6 @@ export default function DevicesPage() {
   const [sortBy, setSortBy] = useState<"newest" | "nameAsc" | "nameDesc">("newest");
   const [currentPage, setCurrentPage] = useState<number>(1);
   const resultsRef = useRef<HTMLDivElement>(null);
-  const [pickedIds, setPickedIds] = useState<string[]>([]);
-  const [quoteOpen, setQuoteOpen] = useState(false);
-  const togglePick = (id: string) =>
-    setPickedIds((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]));
 
   // Categories list
   const categories = [
@@ -204,12 +199,7 @@ export default function DevicesPage() {
         {displayedDevices.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {displayedDevices.map((device) => (
-              <DeviceCard
-                key={device.id}
-                device={device}
-                selected={pickedIds.includes(device.id)}
-                onToggleSelect={togglePick}
-              />
+              <DeviceCard key={device.id} device={device} />
             ))}
           </div>
         ) : (
@@ -269,38 +259,6 @@ export default function DevicesPage() {
           </nav>
         )}
       </div>
-
-      {pickedIds.length > 0 && (
-        // Sticky rather than fixed, so it stops above the footer instead of covering it
-        <div className="sticky bottom-4 z-40 mt-8 mx-4 sm:mx-auto max-w-xl flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-slate-900 text-white shadow-2xl">
-          <span className="text-sm font-semibold">
-            {t("devices.select")}: {pickedIds.length}
-          </span>
-          <div className="ml-auto flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => setPickedIds([])}
-              className="px-3 py-1.5 text-xs font-semibold text-slate-300 hover:text-white"
-            >
-              {t("devices.clearSelection")}
-            </button>
-            <button
-              type="button"
-              onClick={() => setQuoteOpen(true)}
-              className="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-bold"
-            >
-              {t("devices.quoteSelected")}
-            </button>
-          </div>
-        </div>
-      )}
-
-      <QuoteRequestModal
-        isOpen={quoteOpen}
-        onClose={() => setQuoteOpen(false)}
-        initialSelectedIds={pickedIds}
-        onSuccess={() => setPickedIds([])}
-      />
     </div>
   );
 }
