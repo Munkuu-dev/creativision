@@ -10,18 +10,18 @@ export function DeviceSpecsTable({ specs }: { specs: SpecificationItem[] }) {
   if (!specs || specs.length === 0) return null;
 
   return (
-    <div className="overflow-hidden rounded-xl border border-slate-200 shadow-sm bg-white">
-      <table className="w-full text-left text-xs sm:text-sm">
-        <tbody className="divide-y divide-slate-100">
+    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
+      <table className="w-full text-left text-sm">
+        <tbody>
           {specs.map((spec, index) => (
-            <tr
-              key={index}
-              className={index % 2 === 0 ? "bg-white" : "bg-slate-50/60 hover:bg-slate-100/40"}
-            >
-              <td className="w-1/3 py-3 px-4 font-semibold text-slate-700 bg-slate-50/30">
+            <tr key={index} className="border-b border-slate-200 last:border-b-0">
+              <th
+                scope="row"
+                className="w-2/5 sm:w-1/3 align-top py-3.5 px-4 font-bold text-slate-900 bg-slate-100"
+              >
                 {getLocalized(spec.key)}
-              </td>
-              <td className="py-3 px-4 text-slate-800 font-mono text-xs sm:text-sm">
+              </th>
+              <td className="align-top py-3.5 px-4 text-slate-700 break-words">
                 {getLocalized(spec.value)}
               </td>
             </tr>

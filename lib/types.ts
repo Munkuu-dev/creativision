@@ -82,7 +82,7 @@ export interface Partner {
 // ---------------------------------------------------------------------------
 
 /**
- * Rich catalogue data stored as JSON. The admin form edits `specs` and `warrantyMonths`;
+ * Rich catalogue data stored as JSON. The admin form edits `specs`, `features` and `warrantyMonths`;
  * the rest comes from the import of the original static devices.
  */
 export interface ProductExtra {

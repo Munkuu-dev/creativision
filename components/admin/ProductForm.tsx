@@ -14,6 +14,7 @@ import {
   inputClass,
 } from "@/components/admin/FormParts";
 import { SpecsEditor } from "@/components/admin/SpecsEditor";
+import { FeaturesEditor } from "@/components/admin/FeaturesEditor";
 import { ImagesEditor, appendImages, slotsFromUrls, type ImageSlot } from "@/components/admin/ImagesEditor";
 import { productImages } from "@/lib/product-images";
 import { DEFAULT_WARRANTY_MONTHS, MAX_WARRANTY_MONTHS } from "@/lib/services/labels";
@@ -110,8 +111,15 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
       </Section>
 
       <Section
+        title="Key features"
+        hint="Bullet points shown next to the product video. Mongolian is required for a row to be saved."
+      >
+        <FeaturesEditor features={product?.extra?.features ?? []} />
+      </Section>
+
+      <Section
         title="Technical specifications"
-        hint="Name and value of each row. Mongolian is required; empty English or Japanese falls back to another language."
+        hint="Shown as a table beside the product video. Name and value of each row; Mongolian is required, empty English or Japanese falls back to another language."
       >
         <SpecsEditor specs={product?.extra?.specs ?? []} />
       </Section>

@@ -16,7 +16,7 @@ import {
 } from "@/lib/services/upload.service";
 import { MAX_WARRANTY_MONTHS, NEWS_CATEGORIES, PRODUCT_CATEGORIES } from "@/lib/services/labels";
 import { extractYouTubeId } from "@/lib/youtube";
-import type { AdminNews, AdminProduct, SpecificationItem } from "@/lib/types";
+import type { AdminNews, AdminProduct, LocalizedString, SpecificationItem } from "@/lib/types";
 import { MAX_PRODUCT_IMAGES, productImages } from "@/lib/product-images";
 import {
   addAdminUser,
@@ -121,6 +121,15 @@ function readSpecs(formData: FormData): SpecificationItem[] | { error: string } 
   return specs;
 }
 
+/** Reads the repeated feature inputs; rows without Mongolian text are skipped. */
+function readFeatures(formData: FormData): LocalizedString[] {
+  const column = (name: string) => formData.getAll(name).map((v) => String(v).trim());
+  const mn = column("feature");
+  const en = column("feature_en");
+  const ja = column("feature_jp");
+  return mn.flatMap((m, i) => (m ? [{ mn: m, en: en[i] ?? "", ja: ja[i] ?? "" }] : []));
+}
+
 export async function saveProduct(formData: FormData): Promise<FormState> {
   await requireAdmin();
 
@@ -159,6 +168,7 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
 
   const specs = readSpecs(formData);
   if ("error" in specs) return specs;
+  const features = readFeatures(formData);
 
   // Images arrive in display order as "keep:<url>" (already saved) or "new:<n>" (n-th newImages file).
   const oldImages = existing ? productImages(existing) : [];
@@ -203,7 +213,7 @@ export async function saveProduct(formData: FormData): Promise<FormState> {
     image: images[0],
     manualPdf: manualUrl,
     videoUrl: videoUrl || undefined,
-    extra: { ...existing?.extra, warrantyMonths, specs, images },
+    extra: { ...existing?.extra, warrantyMonths, specs, features, images },
     createdAt: existing?.createdAt ?? now,
     updatedAt: now,
   };

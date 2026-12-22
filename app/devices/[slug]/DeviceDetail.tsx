@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { useParams, notFound } from "next/navigation";
 import { useLanguage } from "@/context/LanguageContext";
@@ -11,10 +11,7 @@ import { AddToCartControl } from "@/components/cart/CartButtons";
 import { useCart } from "@/context/CartContext";
 import { DeviceCard } from "@/components/devices/DeviceCard";
 import { VideoEmbed } from "@/components/instructions/VideoEmbed";
-import { Modal } from "@/components/ui/Modal";
-import { youTubeEmbedUrl } from "@/lib/youtube";
 import {
-  PlayIcon,
   DownloadIcon,
   CheckIcon,
   ShieldCheckIcon,
@@ -25,7 +22,6 @@ export default function DeviceDetail() {
   const { t, getLocalized } = useLanguage();
   const { devices: devicesData } = useContent();
   const { items: cartItems } = useCart();
-  const [videoModalOpen, setVideoModalOpen] = useState(false);
 
   const device = devicesData.find((d) => d.slug === slug);
 
@@ -37,13 +33,16 @@ export default function DeviceDetail() {
 
   // Related products based on category or subject
   const relatedDevices = devicesData
-    .filter((d) => d.slug !== device.slug && (d.category === device.category || d.subject === device.subject))
+    .filter(
+      (d) =>
+        d.slug !== device.slug &&
+        (d.category === device.category || d.subject === device.subject),
+    )
     .slice(0, 3);
 
-  const videoEmbedUrl = device.videoUrl ? youTubeEmbedUrl(device.videoUrl, true) : null;
-
   // Without a video or features the specs table takes the full row
-  const hasMediaColumn = Boolean(device.videoUrl) || Boolean(device.features?.length);
+  const hasMediaColumn =
+    Boolean(device.videoUrl) || Boolean(device.features?.length);
 
   // Manuals uploaded through the admin panel are real files; the seed data's
   // /docs/*.pdf paths don't exist, so those keep the generated placeholder.
@@ -55,7 +54,7 @@ export default function DeviceDetail() {
     // Generate clean downloadable file data or download link
     const element = document.createElement("a");
     const sampleContent = `%PDF-1.4\n% CreatiVision LLC Device Manual\nDevice: ${getLocalized(
-      device.name
+      device.name,
     )}\nModel: ${device.modelNumber}\nSpecs:\n${device.specs
       .map((s) => `${getLocalized(s.key)}: ${getLocalized(s.value)}`)
       .join("\n")}`;
@@ -76,7 +75,10 @@ export default function DeviceDetail() {
             {t("nav.home")}
           </Link>
           <span>/</span>
-          <Link href="/devices" className="hover:text-slate-900 transition-colors">
+          <Link
+            href="/devices"
+            className="hover:text-slate-900 transition-colors"
+          >
             {t("nav.devices")}
           </Link>
           <span>/</span>
@@ -89,19 +91,70 @@ export default function DeviceDetail() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-sm mb-12">
           {/* Left Column: Gallery (6 cols) */}
           <div className="lg:col-span-6">
-            <DeviceGallery images={device.images} title={getLocalized(device.name)} />
+            <DeviceGallery
+              images={device.images}
+              title={getLocalized(device.name)}
+            />
           </div>
 
           {/* Right Column: Title, Model, Badges, Summary, CTAs (6 cols) */}
-          <div className="lg:col-span-6 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-6 flex flex-col space-y-6">
             <div className="space-y-4">
+              {/* CTAs: Download PDF first, compact Add to cart beside it */}
+              <div className="space-y-3 pb-6 border-b border-slate-100">
+                <div className="flex flex-col sm:flex-row gap-3">
+                  {/* Download PDF button */}
+                  {uploadedManualUrl ? (
+                    <a
+                      href={uploadedManualUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="h-14 flex-1 min-w-0 px-4 rounded-xl bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 font-semibold text-sm border border-slate-300 hover:border-slate-400 transition-colors flex items-center justify-center gap-2 text-center"
+                    >
+                      <DownloadIcon
+                        size={18}
+                        className="text-slate-500 shrink-0"
+                      />
+                      <span className="truncate">
+                        {t("devices.downloadManual")}
+                      </span>
+                    </a>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={handleDownloadManual}
+                      className="h-14 flex-1 min-w-0 px-4 rounded-xl bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 font-semibold text-sm border border-slate-300 hover:border-slate-400 transition-colors flex items-center justify-center gap-2 text-center"
+                    >
+                      <DownloadIcon
+                        size={18}
+                        className="text-slate-500 shrink-0"
+                      />
+                      <span className="truncate">
+                        {t("devices.downloadManual")}
+                      </span>
+                    </button>
+                  )}
+
+                  {/* Add to cart; becomes − n + once the product is in the cart */}
+                  <div className="sm:w-52 shrink-0">
+                    <AddToCartControl deviceId={device.id} size="lg" />
+                  </div>
+                </div>
+                {inCart > 0 && (
+                  <Link
+                    href="/cart"
+                    className="block w-full text-right text-xs font-semibold text-sky-700 hover:underline"
+                  >
+                    {t("cart.inCart")}: {inCart} {t("cart.items")} ·{" "}
+                    {t("cart.viewCart")} →
+                  </Link>
+                )}
+              </div>
+
               {/* Category & Subject Badges */}
               <div className="flex flex-wrap items-center gap-2">
                 <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-sky-50 text-sky-700 border border-sky-200">
                   {getLocalized(device.categoryName)}
-                </span>
-                <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700">
-                  {getLocalized(device.subjectName)}
                 </span>
                 {device.modelNumber && (
                   <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-slate-900 text-white">
@@ -124,64 +177,22 @@ export default function DeviceDetail() {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-100 space-y-2 text-xs text-slate-600">
                 {device.warrantyMonths > 0 && (
                   <div className="flex items-center gap-2">
-                    <ShieldCheckIcon size={16} className="text-emerald-500 shrink-0" />
+                    <ShieldCheckIcon
+                      size={16}
+                      className="text-emerald-500 shrink-0"
+                    />
                     <span className="font-semibold text-slate-800">
-                      {device.warrantyMonths}-Month Manufacturer Warranty & Calibration Guarantee
+                      {device.warrantyMonths}-Month Manufacturer Warranty &
+                      Calibration Guarantee
                     </span>
                   </div>
                 )}
                 <div className="flex items-center gap-2">
                   <CheckIcon size={16} className="text-sky-500 shrink-0" />
-                  <span>Includes serialized metrology inspection certificate</span>
+                  <span>
+                    Includes serialized metrology inspection certificate
+                  </span>
                 </div>
-              </div>
-            </div>
-
-            {/* CTAs: Add to cart + Manual Action Buttons */}
-            <div className="space-y-3 pt-4 border-t border-slate-100">
-              {/* Add to cart; becomes − n + once the product is in the cart */}
-              <AddToCartControl deviceId={device.id} size="lg" />
-              {inCart > 0 && (
-                <Link
-                  href="/cart"
-                  className="block w-full text-center text-xs font-semibold text-sky-700 hover:underline"
-                >
-                  {t("cart.inCart")}: {inCart} {t("cart.items")} · {t("cart.viewCart")} →
-                </Link>
-              )}
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {/* Instruction video button */}
-                <button
-                  type="button"
-                  onClick={() => setVideoModalOpen(true)}
-                  className="py-3 px-4 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 font-bold text-xs border border-teal-200 transition-colors flex items-center justify-center gap-2 text-center"
-                >
-                  <PlayIcon size={16} className="text-teal-600" />
-                  <span>{t("devices.viewInstructions")}</span>
-                </button>
-
-                {/* Download PDF button */}
-                {uploadedManualUrl ? (
-                  <a
-                    href={uploadedManualUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-2 text-center"
-                  >
-                    <DownloadIcon size={16} className="text-slate-600" />
-                    <span>{t("devices.downloadManual")}</span>
-                  </a>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={handleDownloadManual}
-                    className="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs border border-slate-200 transition-colors flex items-center justify-center gap-2 text-center"
-                  >
-                    <DownloadIcon size={16} className="text-slate-600" />
-                    <span>{t("devices.downloadManual")}</span>
-                  </button>
-                )}
               </div>
             </div>
           </div>
@@ -194,7 +205,11 @@ export default function DeviceDetail() {
             <div className="lg:col-span-7 space-y-8">
               {/* Product Video */}
               {device.videoUrl && (
-                <VideoEmbed videoUrl={device.videoUrl} videoTitle={getLocalized(device.name)} showMeta={false} />
+                <VideoEmbed
+                  videoUrl={device.videoUrl}
+                  videoTitle={getLocalized(device.name)}
+                  showMeta={false}
+                />
               )}
 
               {/* Key Features */}
@@ -222,7 +237,9 @@ export default function DeviceDetail() {
 
           {/* Technical Specifications Table (right 5 cols, or full width) */}
           {device.specs.length > 0 && (
-            <div className={`${hasMediaColumn ? "lg:col-span-5" : "lg:col-span-12"} space-y-4`}>
+            <div
+              className={`${hasMediaColumn ? "lg:col-span-5" : "lg:col-span-12"} space-y-4`}
+            >
               <h2 className="text-lg sm:text-xl font-bold text-slate-900 px-1">
                 {t("devices.specs")}
               </h2>
@@ -245,28 +262,6 @@ export default function DeviceDetail() {
           </div>
         )}
       </div>
-
-      {/* Instruction Video Modal (unmounts on close, which stops playback) */}
-      <Modal
-        isOpen={videoModalOpen}
-        onClose={() => setVideoModalOpen(false)}
-        title={t("devices.viewInstructions")}
-        maxWidth="full"
-      >
-        {videoEmbedUrl ? (
-          <div className="aspect-video w-full rounded-xl overflow-hidden bg-slate-900">
-            <iframe
-              src={videoEmbedUrl}
-              title={getLocalized(device.name)}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-              className="w-full h-full border-0"
-            />
-          </div>
-        ) : (
-          <p className="py-10 text-center text-sm text-slate-600">{t("devices.noVideo")}</p>
-        )}
-      </Modal>
     </div>
   );
 }

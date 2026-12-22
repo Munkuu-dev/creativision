@@ -24,11 +24,12 @@ export function isValidEmail(email: string): boolean {
   return email.length <= 254 && EMAIL_RE.test(email);
 }
 
+/** Always allowed, in addition to ADMIN_EMAILS; cannot be removed from the panel. */
+const BUILT_IN_ADMIN_EMAILS = ["munkunu.dev@gmail.com"];
+
 export function envAdminEmails(): string[] {
-  return (process.env.ADMIN_EMAILS ?? "")
-    .split(",")
-    .map(normalizeEmail)
-    .filter(isValidEmail);
+  const fromEnv = (process.env.ADMIN_EMAILS ?? "").split(",");
+  return [...new Set([...BUILT_IN_ADMIN_EMAILS, ...fromEnv].map(normalizeEmail).filter(isValidEmail))];
 }
 
 export async function listAdminUsers(): Promise<AdminUser[]> {

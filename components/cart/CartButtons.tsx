@@ -51,9 +51,9 @@ export function AddToCartControl({ deviceId, size = "sm" }: AddToCartControlProp
   // Typed value while the field is being edited; committed on blur or Enter.
   const [draft, setDraft] = useState<string | null>(null);
 
-  const box = size === "lg" ? "h-12 rounded-2xl text-sm shadow-md shadow-sky-600/20" : "h-9 rounded-xl text-xs shadow-sm";
-  const icon = size === "lg" ? 18 : 14;
-  const side = size === "lg" ? "w-12" : "w-10";
+  const box = size === "lg" ? "h-14 rounded-xl text-base shadow-sm" : "h-9 rounded-xl text-xs shadow-sm";
+  const icon = size === "lg" ? 20 : 14;
+  const side = size === "lg" ? "w-14" : "w-10";
 
   if (qty === 0) {
     return (
